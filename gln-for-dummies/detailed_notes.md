@@ -1,5 +1,7 @@
 # Detailed mathematical notes and source appendices
 
+The [video companion library](media/video_library.md) supplies conventional prerequisites for these appendices: linear algebra, probability, Galois theory, Riemann–Roch, p-adic comparison, covering spaces, and the specialist branches. Levels and scope are labeled beside each lecture.
+
 These appendices expand the [main learning guide](understanding_gln.md). They retain precise definitions, hypotheses, proof strategies, numerical examples, and source anchors across the repository's principal mathematical branches. The mathematics is taken as accurate for this exploration. Explanatory analogies, proof-strategy syntheses, and deductions are identified as such; small Python calculations are teaching examples created for the guide.
 
 All displayed source paths are relative to the repository root, `/Users/chriswilson/yephworking/github/gln`. Their links open the corresponding original file, and a trailing line number or range identifies the source anchor. Every original repository file was left unchanged. The exploration maps the full source tree and closely reads selected definitions, statements, proof spines, and final assemblies; it does not claim an individual reading or separate validation of every proof line.

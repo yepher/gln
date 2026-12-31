@@ -1,0 +1,2082 @@
+{
+  "verified_on": "2026-12-31",
+  "verification_scope": "Publisher titles, channel attribution, watch URLs, official descriptions/course pages; no full playback or transcript audit. No media downloads.",
+  "preference": "3Blue1Brown for fitting foundations, then university/institute or lecturer-owned courses.",
+  "video_count": 56,
+  "three_blue_one_brown_count": 20,
+  "concept_groups": [
+    {
+      "id": "linear-algebra",
+      "title": "Vectors, matrices, eigenvalues, and determinants",
+      "chapters": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "entries": [
+        "3b1b_vectors",
+        "3b1b_span_basis",
+        "3b1b_linear_maps",
+        "3b1b_change_basis",
+        "3b1b_eigenvalues",
+        "3b1b_determinant",
+        "3b1b_rank_kernel",
+        "3b1b_abstract_vectors"
+      ],
+      "note": "These give ordinary finite-dimensional foundations. The repository’s completed real-rank systems add additional structures and existence theorems."
+    },
+    {
+      "id": "arithmetic-galois",
+      "title": "Finite fields, symmetry, and Galois theory",
+      "chapters": [
+        1,
+        2
+      ],
+      "entries": [
+        "3b1b_groups_monster",
+        "A01",
+        "A02",
+        "A03",
+        "A04"
+      ],
+      "note": "Start with groups as composable symmetries, then fields and Galois actions. Finite image, finite ramification, and irreducibility are different conditions."
+    },
+    {
+      "id": "elliptic-frobenius",
+      "title": "Elliptic curves, representations, and prime fingerprints",
+      "chapters": [
+        1,
+        2,
+        10
+      ],
+      "entries": [
+        "A10",
+        "A09",
+        "A03",
+        "A04"
+      ],
+      "note": "Use the guide’s small point counts alongside these lectures. A companion matrix at one prime is not a construction of a globally compatible Galois representation."
+    },
+    {
+      "id": "fourier-automorphic",
+      "title": "Fourier analysis, modular forms, and automorphic spectra",
+      "chapters": [
+        3,
+        9
+      ],
+      "entries": [
+        "3b1b_fourier",
+        "A05",
+        "A06"
+      ],
+      "note": "Fourier analysis supplies the spectral analogy. Modular and automorphic lectures supply the arithmetic setting; the Fourier video alone does not define Hecke or Satake parameters."
+    },
+    {
+      "id": "lfunctions-rh",
+      "title": "Zeta, analytic continuation, L-functions, and RH",
+      "chapters": [
+        4,
+        8,
+        9
+      ],
+      "entries": [
+        "3b1b_zeta",
+        "A07",
+        "A12",
+        "A16"
+      ],
+      "note": "These explain the classical questions and analytic language. They do not explain or assess gln’s code-to-geometry proof. Preserve arithmetic versus unitary normalization."
+    },
+    {
+      "id": "tensor-functoriality",
+      "title": "Tensor products, categories, and functoriality",
+      "chapters": [
+        5,
+        14
+      ],
+      "entries": [
+        "root-tensor-products",
+        "root-categories",
+        "A11"
+      ],
+      "note": "Module tensor products and categorical maps are prerequisites. Automorphic functoriality is a separate arithmetic transport statement, and its output can be reducible."
+    },
+    {
+      "id": "probability-gaussian",
+      "title": "Continuous probability, Gaussians, convolution, and limits",
+      "chapters": [
+        6,
+        9
+      ],
+      "entries": [
+        "3b1b_density",
+        "3b1b_clt",
+        "3b1b_gaussian_integral",
+        "3b1b_probability_convolution",
+        "3b1b_gaussian_sum"
+      ],
+      "note": "Normal-variable calculations explain the probabilistic ingredients. They do not construct Lin, World, sites, or arithmetic heights. A general Sato–Tate law is not the central limit theorem."
+    },
+    {
+      "id": "information-entropy",
+      "title": "Entropy, mutual information, and readings",
+      "chapters": [
+        6
+      ],
+      "entries": [
+        "root-entropy",
+        "root-mutual-information"
+      ],
+      "note": "These provide ordinary information-theoretic vocabulary. The repository’s rank is not defined to equal Shannon entropy; flags and readings supply a structural bridge."
+    },
+    {
+      "id": "rank-flags",
+      "title": "Subspaces, rank, kernels, and distribution tails",
+      "chapters": [
+        6,
+        7
+      ],
+      "entries": [
+        "3b1b_rank_kernel",
+        "3b1b_abstract_vectors",
+        "3b1b_density"
+      ],
+      "note": "Combine finite-dimensional rank intuition with continuous probability before reading the flag law. Rank distance measures dimension disagreement rather than subspace angle."
+    },
+    {
+      "id": "riemann-roch",
+      "title": "Sheaves, sections, and classical Riemann–Roch",
+      "chapters": [
+        7
+      ],
+      "entries": [
+        "geo03",
+        "geo02"
+      ],
+      "note": "Classical curve Riemann–Roch motivates section-counting. The repository’s generalized variational H0/H1 and Theorem A require its own definitions and realization proof."
+    },
+    {
+      "id": "flows-transforms",
+      "title": "Complex exponentials, flows, and integral transforms",
+      "chapters": [
+        3,
+        8,
+        12
+      ],
+      "entries": [
+        "3b1b_euler_groups",
+        "3b1b_matrix_exponential",
+        "3b1b_laplace"
+      ],
+      "note": "These build intuition for continuous evolution and transform methods. The specialized Mellin/residue and prime-inequality arguments remain in the repository’s source."
+    },
+    {
+      "id": "hodge-cohomology",
+      "title": "Cohomology, Hodge theory, and periods",
+      "chapters": [
+        8,
+        10,
+        13
+      ],
+      "entries": [
+        "geo08",
+        "geo09"
+      ],
+      "note": "These are graduate background, with prerequisites stated below. They do not identify the repository’s generalized Hodge-sign objects with classical objects automatically."
+    },
+    {
+      "id": "p-adic-hodge",
+      "title": "p-adic numbers and p-adic Hodge comparison",
+      "chapters": [
+        10
+      ],
+      "entries": [
+        "A08",
+        "A13"
+      ],
+      "note": "Begin with the changed notion of small error; proceed to comparison theory only after local fields and representations. Historical lectures retain their original conjecture terminology."
+    },
+    {
+      "id": "motives-shtukas",
+      "title": "Motives, abelian varieties, and shtukas",
+      "chapters": [
+        10
+      ],
+      "entries": [
+        "geo06",
+        "A14",
+        "A15"
+      ],
+      "note": "The abelian-variety lecture is the gentler bridge. Motive and local-shtuka talks are specialist context, and are not definitions of the repository’s particular ranked shtukas."
+    },
+    {
+      "id": "covers-anabelian",
+      "title": "Fundamental groups, covers, monodromy, and sections",
+      "chapters": [
+        9,
+        11
+      ],
+      "entries": [
+        "geo04",
+        "geo05",
+        "geo10"
+      ],
+      "note": "Follow loops → coverings → arithmetic sections. The p-adic section seminar is adjacent specialist context; the guide’s proper genus-at-least-two number-field statement has its own hypotheses."
+    },
+    {
+      "id": "differential-pcurvature",
+      "title": "Differential equations and arithmetic p-curvature",
+      "chapters": [
+        12
+      ],
+      "entries": [
+        "3b1b_ode",
+        "geo11"
+      ],
+      "note": "Begin with ordinary ODEs and the guide’s scalar examples. The research seminar concerns a nonabelian extension and is not a presentation of gln’s global p-curvature theorem."
+    },
+    {
+      "id": "abc-heights",
+      "title": "abc, radicals, heights, and Diophantine constraints",
+      "chapters": [
+        13
+      ],
+      "entries": [
+        "geo12"
+      ],
+      "note": "This survey supplies motivation and arithmetic examples. The effective number-field/certificate construction in the repository is additional material."
+    },
+    {
+      "id": "abelian-periods",
+      "title": "Abelian varieties, complex tori, and period lattices",
+      "chapters": [
+        10,
+        13
+      ],
+      "entries": [
+        "geo06",
+        "geo07",
+        "geo08"
+      ],
+      "note": "The analytic lattice picture precedes Hodge/Tate comparison, isogenies, and Mumford–Tate structures. Those bridges are not all taught by an introductory abelian-variety lecture."
+    },
+    {
+      "id": "unlikely-intersections",
+      "title": "Special loci and unlikely intersections",
+      "chapters": [
+        13
+      ],
+      "entries": [
+        "geo13"
+      ],
+      "note": "Use the guide’s roots-of-unity example before the research survey. The repository’s effective bounds and precise special-locus definitions require its source statements."
+    },
+    {
+      "id": "blowups-schemes",
+      "title": "Varieties, schemes, sheaves, and blowups",
+      "chapters": [
+        10,
+        13
+      ],
+      "entries": [
+        "geo01",
+        "geo02",
+        "geo14"
+      ],
+      "note": "Learn equations as varieties, then sheaf/gluing language, then the blowup chart. Resolving one plane curve illustrates rather than proves a full functorial resolution rule."
+    },
+    {
+      "id": "lean-proofs",
+      "title": "Lean, proof assistants, and proofs as mathematical objects",
+      "chapters": [
+        14
+      ],
+      "entries": [
+        "root-lean",
+        "root-machine-assisted-proof"
+      ],
+      "note": "These explain formalization and computer-assisted work. They are context talks, not current syntax tutorials; the source guide and current Lean documentation explain this checkout’s declarations."
+    }
+  ],
+  "videos": [
+    {
+      "id": "3b1b_vectors",
+      "title": "Vectors | Chapter 1, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "fNk_zzaMoSs",
+      "youtube_url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+      "source_url": "https://www.3blue1brown.com/lessons/vectors/",
+      "concepts": [
+        "vectors",
+        "coordinates",
+        "vector addition",
+        "scalar multiplication"
+      ],
+      "level": "introductory",
+      "relevance": "Provides the vector vocabulary used before matrix representations and normalized subspaces in the guide.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-08-05",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3b1b_span_basis",
+      "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "k7RM-ot2NWY",
+      "youtube_url": "https://www.youtube.com/watch?v=k7RM-ot2NWY",
+      "source_url": "https://www.3blue1brown.com/lessons/span/",
+      "concepts": [
+        "linear combinations",
+        "span",
+        "linear independence",
+        "basis"
+      ],
+      "level": "introductory",
+      "relevance": "Explains span and dependence before the guide introduces invariant subspaces, irreducibility and real-valued rank.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-08-06",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3b1b_linear_maps",
+      "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "kYB8IZa5AuE",
+      "youtube_url": "https://www.youtube.com/watch?v=kYB8IZa5AuE",
+      "source_url": "https://www.3blue1brown.com/lessons/linear-transformations/",
+      "concepts": [
+        "linear maps",
+        "matrices",
+        "basis images",
+        "matrix-vector multiplication"
+      ],
+      "level": "introductory",
+      "relevance": "Turns matrices into actions, the essential starting point for understanding a group representation.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-08-07",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3b1b_determinant",
+      "title": "The determinant | Chapter 6, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "Ip3X9LOh2dk",
+      "youtube_url": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+      "source_url": "https://www.3blue1brown.com/lessons/determinant/",
+      "concepts": [
+        "determinant",
+        "volume scaling",
+        "singularity",
+        "characteristic polynomial"
+      ],
+      "level": "introductory",
+      "relevance": "Builds intuition for the determinants appearing in characteristic polynomials and local factors det(I-q^(-s)A)^(-1).",
+      "fit": "direct prerequisite",
+      "published_date": "2016-08-10",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3b1b_rank_kernel",
+      "title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "uQhTuRlWMxw",
+      "youtube_url": "https://www.youtube.com/watch?v=uQhTuRlWMxw",
+      "source_url": "https://www.3blue1brown.com/lessons/inverse-matrices/",
+      "concepts": [
+        "rank",
+        "kernel",
+        "image",
+        "inverse matrices",
+        "linear systems"
+      ],
+      "level": "introductory",
+      "relevance": "Supplies the finite-dimensional rank and kernel intuition that precedes the repository’s normalized real-rank construction.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-08-15",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra",
+        "rank-flags"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "3b1b_change_basis",
+      "title": "Change of basis | Chapter 13, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "P2LTAUO1TdA",
+      "youtube_url": "https://www.youtube.com/watch?v=P2LTAUO1TdA",
+      "source_url": "https://www.3blue1brown.com/lessons/change-of-basis/",
+      "concepts": [
+        "change of basis",
+        "conjugation",
+        "coordinate invariance"
+      ],
+      "level": "introductory",
+      "relevance": "Explains why conjugate representation matrices encode the same action and why traces and characteristic polynomials are useful shared data.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-09-11",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3b1b_eigenvalues",
+      "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "PFDu9oVAE-g",
+      "youtube_url": "https://www.youtube.com/watch?v=PFDu9oVAE-g",
+      "source_url": "https://www.3blue1brown.com/lessons/eigenvalues/",
+      "concepts": [
+        "eigenvalues",
+        "eigenvectors",
+        "eigenbasis",
+        "characteristic polynomial",
+        "matrix powers"
+      ],
+      "level": "introductory",
+      "relevance": "Directly prepares the Frobenius-root, trace-recurrence and spectral-fingerprint computations used throughout the guide.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-09-15",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3b1b_abstract_vectors",
+      "title": "Abstract vector spaces | Chapter 16, Essence of linear algebra",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "TgKwz5Ikpc8",
+      "youtube_url": "https://www.youtube.com/watch?v=TgKwz5Ikpc8",
+      "source_url": "https://www.3blue1brown.com/lessons/abstract-vector-spaces/",
+      "concepts": [
+        "abstract vector spaces",
+        "functions as vectors",
+        "linear operators",
+        "axiomatic structures"
+      ],
+      "level": "introductory",
+      "relevance": "Helps the reader move beyond coordinate lists before encountering structured subobjects and linear spaces of functions.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-09-24",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "linear-algebra",
+        "rank-flags"
+      ],
+      "guide_chapters": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "3b1b_euler_groups",
+      "title": "Euler's formula with introductory group theory",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "mvmuCPvRoWQ",
+      "youtube_url": "https://www.youtube.com/watch?v=mvmuCPvRoWQ",
+      "source_url": "https://www.3blue1brown.com/lessons/eulers-formula-via-group-theory/",
+      "concepts": [
+        "complex numbers",
+        "complex exponentials",
+        "unit circle",
+        "group actions",
+        "homomorphisms"
+      ],
+      "level": "introductory",
+      "relevance": "Explains rotation and exponentiation behind unit-circle eigenvalues and logarithmic-flow characters.",
+      "fit": "direct prerequisite",
+      "published_date": "2017-03-03",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "flows-transforms"
+      ],
+      "guide_chapters": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "3b1b_groups_monster",
+      "title": "Group theory, abstraction, and the 196,883-dimensional monster",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "mH0oCDa74tE",
+      "youtube_url": "https://www.youtube.com/watch?v=mH0oCDa74tE",
+      "source_url": "https://www.3blue1brown.com/lessons/groups-and-monsters/",
+      "concepts": [
+        "symmetry",
+        "abstract groups",
+        "permutations",
+        "group actions"
+      ],
+      "level": "introductory",
+      "relevance": "Introduces groups as composable symmetries before Galois groups, covering symmetries and representation theory.",
+      "fit": "direct prerequisite",
+      "published_date": "2020-08-19",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "arithmetic-galois"
+      ],
+      "guide_chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "3b1b_fourier",
+      "title": "But what is the Fourier Transform?  A visual introduction.",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "spUNpyF58BY",
+      "youtube_url": "https://www.youtube.com/watch?v=spUNpyF58BY",
+      "source_url": "https://www.3blue1brown.com/lessons/fourier-transforms/",
+      "concepts": [
+        "Fourier transform",
+        "frequencies",
+        "spectral decomposition",
+        "complex exponentials"
+      ],
+      "level": "introductory",
+      "relevance": "Develops the signal-decomposition analogy used to motivate Hecke eigenforms while leaving the arithmetic automorphic construction to the repository.",
+      "fit": "analogy",
+      "published_date": "2018-01-26",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "fourier-automorphic"
+      ],
+      "guide_chapters": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "3b1b_density",
+      "title": "Why \"probability of 0\" does not mean \"impossible\" | Probabilities of probabilities, part 2",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "ZA4JkHKZM50",
+      "youtube_url": "https://www.youtube.com/watch?v=ZA4JkHKZM50",
+      "source_url": "https://www.3blue1brown.com/lessons/pdfs/",
+      "concepts": [
+        "probability density",
+        "continuous distributions",
+        "measure zero",
+        "integration"
+      ],
+      "level": "introductory",
+      "relevance": "Explains continuous probability laws before their tails and joint distributions are encoded by ranked flags.",
+      "fit": "direct prerequisite",
+      "published_date": "2020-04-12",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "probability-gaussian",
+        "rank-flags"
+      ],
+      "guide_chapters": [
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "3b1b_clt",
+      "title": "But what is the Central Limit Theorem?",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "zeJD6dqJ5lo",
+      "youtube_url": "https://www.youtube.com/watch?v=zeJD6dqJ5lo",
+      "source_url": "https://www.3blue1brown.com/lessons/clt/",
+      "concepts": [
+        "central limit theorem",
+        "Gaussian distribution",
+        "mean",
+        "variance",
+        "normalization",
+        "independent sums"
+      ],
+      "level": "introductory",
+      "relevance": "Shows how normalization and independent sums produce Gaussian laws, useful background for the reading and limit constructions.",
+      "fit": "direct prerequisite",
+      "published_date": "2023-03-14",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "probability-gaussian"
+      ],
+      "guide_chapters": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "3b1b_gaussian_integral",
+      "title": "Why π is in the normal distribution (beyond integral tricks)",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "cy8r7WSuT1I",
+      "youtube_url": "https://www.youtube.com/watch?v=cy8r7WSuT1I",
+      "source_url": "https://www.3blue1brown.com/lessons/gaussian-integral/",
+      "concepts": [
+        "normal distribution",
+        "Gaussian density",
+        "rotational symmetry",
+        "Gaussian integral",
+        "independence"
+      ],
+      "level": "intermediate",
+      "relevance": "Connects normal laws and rotational symmetry before the guide discusses Gaussian coefficient vectors, covariance and independent sites.",
+      "fit": "direct prerequisite",
+      "published_date": "2023-04-02",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "probability-gaussian"
+      ],
+      "guide_chapters": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "3b1b_probability_convolution",
+      "title": "Convolutions | Why X+Y in probability is a beautiful mess",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "IaSGqQa5O-M",
+      "youtube_url": "https://www.youtube.com/watch?v=IaSGqQa5O-M",
+      "source_url": "https://www.3blue1brown.com/lessons/convolutions2/",
+      "concepts": [
+        "convolution",
+        "sums of independent random variables",
+        "probability density",
+        "central limit theorem"
+      ],
+      "level": "introductory",
+      "relevance": "Explains how distributions combine when independent readings are added and prepares the Gaussian-sum identity.",
+      "fit": "direct prerequisite",
+      "published_date": "2023-06-27",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "probability-gaussian"
+      ],
+      "guide_chapters": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "3b1b_gaussian_sum",
+      "title": "A pretty reason why Gaussian + Gaussian = Gaussian",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "d_qvLDhkg00",
+      "youtube_url": "https://www.youtube.com/watch?v=d_qvLDhkg00",
+      "source_url": "https://www.3blue1brown.com/lessons/gaussian-convolution/",
+      "concepts": [
+        "Gaussian distribution",
+        "convolution",
+        "independent sums",
+        "variance addition",
+        "central limit theorem"
+      ],
+      "level": "intermediate",
+      "relevance": "Visualizes the Gaussian closure and variance-addition rule used in the guide’s linear-reading examples.",
+      "fit": "direct prerequisite",
+      "published_date": "2023-07-11",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "probability-gaussian"
+      ],
+      "guide_chapters": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "3b1b_ode",
+      "title": "Differential equations, a tourist's guide | DE1",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "p_di4Zn4wz4",
+      "youtube_url": "https://www.youtube.com/watch?v=p_di4Zn4wz4",
+      "source_url": "https://www.youtube.com/watch?v=p_di4Zn4wz4",
+      "concepts": [
+        "ordinary differential equations",
+        "vector fields",
+        "phase space",
+        "solutions",
+        "numerical approximation"
+      ],
+      "level": "introductory",
+      "relevance": "Supplies the ordinary differential-equation background needed before the guide’s arithmetic p-curvature criterion.",
+      "fit": "direct prerequisite",
+      "published_date": "2019-03-31",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; no separate lesson page was established in this research pass.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; no separate lesson page was established in this research pass.",
+      "playback_verified": false,
+      "concept_groups": [
+        "differential-pcurvature"
+      ],
+      "guide_chapters": [
+        12
+      ]
+    },
+    {
+      "id": "3b1b_matrix_exponential",
+      "title": "How (and why) to raise e to the power of a matrix | DE6",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "O85OWBJ2ayo",
+      "youtube_url": "https://www.youtube.com/watch?v=O85OWBJ2ayo",
+      "source_url": "https://www.3blue1brown.com/lessons/matrix-exponents/",
+      "concepts": [
+        "matrix exponential",
+        "linear differential systems",
+        "flows",
+        "rotations"
+      ],
+      "level": "intermediate",
+      "relevance": "Connects linear operators to continuous evolution, preparing the guide’s discussion of flow eigenmodes and differential systems.",
+      "fit": "direct prerequisite",
+      "published_date": "2021-04-01",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "flows-transforms"
+      ],
+      "guide_chapters": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "3b1b_laplace",
+      "title": "But what is a Laplace Transform?",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "j0wJBEZdwLs",
+      "youtube_url": "https://www.youtube.com/watch?v=j0wJBEZdwLs",
+      "source_url": "https://www.3blue1brown.com/lessons/laplace-transform/",
+      "concepts": [
+        "Laplace transform",
+        "complex exponentials",
+        "analytic continuation",
+        "linear differential equations"
+      ],
+      "level": "intermediate",
+      "relevance": "Provides transform intuition for the guide’s RH proof map while leaving its specialized Mellin/residue arguments to the source.",
+      "fit": "direct prerequisite",
+      "published_date": "2025-10-12",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "flows-transforms"
+      ],
+      "guide_chapters": [
+        3,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "3b1b_zeta",
+      "title": "But what is the Riemann hypothesis? Visualizing the zeta function",
+      "channel": "3Blue1Brown",
+      "youtube_video_id": "sD0NjbwqlYw",
+      "youtube_url": "https://www.youtube.com/watch?v=sD0NjbwqlYw",
+      "source_url": "https://www.3blue1brown.com/lessons/zeta/",
+      "concepts": [
+        "Riemann zeta function",
+        "analytic continuation",
+        "Riemann hypothesis",
+        "complex analysis",
+        "critical line"
+      ],
+      "level": "intermediate",
+      "relevance": "Explains the classical zeta function and critical-line question that the repository’s ordinary-RH wrapper addresses.",
+      "fit": "direct prerequisite",
+      "published_date": "2016-12-09",
+      "verification_date": "2026-12-31",
+      "verification_method": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "verified_on": "2026-12-31",
+      "type": "video",
+      "verification": "Live web search returned the official YouTube watch URL, exact title, channel name and description; official 3Blue1Brown lesson page corroborates the topic.",
+      "playback_verified": false,
+      "concept_groups": [
+        "lfunctions-rh"
+      ],
+      "guide_chapters": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "A01",
+      "title": "Galois theory: Field extensions",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=HpzVD1l3Olw",
+      "concepts": [
+        "fields",
+        "number fields",
+        "algebraic numbers"
+      ],
+      "level": "Intermediate undergraduate",
+      "relevance": "Definitions of finite field extensions and algebraic elements.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=HpzVD1l3Olw",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "arithmetic-galois"
+      ],
+      "guide_chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "A02",
+      "title": "Galois theory: Finite fields",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=c6FlpordfDk",
+      "concepts": [
+        "finite fields",
+        "prime powers",
+        "irreducible polynomials"
+      ],
+      "level": "Intermediate undergraduate",
+      "relevance": "Why residue fields have prime-power size; concrete finite-field presentations.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=c6FlpordfDk",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "arithmetic-galois"
+      ],
+      "guide_chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "A03",
+      "title": "Galois theory: Frobenius automorphism",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=OeynencPfpg",
+      "concepts": [
+        "Frobenius",
+        "Galois groups",
+        "prime reduction"
+      ],
+      "level": "Advanced undergraduate",
+      "relevance": "Bridges finite-field power maps and characteristic-zero Galois actions.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=OeynencPfpg",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "arithmetic-galois",
+        "elliptic-frobenius"
+      ],
+      "guide_chapters": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "A04",
+      "title": "Representation theory: Introduction",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=Q9OsEZV5YX8",
+      "concepts": [
+        "representations",
+        "characters",
+        "irreducibility",
+        "S3"
+      ],
+      "level": "Advanced undergraduate",
+      "relevance": "Includes linear/permutation representations and S3 character tables, matching the guide's example.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=Q9OsEZV5YX8",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "arithmetic-galois",
+        "elliptic-frobenius"
+      ],
+      "guide_chapters": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "A05",
+      "title": "Modular forms: Introduction",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=f8pjt9ivjjc",
+      "concepts": [
+        "modular forms",
+        "modular functions"
+      ],
+      "level": "Early graduate; complex analysis",
+      "relevance": "A conceptual entry before adelic and automorphic generalizations.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/channel/UCIyDqfi_cbkp-RU20aBF-MQ",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live first-party YouTube result verified the exact title and watch URL; Richard E Borcherds’s own channel listing independently lists this lecture under popular videos. Direct playback was not checked.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "fourier-automorphic"
+      ],
+      "guide_chapters": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "A06",
+      "title": "Modular forms: Hecke operators for forms",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=i-WlIi6zTfY",
+      "concepts": [
+        "Hecke operators",
+        "eigenforms",
+        "Ramanujan tau"
+      ],
+      "level": "Early graduate; earlier course lectures required",
+      "relevance": "The commuting operators whose eigenvalues supply arithmetic spectral data.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=i-WlIi6zTfY",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "fourier-automorphic"
+      ],
+      "guide_chapters": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "A07",
+      "title": "Complex analysis: Analytic continuation",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=Oh-IG_igGag",
+      "concepts": [
+        "analytic continuation",
+        "gamma function",
+        "zeta function"
+      ],
+      "level": "Undergraduate complex analysis",
+      "relevance": "Gamma and zeta illustrate extending beyond the original convergence region.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=Oh-IG_igGag",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "lfunctions-rh"
+      ],
+      "guide_chapters": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "A08",
+      "title": "Introduction to number theory lecture 20. p-adic numbers.",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=1HTq2zq2RtY",
+      "concepts": [
+        "p-adic numbers",
+        "Hensel lifting",
+        "Newton method"
+      ],
+      "level": "Undergraduate number theory",
+      "relevance": "A computational entry from congruence solutions to p-adic completions.",
+      "fit": "direct prerequisite",
+      "source_url": "https://www.youtube.com/watch?v=1HTq2zq2RtY",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "p-adic-hodge"
+      ],
+      "guide_chapters": [
+        10
+      ]
+    },
+    {
+      "id": "A09",
+      "title": "Elliptic curves",
+      "channel": "Imperial College London",
+      "speaker": "Toby Gee",
+      "youtube_url": "https://www.youtube.com/watch?v=6eZQu120A80",
+      "source_url": "https://www.imperial.ac.uk/events/106172/elliptic-curves/",
+      "concepts": [
+        "elliptic curves",
+        "point counting",
+        "reciprocity",
+        "Langlands"
+      ],
+      "level": "Accessible university public lecture",
+      "relevance": "Motivates elliptic point counts and their reciprocity/Langlands connections.",
+      "fit": "broader context",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "elliptic-frobenius"
+      ],
+      "guide_chapters": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "A10",
+      "title": "Open Days 2019 Part 2: Pure Mathematics at Oxford",
+      "channel": "Oxford Mathematics",
+      "speaker": "Vicky Neale",
+      "youtube_url": "https://www.youtube.com/watch?v=P8bm8B1KSc0",
+      "concepts": [
+        "elliptic curves",
+        "pure mathematics"
+      ],
+      "level": "Introductory; high-school audience",
+      "relevance": "A gentle geometric on-ramp through elliptic curves.",
+      "fit": "broader context",
+      "source_url": "https://www.youtube.com/watch?v=P8bm8B1KSc0",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "elliptic-frobenius"
+      ],
+      "guide_chapters": [
+        1,
+        2,
+        10
+      ]
+    },
+    {
+      "id": "A11",
+      "title": "The Langlands Programme - Andrew Wiles",
+      "channel": "Oxford Mathematics",
+      "speaker": "Andrew Wiles",
+      "youtube_url": "https://www.youtube.com/watch?v=ZFOPxZtlkig",
+      "concepts": [
+        "Langlands programme",
+        "reciprocity",
+        "automorphic forms"
+      ],
+      "level": "Accessible overview",
+      "relevance": "Historical and conceptual motivation before technical local/global definitions.",
+      "fit": "broader context",
+      "source_url": "https://www.youtube.com/watch?v=ZFOPxZtlkig",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "tensor-functoriality"
+      ],
+      "guide_chapters": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "On the origins of Riemann's Hypothesis - David E Rowe",
+      "channel": "Oxford Mathematics",
+      "speaker": "David E. Rowe",
+      "youtube_url": "https://www.youtube.com/watch?v=nncrPbf7CEs",
+      "source_url": "https://www.maths.ox.ac.uk/node/82470",
+      "concepts": [
+        "Riemann hypothesis",
+        "zeta function",
+        "prime distribution"
+      ],
+      "level": "Accessible public lecture",
+      "relevance": "Prime-counting motivation for Riemann's work; historical context rather than the repository's proof.",
+      "fit": "broader context",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "lfunctions-rh"
+      ],
+      "guide_chapters": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "A13",
+      "title": "Introduction to p-adic Hodge theory (Lecture 1) by Denis Benois",
+      "channel": "International Centre for Theoretical Sciences",
+      "speaker": "Denis Benois",
+      "youtube_url": "https://www.youtube.com/watch?v=zk8_hbE-w3o",
+      "source_url": "https://www.icts.res.in/program/perfectoid2019/talks",
+      "concepts": [
+        "p-adic Hodge theory",
+        "period rings",
+        "local Galois representations"
+      ],
+      "level": "Graduate; local fields and representations required",
+      "relevance": "The local representation/classification problem and comparison periods; not a beginner p-adic lecture.",
+      "fit": "direct prerequisite",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "p-adic-hodge"
+      ],
+      "guide_chapters": [
+        10
+      ]
+    },
+    {
+      "id": "A14",
+      "title": "Jared Weinstein - 1/2 Local Shtukas and the Langlands Program",
+      "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+      "speaker": "Jared Weinstein",
+      "youtube_url": "https://www.youtube.com/watch?v=vsaPXP3p2QM",
+      "source_url": "https://www.carmin.tv/en/video/local-shtukas-and-the-langlands-program-1-2",
+      "concepts": [
+        "shtukas",
+        "local Langlands",
+        "Fargues-Fontaine curve",
+        "perfectoid spaces"
+      ],
+      "level": "Advanced graduate survey",
+      "relevance": "Conventional shtuka context and how moduli mediate correspondences; not the repository's generalized definition.",
+      "fit": "broader context",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "motives-shtukas"
+      ],
+      "guide_chapters": [
+        10
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "Richard Hain - 1/4 Universal mixed elliptic motives",
+      "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+      "speaker": "Richard Hain",
+      "youtube_url": "https://www.youtube.com/watch?v=jq4UkIzEkYY",
+      "source_url": "https://www.carmin.tv/en/video/1-4-universal-mixed-elliptic-motives",
+      "concepts": [
+        "motives",
+        "mixed Hodge structures",
+        "modular curves",
+        "Tannakian categories"
+      ],
+      "level": "Advanced graduate/research; cohomology and Hodge theory required",
+      "relevance": "Specialized motives context, not an elementary account of all motives or the repository's reconstruction theorem.",
+      "fit": "broader context",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "motives-shtukas"
+      ],
+      "guide_chapters": [
+        10
+      ]
+    },
+    {
+      "id": "A16",
+      "title": "Bounds for L-functions by Ritabrata Munshi",
+      "channel": "International Centre for Theoretical Sciences",
+      "speaker": "Ritabrata Munshi",
+      "youtube_url": "https://www.youtube.com/watch?v=anG0lJ3FNy4",
+      "concepts": [
+        "L-functions",
+        "critical strip",
+        "subconvexity",
+        "spectral theory"
+      ],
+      "level": "Graduate analytic number theory",
+      "relevance": "Chaptered overview of analytic bounds; helps separate different analytic questions, without confirming the repository's RH claims.",
+      "fit": "broader context",
+      "source_url": "https://www.youtube.com/watch?v=anG0lJ3FNy4",
+      "type": "video",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live search returned first-party YouTube title, channel, URL and topic metadata; linked official institution pages were cross-checked where supplied.",
+        "playback_reviewed": false,
+        "scope": "Background education, not confirmation of this repository."
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "lfunctions-rh"
+      ],
+      "guide_chapters": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "geo01",
+      "title": "Algebraic geometry 1 Introduction",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=JZKDmTIFR7A",
+      "source_url": "https://www.youtube.com/watch?v=JZKDmTIFR7A",
+      "concepts": [
+        "algebraic geometry",
+        "polynomial varieties",
+        "birational maps"
+      ],
+      "level": "First graduate introduction; requires basic abstract algebra",
+      "relevance": "Starts with a concrete birational map between a circle and a line, supplying the equation-to-geometry vocabulary used throughout the guide.",
+      "fit": "direct prerequisite",
+      "type": "lecture; first item of Berkeley Math 256A varieties course",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube search metadata and direct page title",
+        "evidence": "Description identifies Berkeley Math 256A, fall 2020, and a first lecture on a circle-to-line birational map.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "blowups-schemes"
+      ],
+      "guide_chapters": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "geo02",
+      "title": "Schemes 1: Introduction",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=BX3jiLdehA4",
+      "source_url": "https://www.youtube.com/watch?v=BX3jiLdehA4",
+      "concepts": [
+        "schemes",
+        "presheaves",
+        "sheaves",
+        "local-to-global gluing"
+      ],
+      "level": "Graduate introductory course; after elementary varieties and rings",
+      "relevance": "Motivates schemes and introduces presheaves and sheaves, making the repository's geometric objects and gluing conditions less opaque.",
+      "fit": "direct prerequisite",
+      "type": "lecture; start of schemes course",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube search metadata and direct page title",
+        "evidence": "Description explicitly lists scheme motivation and presheaf/sheaf definitions; course follows Hartshorne chapter II.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "riemann-roch",
+        "blowups-schemes"
+      ],
+      "guide_chapters": [
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "geo03",
+      "title": "Riemann Roch  (Introduction)",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=uRfbnJ2a-Bs",
+      "source_url": "https://www.youtube.com/watch?v=uRfbnJ2a-Bs",
+      "concepts": [
+        "Riemann-Roch",
+        "curves",
+        "divisors",
+        "sections",
+        "genus"
+      ],
+      "level": "Accessible graduate introduction; some complex curves background",
+      "relevance": "Explains the terms of classical curve Riemann-Roch before the guide generalizes section-counting to ranked and variational constructions; it does not teach the repository's Theorem A.",
+      "fit": "direct prerequisite",
+      "type": "lecture; first of an elementary Riemann-Roch sequence",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube title/channel/description metadata",
+        "evidence": "Description says the lecture states Riemann-Roch and explains its terms, mostly for compact complex curves. The direct web-open tool could not retrieve the player page.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "riemann-roch"
+      ],
+      "guide_chapters": [
+        7
+      ]
+    },
+    {
+      "id": "geo04",
+      "title": "Algebraic Topology 2: Introduction to Fundamental Group",
+      "channel": "Math at Andrews University",
+      "youtube_url": "https://www.youtube.com/watch?v=wCMUpUs6tt8",
+      "source_url": "https://www.youtube.com/watch?v=wCMUpUs6tt8",
+      "concepts": [
+        "fundamental group",
+        "loops",
+        "homotopy",
+        "noncommutative invariants"
+      ],
+      "level": "Undergraduate introduction; point-set topology and elementary groups",
+      "relevance": "Builds the group of loops from path homotopy and group theory, the right entry before profinite and arithmetic fundamental groups.",
+      "fit": "direct prerequisite",
+      "type": "university course lecture; Anthony Bosman",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube search metadata",
+        "evidence": "University channel description identifies Anthony Bosman, Hatcher's textbook, path homotopy, and the fundamental-group definition.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "covers-anabelian"
+      ],
+      "guide_chapters": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "geo05",
+      "title": "Covering Spaces",
+      "channel": "NPTEL-NOC IITM",
+      "youtube_url": "https://www.youtube.com/watch?v=HXtI9_l1L9A",
+      "source_url": "https://nptel.ac.in/courses/111106905?semester=jan2027&tab=lessons",
+      "concepts": [
+        "covering spaces",
+        "sheets",
+        "path lifting",
+        "monodromy"
+      ],
+      "level": "Introductory topology course; after fundamental groups",
+      "relevance": "Defines covering spaces and their properties, supplying the topological foundation of the guide's three-sheet example; arithmetic Frobenius and étale reconstruction require further steps.",
+      "fit": "direct prerequisite",
+      "type": "official NPTEL course lecture; Arpan Kabiraj course",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube metadata and official NPTEL course listing",
+        "evidence": "YouTube description identifies covering-space definitions/properties; official course lists this lecture in week 3 alongside path and homotopy lifting.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "covers-anabelian"
+      ],
+      "guide_chapters": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "geo06",
+      "title": "Barry Mazur, Abelian Varieties Lecture 1",
+      "channel": "Clay Mathematics Institute",
+      "youtube_url": "https://www.youtube.com/watch?v=cIgkz0_pVL0",
+      "source_url": "https://www.claymath.org/lectures/abelian-varieties-1/",
+      "concepts": [
+        "abelian varieties",
+        "arithmetic geometry",
+        "higher-dimensional elliptic curves"
+      ],
+      "level": "Graduate school lecture; background in elliptic curves and algebraic geometry helpful",
+      "relevance": "A structured specialist introduction for the guide's abelian-variety branch, after the elementary elliptic-curve computations.",
+      "fit": "direct prerequisite",
+      "type": "Clay lecture; 2024 Arizona Winter School",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube metadata and opened official Clay lecture page",
+        "evidence": "Clay page explicitly links the same YouTube title and identifies Mazur's March 2, 2024 Arizona Winter School lecture.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "motives-shtukas",
+        "abelian-periods"
+      ],
+      "guide_chapters": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "geo07",
+      "title": "Math 679 / Lecture 3: Abelian varieties (analytic theory)",
+      "channel": "Andrew Snowden",
+      "youtube_url": "https://www.youtube.com/watch?v=5RClT-nQvSY",
+      "source_url": "https://open.umich.edu/find/open-educational-resources/mathematics/math-679-elliptic-curves",
+      "concepts": [
+        "abelian varieties",
+        "complex tori",
+        "period lattices",
+        "analytic realization"
+      ],
+      "level": "Graduate course; complex analysis and elliptic curves",
+      "relevance": "Supplies the analytic viewpoint behind complex tori and period lattices before comparing Hodge and p-adic/Galois realizations.",
+      "fit": "direct prerequisite",
+      "type": "University of Michigan graduate course lecture",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube metadata and opened official Open Michigan course page",
+        "evidence": "University page lists Lecture 03 as Abelian varieties (analytic theory), names Snowden, and provides a YouTube link and course notes.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "abelian-periods"
+      ],
+      "guide_chapters": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "geo08",
+      "title": "Programa de Doutorado: Teoria de Hodge - Aula 01",
+      "channel": "Instituto de Matemática Pura e Aplicada",
+      "youtube_url": "https://www.youtube.com/watch?v=VIU1kKIo_74",
+      "source_url": "https://w3.impa.br/~hossein/courses/2020-HodgeTheory.html",
+      "concepts": [
+        "periods",
+        "elliptic integrals",
+        "abelian integrals",
+        "Hodge theory",
+        "cohomology motivation"
+      ],
+      "level": "Introductory graduate course; complex analysis and basic topology",
+      "relevance": "Introduces periods through elliptic, abelian and multiple integrals; the later course develops cohomology, de Rham comparison and Hodge filtration. It provides classical background, not the repository's generalized Hodge-sign proof.",
+      "fit": "direct prerequisite",
+      "type": "official IMPA course lecture; Hossein Movasati",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube metadata and opened instructor course page",
+        "evidence": "Exact Portuguese video title is retained. Course page states lectures begin in English, with possible brief switches after questions, and lists the first lecture's periods/history content.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "hodge-cohomology",
+        "abelian-periods"
+      ],
+      "guide_chapters": [
+        8,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "geo09",
+      "title": "Weil conjectures 6: etale cohomology of a curve",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=LP9e-z4BD5M",
+      "source_url": "https://www.youtube.com/watch?v=LP9e-z4BD5M",
+      "concepts": [
+        "etale cohomology",
+        "curves",
+        "finite coefficients",
+        "geometric invariants"
+      ],
+      "level": "Graduate conceptual overview; assumes cohomology properties",
+      "relevance": "Shows the finite-coefficient cohomology of a smooth projective curve, helping connect geometric genus and arithmetic linear realizations. This is an overview, not a definition-first construction of étale cohomology.",
+      "fit": "direct prerequisite",
+      "type": "lecture in Weil-conjectures sequence",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube title/channel/description metadata",
+        "evidence": "Description identifies curves over algebraically closed fields and invertible finite coefficients, and explicitly says many cohomology properties are assumed.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "hodge-cohomology"
+      ],
+      "guide_chapters": [
+        8,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "geo10",
+      "title": "Prof. Jakob Stix | On the p-adic section conjecture",
+      "channel": "INI Seminar Room 1",
+      "youtube_url": "https://www.youtube.com/watch?v=cBVhUpUEVv0",
+      "source_url": "https://www.newton.ac.uk/event/nagw04/",
+      "concepts": [
+        "section conjecture",
+        "anabelian geometry",
+        "p-adic curves",
+        "arithmetic fundamental groups"
+      ],
+      "level": "Specialist seminar; watch after covers, Galois groups and p-adic fields",
+      "relevance": "Directly adjacent context for sections of arithmetic fundamental groups. It discusses the p-adic setting, so it should not be presented as the same theorem as the guide's number-field section result or as a proof of the repository.",
+      "fit": "broader context",
+      "type": "Isaac Newton Institute research workshop talk; recorded December 17, 2009",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live official-channel YouTube metadata and official institute workshop programme",
+        "evidence": "Both sources identify Stix, the title, and December 17, 2009. The modern YouTube upload date differs from the recording date.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "covers-anabelian"
+      ],
+      "guide_chapters": [
+        9,
+        11
+      ]
+    },
+    {
+      "id": "geo11",
+      "title": "Daniel Litt - The Non-Abelian p-Curvature Conjecture",
+      "channel": "Institut des Hautes Etudes Scientifiques (IHES)",
+      "youtube_url": "https://www.youtube.com/watch?v=LgWu-oG5WeA",
+      "source_url": "https://www.carmin.tv/en/video/the-non-abelian-p-curvature-conjecture",
+      "concepts": [
+        "Grothendieck-Katz p-curvature",
+        "algebraic differential equations",
+        "nonabelian Hodge theory",
+        "monodromy"
+      ],
+      "level": "Specialist research seminar; differential equations and algebraic geometry",
+      "relevance": "Explains the arithmetic algebraicity question and its nonlinear extensions. Its new results concern particular conditions in a different theory; use it after the guide's scalar examples as adjacent research context, not as a lecture proving the repository's global theorem.",
+      "fit": "broader context",
+      "type": "IHES conference lecture; April 24, 2024",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live official-channel YouTube metadata, Carmin institutional record and CNRS conference entry",
+        "evidence": "Title, speaker, institution, recording date and nonabelian/Picard-Fuchs scope agree across sources; conference source is https://indico.math.cnrs.fr/event/11114/contributions/10270/.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "differential-pcurvature"
+      ],
+      "guide_chapters": [
+        12
+      ]
+    },
+    {
+      "id": "geo12",
+      "title": "An introduction to the abc conjecture - Héctor Pastén Vásquez",
+      "channel": "Institute for Advanced Study",
+      "youtube_url": "https://www.youtube.com/watch?v=vJA46YNhNeY",
+      "source_url": "https://www.ias.edu/video/membsem/2016/0321-V%C3%A1squez",
+      "concepts": [
+        "abc",
+        "radicals",
+        "heights",
+        "elliptic curves",
+        "Diophantine applications"
+      ],
+      "level": "Introductory research survey; elementary number theory and elliptic curves helpful",
+      "relevance": "Provides motivation and applications for the guide's height-versus-prime-support inequality, before the repository's effective number-field construction.",
+      "fit": "direct prerequisite",
+      "type": "IAS Members' Seminar; March 21, 2016",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live official-channel YouTube metadata and opened official IAS video page",
+        "evidence": "Official page confirms title, speaker and date, and describes abc applications and elliptic-curve relations.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "abc-heights"
+      ],
+      "guide_chapters": [
+        13
+      ]
+    },
+    {
+      "id": "geo13",
+      "title": "The Zilber-Pink conjecture - Jonathan Pila",
+      "channel": "Institute for Advanced Study",
+      "youtube_url": "https://www.youtube.com/watch?v=ANtblz4jTts",
+      "source_url": "https://www.ias.edu/video/HermannWeyl/2018/1026-JonathanPila",
+      "concepts": [
+        "unlikely intersections",
+        "Zilber-Pink",
+        "special subvarieties",
+        "point counting"
+      ],
+      "level": "Graduate/research survey; algebraic geometry and Diophantine background",
+      "relevance": "Introduces the finiteness problem and point-counting strategy behind atypical intersections; this is classical external context rather than an explanation of the repository's effective proof.",
+      "fit": "direct prerequisite",
+      "type": "IAS Hermann Weyl Lecture; October 26, 2018",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live official-channel YouTube metadata and opened IAS video page",
+        "evidence": "IAS confirms the title, Pila, date, a survey of different cases, and the point-counting approach.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "unlikely-intersections"
+      ],
+      "guide_chapters": [
+        13
+      ]
+    },
+    {
+      "id": "geo14",
+      "title": "algebraic geometry 34 Blowing up a point",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=dGnfONlZwhQ",
+      "source_url": "https://www.youtube.com/watch?v=dGnfONlZwhQ",
+      "concepts": [
+        "blowups",
+        "plane curves",
+        "resolution of singularities",
+        "local charts"
+      ],
+      "level": "Graduate introductory geometry; after affine/projective varieties",
+      "relevance": "Explains point blowups and examples resolving singular plane curves, an accessible companion to the guide's cusp chart. It is a prerequisite for the full functorial characteristic-zero resolution package, not that entire theorem.",
+      "fit": "direct prerequisite",
+      "type": "lecture from varieties course",
+      "verification": {
+        "checked_at_utc": "2026-12-31",
+        "method": "Live YouTube title/channel/description metadata",
+        "evidence": "Description explicitly identifies blowing up affine space at a point and applications to resolving plane-curve singularities.",
+        "playback_verified": false
+      },
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "blowups-schemes"
+      ],
+      "guide_chapters": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "root-entropy",
+      "title": "Entropy (for data science) Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "youtube_url": "https://www.youtube.com/watch?v=YtebGVx-Fxw",
+      "source_url": "https://www.youtube.com/watch?v=YtebGVx-Fxw",
+      "concepts": [
+        "entropy",
+        "information",
+        "surprise",
+        "readings",
+        "partitions"
+      ],
+      "level": "Introductory",
+      "relevance": "Explains entropy as expected surprise, a prerequisite for the guide’s finite readings and information measurements.",
+      "fit": "direct prerequisite",
+      "type": "video",
+      "verification": "Search-indexed metadata and description from the publisher’s YouTube video.",
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "information-entropy"
+      ],
+      "guide_chapters": [
+        6
+      ]
+    },
+    {
+      "id": "root-mutual-information",
+      "title": "Mutual Information, Clearly Explained!!!",
+      "channel": "StatQuest with Josh Starmer",
+      "youtube_url": "https://www.youtube.com/watch?v=eJIp_mgVLwE",
+      "source_url": "https://www.youtube.com/watch?v=eJIp_mgVLwE",
+      "concepts": [
+        "mutual information",
+        "joint probability",
+        "conditional entropy",
+        "independence",
+        "readings"
+      ],
+      "level": "Introductory",
+      "relevance": "Connects joint probabilities and entropy before the repository’s stability comparisons between readings.",
+      "fit": "direct prerequisite",
+      "type": "video",
+      "verification": "Search-indexed publisher title, channel, description, and chapter markers.",
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "information-entropy"
+      ],
+      "guide_chapters": [
+        6
+      ]
+    },
+    {
+      "id": "root-tensor-products",
+      "title": "Commutative algebra 20 Tensor products review",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=608Do21fx9A",
+      "source_url": "https://www.youtube.com/watch?v=608Do21fx9A",
+      "concepts": [
+        "tensor products",
+        "modules",
+        "vector spaces",
+        "exactness",
+        "functoriality"
+      ],
+      "level": "Graduate",
+      "relevance": "Builds tensor products of modules and vector spaces before tensor operations and automorphic lifts.",
+      "fit": "direct prerequisite",
+      "type": "video",
+      "verification": "Search-indexed lecturer-owned video describes the module definition, vector-space examples, and exactness.",
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "tensor-functoriality"
+      ],
+      "guide_chapters": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "root-categories",
+      "title": "Categories 1 Introduction",
+      "channel": "Richard E Borcherds",
+      "youtube_url": "https://www.youtube.com/watch?v=JOp7mH72Jlg",
+      "source_url": "https://www.youtube.com/watch?v=JOp7mH72Jlg",
+      "concepts": [
+        "categories",
+        "functors",
+        "universal properties",
+        "maps",
+        "mathematical interfaces"
+      ],
+      "level": "Graduate",
+      "relevance": "Introduces categories and examples for the guide’s structural maps and shared mathematical interfaces.",
+      "fit": "direct prerequisite",
+      "type": "video",
+      "verification": "Search-indexed lecturer-owned title, channel, and course description; direct page opening was unavailable.",
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "tensor-functoriality"
+      ],
+      "guide_chapters": [
+        5,
+        14
+      ]
+    },
+    {
+      "id": "root-lean",
+      "title": "The Future of Mathematics?",
+      "channel": "Microsoft Research",
+      "youtube_url": "https://www.youtube.com/watch?v=Dp-mQ3HxgDE",
+      "source_url": "https://www.microsoft.com/en-us/research/video/the-future-of-mathematics/",
+      "concepts": [
+        "Lean",
+        "formal proofs",
+        "proof assistants",
+        "mathematical libraries"
+      ],
+      "level": "Introductory",
+      "relevance": "Kevin Buzzard introduces formalized mathematics and Lean; useful context before reading proof contracts.",
+      "fit": "broader context",
+      "type": "video",
+      "verification": "Publisher YouTube metadata corroborated by Microsoft Research’s official event page. Historical 2019 talk, not a current Lean syntax tutorial.",
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "lean-proofs"
+      ],
+      "guide_chapters": [
+        14
+      ]
+    },
+    {
+      "id": "root-machine-assisted-proof",
+      "title": "Terence Tao, \"Machine Assisted Proof\"",
+      "channel": "Joint Mathematics Meetings",
+      "youtube_url": "https://www.youtube.com/watch?v=AayZuuDDKP0",
+      "source_url": "https://www.youtube.com/watch?v=AayZuuDDKP0",
+      "concepts": [
+        "formal proofs",
+        "computer-assisted proof",
+        "Lean",
+        "proof versus computation"
+      ],
+      "level": "Introductory overview",
+      "relevance": "Provides a broader perspective on machine-assisted mathematical work and the distinction between computations and proofs.",
+      "fit": "broader context",
+      "type": "video",
+      "verification": "Search-indexed official Joint Mathematics Meetings title, presenter, date, and description.",
+      "verified_on": "2026-12-31",
+      "playback_verified": false,
+      "concept_groups": [
+        "lean-proofs"
+      ],
+      "guide_chapters": [
+        14
+      ]
+    }
+  ]
+}

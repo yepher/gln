@@ -35,6 +35,9 @@
     },
     {
       "content": "Explain what becomes possible if the stated theory is correct, but separate existence, uniqueness, explicit bounds, computability, and feasible algorithms. Ultralimits, noncomputable choices, and very large effective bounds do not automatically yield fast numerical constructors. State when a diagram is conceptual rather than a measured dependency graph."
+    },
+    {
+      "content": "Use gln-for-dummies/media/video_library.md and video_sources.json for verified concept-to-video links. Prefer 3Blue1Brown where a relevant lesson exists; use university/institute and lecturer-owned courses for advanced concepts. Keep specialist context optional and labeled. External videos explain conventional prerequisites; do not attribute repository-specific constructions or proofs to them. Preserve the guide’s separation of background, results, analogy, and deduction."
     }
   ],
   "pages": [
@@ -50,7 +53,7 @@
     },
     {
       "title": "Computational first principles",
-      "purpose": "Walk through the standard-library Python examples and executed notebook: root counts, elliptic point counts, Fourier modes, Frobenius roots, tensor eigenvalues, Gaussian readings, flags, p-adic convergence, covers, and p-curvature. Use E: y^2=x^3-x+1 and p=5 as the running example. State which calculations are illustrative and which are exact finite checks. Primary sources: gln-for-dummies/examples.py, gln-for-dummies/examples.ipynb, gln-for-dummies/experiments.json, gln-for-dummies/figures.",
+      "purpose": "Walk through the standard-library Python examples and executed notebook: root counts, elliptic point counts, Fourier modes, Frobenius roots, tensor eigenvalues, Gaussian readings, flags, p-adic convergence, covers, and p-curvature. Use E: y^2=x^3-x+1 and p=5 as the running example. State which calculations are illustrative and which are exact finite checks. Primary sources: gln-for-dummies/examples.py, gln-for-dummies/examples.ipynb, gln-for-dummies/experiments.json, gln-for-dummies/figures. Link the matching prerequisite videos from gln-for-dummies/media/video_library.md; publisher metadata is in gln-for-dummies/media/video_sources.json.",
       "parent": "gln for dummies: overview"
     },
     {

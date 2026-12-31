@@ -15,6 +15,7 @@ The initial full-tree scan recorded 129,497 Lean files and 18,202,147 lines. Thi
 ## Existing learning material
 
 - [Main guide](understanding_gln.md): continuous first-principles narrative.
+- [YouTube video companions](media/video_library.md): verified background lectures grouped by concept and linked back to the guide.
 - [Source map](source_map.md): curated reading route and measured import information.
 - [Detailed notes](detailed_notes.md): additional hypotheses, definitions, and proof architecture.
 - [Executed notebook](examples.ipynb) and [standard-library Python](examples.py): newly created teaching computations.
@@ -118,6 +119,7 @@ Primary sources:
 - [gln-for-dummies/examples.py](examples.py)
 - [gln-for-dummies/examples.ipynb](examples.ipynb)
 - [gln-for-dummies/experiments.json](experiments.json)
+- [gln-for-dummies/media/video_library.md](media/video_library.md)
 - [gln-for-dummies/figures](figures/)
 
 ### 04. Arithmetic and spectral dictionary

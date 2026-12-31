@@ -7,6 +7,7 @@ Langlands reciprocity, Ramanujan, Selberg, etc. for $\mathrm{GL}_n$ over number 
 For a gradual introduction from first principles to the advanced mathematics, start with [gln for dummies](gln-for-dummies/README.md). These resources connect the theory to software and data engineering through worked examples, Python, and visualizations.
 
 - [Comprehensive mathematical guide](gln-for-dummies/understanding_gln.md)
+- [YouTube video companions](gln-for-dummies/media/video_library.md), from visual foundations to university research lectures
 - [Source map and reading route](gln-for-dummies/source_map.md), with [detailed mathematical notes](gln-for-dummies/detailed_notes.md)
 - [Executed Python notebook](gln-for-dummies/examples.ipynb) and [standalone examples](gln-for-dummies/examples.py)
 - [Interactive Frobenius visualization](gln-for-dummies/frobenius-scales.html) and [figures](gln-for-dummies/figures/)

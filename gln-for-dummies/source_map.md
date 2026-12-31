@@ -1,5 +1,7 @@
 # Repository source map
 
+For concept explanations before reading the formal source, use the [YouTube video companions](media/video_library.md), organized in the same learning order and preferring 3Blue1Brown where it fits.
+
 This map is a reading companion to the tutorial. It treats the repository’s mathematics as accurate, follows its actual definitions and assembled statements, and labels explanatory ordering as interpretation. Original repository files were read without modification.
 
 ## Coverage and what was examined

@@ -20,5 +20,18 @@
     "schema_validation": "passed",
     "map_config_parity": "passed",
     "relative_links": "passed"
+  },
+  "video_companions": {
+    "videos": 56,
+    "three_blue_one_brown": 20,
+    "concept_groups": 21,
+    "guide_watch_blocks": 33,
+    "local_links_checked": 634,
+    "local_anchors_checked": 136,
+    "broken_links": [],
+    "guide_prose_preserved": true,
+    "deepwiki_pages": 27,
+    "deepwiki_notes": 13,
+    "metadata_verified_on": "2026-12-31"
   }
 }

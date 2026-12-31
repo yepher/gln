@@ -4,6 +4,7 @@ Start with [Understanding gln](understanding_gln.md), a gradual introduction fro
 
 Then use:
 
+- [YouTube video companions](media/video_library.md), with concept links in the main guide and 3Blue1Brown preferred for the fundamentals.
 - [DeepWiki page map](deepwiki_map.md) and [generation configuration](../.devin/wiki.json).
 - [Source map](source_map.md) for all branches and 46 curated entry points.
 - [Detailed notes](detailed_notes.md) for additional hypotheses, source links, and proof architecture.
