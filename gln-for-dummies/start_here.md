@@ -30,6 +30,10 @@ Now try every x, and look for a y that makes the equation true:
 | 3 | 25 | 0 | 0 |
 | 4 | 61 | 1 | 1 and 4 |
 
+Here are those solutions as dots, with x along the bottom and y up the side:
+
+<img src="figures/app/points-on-5-hour-clock.png" alt="Seven dots on a 5-by-5 grid: (0,1), (0,4), (1,1), (1,4), (3,0), (4,1), and (4,4)" width="380">
+
 That is 7 solutions. Mathematicians also count one extra point "at infinity", which makes **8**.
 
 A rough first guess for a clock of size 5 is 5 + 1 = **6**. We are off by 2. That small miss is the interesting part.
@@ -52,6 +56,12 @@ The last column gives the equation's **fingerprint** at these primes. For this e
 On the other side of mathematics there are special, extremely symmetric wave-like functions. Each one has its own list of numbers, a bit like the list of pure tones that make up a musical note.
 
 For our equation, there is one of these functions whose list **matches the fingerprint**. Nobody put the match there. It is a fact about numbers.
+
+You can see how special these functions are by testing one. This one belongs to a different equation, y² = x(x − 5)(x + 27). The line is the function, and the rings are its mirror image:
+
+![Two pictures of the same test. On the left, the function passes: every ring sits on the line. On the right, one number has been changed and the rings drift off the line.](figures/app/mirror-test.png)
+
+On the left, the function was built from the equation's fingerprint, and every ring lands on the line. On the right, one number in its list was changed from −4 to −3, and the mirror image no longer fits. A test like this is strong evidence, but not a proof.
 
 For equations of this kind, that match was already proved, in work by Andrew Wiles and others that also led to the proof of Fermat's Last Theorem. This repository claims matches like it in far greater generality.
 
@@ -89,6 +99,8 @@ Here are some of the things the repository says follow from its work:
 3. This repository claims to show **why they match**, in great generality, using proofs a computer can check.
 
 If that makes sense, you have the main idea. You can stop here.
+
+<sub>The dot and mirror pictures come from MathProofBound, a companion Mac app.</sub>
 
 ## Want more?
 

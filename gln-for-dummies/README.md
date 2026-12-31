@@ -25,7 +25,7 @@ python3 examples.py
 
 The example program reads no original repository files and writes no files unless an optional `--json PATH` is supplied. All notebook code cells were executed successfully. The examples are newly created educational models, not numerical proofs or extracted implementations of the advanced Lean theorems.
 
-The figures are provided as PNG and SVG under `figures/`. To regenerate them, install NumPy and Matplotlib in an environment of your choice, then run `python3 make_figures.py`. The notebook and examples themselves need neither package.
+The teaching figures are provided as PNG and SVG under `figures/`. To regenerate them, install NumPy and Matplotlib in an environment of your choice, then run `python3 make_figures.py`. The notebook and examples themselves need neither package. The pictures in `figures/app/` are PNG only and come from MathProofBound, a companion Mac app, so that script does not regenerate them.
 
 The interactive visualization loads its chart library from the network. Its editable source is saved alongside it as `frobenius-scales.fragment.html`.
 
