@@ -1271,3 +1271,6 @@ name = "Top8"
 roots = []
 globs = ["Results.All"]
 leanOptions = [{name = "autoImplicit", value = false}, {name = "maxSynthPendingDepth", value = 3}]
+
+[[lean_lib]]
+name = "Challenge"
