@@ -14,8 +14,8 @@
   "deliverables_folder": "/Users/chriswilson/yephworking/github/gln/gln-for-dummies",
   "relocation_note": "The original-file hash check predates the user-requested addition of the gln-for-dummies deliverables directory. Existing repository source files were not edited.",
   "deepwiki": {
-    "pages": 27,
-    "notes": 12,
+    "pages": 28,
+    "notes": 14,
     "primary_source_references": 125,
     "schema_validation": "passed",
     "map_config_parity": "passed",
@@ -33,5 +33,19 @@
     "deepwiki_pages": 27,
     "deepwiki_notes": 13,
     "metadata_verified_on": "2026-12-31"
+  },
+  "terminology": {
+    "entries": 146,
+    "families": 8,
+    "inline_term_links": 89,
+    "deepwiki_pages": 28,
+    "deepwiki_notes": 14,
+    "guide_prose_preserved": true,
+    "local_links_checked": 840,
+    "local_anchor_links_checked": 321,
+    "broken_links": [],
+    "numeric_example": "passed",
+    "existing_video_blocks": 33,
+    "audio_and_viewer_links_preserved": true
   }
 }

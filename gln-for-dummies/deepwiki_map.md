@@ -2,7 +2,7 @@
 
 This is the human-readable page and source map for the gln learning wiki. Its matching generation configuration is [`.devin/wiki.json`](../.devin/wiki.json), located at the repository root. The Markdown map supplies portable navigation and editorial context; the JSON supplies DeepWiki's explicit page hierarchy.
 
-DeepWiki reads `repo_notes` and `pages` from that JSON. Each configured page has a title, purpose, and optional parent. This plan contains **27 pages**, within the documented 30-page limit. [Official configuration documentation](https://docs.devin.ai/work-with-devin/deepwiki#steering-deepwiki).
+DeepWiki reads `repo_notes` and `pages` from that JSON. Each configured page has a title, purpose, and optional parent. This plan contains **28 pages**, within the documented 30-page limit. [Official configuration documentation](https://docs.devin.ai/work-with-devin/deepwiki#steering-deepwiki).
 
 ## Audience and mathematical stance
 
@@ -14,6 +14,7 @@ The initial full-tree scan recorded 129,497 Lean files and 18,202,147 lines. Thi
 
 ## Existing learning material
 
+- [Terminology and notation](terminology.md): beginner definitions, examples, and stable anchors for unfamiliar terms.
 - [Main guide](understanding_gln.md): continuous first-principles narrative.
 - [YouTube video companions](media/video_library.md): verified background lectures grouped by concept and linked back to the guide.
 - [Source map](source_map.md): curated reading route and measured import information.
@@ -29,6 +30,7 @@ The Python demonstrations are educational additions. They are not extracted algo
 The titles and nesting below match `pages` in the JSON configuration. These are planned generated wiki pages, not claims that a hosted wiki already exists.
 
 - gln for dummies: overview
+  - Terminology and notation
   - Reading Lean definitions and proof assemblies
   - Computational first principles
   - Arithmetic and spectral dictionary
@@ -97,7 +99,17 @@ Primary sources:
 - [Results/Main.lean](../Results/Main.lean)
 - [gln-for-dummies/understanding_gln.md](understanding_gln.md)
 
-### 02. Reading Lean definitions and proof assemblies
+### 02. Terminology and notation
+
+Provide a plain-language, cross-linked dictionary for readers without a mathematics degree. Start with associated spectra and L-functions, explain a small matrix and the point-count-to-Euler-factor chain, then cover notation and the guide’s arithmetic, spectral, probability, geometric and proof vocabulary. Preserve overloaded-term distinctions and the repository-specific definitions.
+
+Primary sources:
+
+- [gln-for-dummies/terminology.md](terminology.md)
+- [gln-for-dummies/understanding_gln.md](understanding_gln.md)
+- [Results/Clauses/Defs/Statement.lean](../Results/Clauses/Defs/Statement.lean)
+
+### 03. Reading Lean definitions and proof assemblies
 
 Explain the repository layout, propositions versus supplied theorems, structures and hypotheses, noncomputable definitions, imports, and final assembly. Connect Challenge to Results through comparator.json. Explain ForMathlib and the pinned Lean/Mathlib build environment. Distinguish the measured import graph from the teaching order.
 
@@ -110,7 +122,7 @@ Primary sources:
 - [ForMathlib](../ForMathlib/)
 - [gln-for-dummies/source_map.md](source_map.md)
 
-### 03. Computational first principles
+### 04. Computational first principles
 
 Walk through the standard-library Python examples and executed notebook: root counts, elliptic point counts, Fourier modes, Frobenius roots, tensor eigenvalues, Gaussian readings, flags, p-adic convergence, covers, and p-curvature. Use E: y^2=x^3-x+1 and p=5 as the running example. State which calculations are illustrative and which are exact finite checks.
 
@@ -122,7 +134,7 @@ Primary sources:
 - [gln-for-dummies/media/video_library.md](media/video_library.md)
 - [gln-for-dummies/figures](figures/)
 
-### 04. Arithmetic and spectral dictionary
+### 05. Arithmetic and spectral dictionary
 
 Develop the shared interface relating equations, Galois representations, local parameters, Hecke spectra, and L-functions. Explain the distinction between a local observation and a globally compatible system, and between almost-all-place matching and full local compatibility.
 
@@ -132,7 +144,7 @@ Primary sources:
 - [Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean](../Results/Clauses/AutomorphicForms/AbstractNumberField/Statement.lean)
 - [Motives/Weights/Statement.lean](../Motives/Weights/Statement.lean)
 
-### 05. Galois representations, Frobenius, and weights
+### 06. Galois representations, Frobenius, and weights
 
 Build fields, prime ideals, inertia, Frobenius conjugacy classes, matrix representations, irreducibility, and semisimplicity. Explain finite-image Artin versus infinite-image geometric representations, purity under every embedding, compatible systems, and arithmetic versus unitary normalization. Frobenius x->x^q acts on extensions of F_q and fixes F_q.
 
@@ -142,7 +154,7 @@ Primary sources:
 - [Motives/SquareRootCancellation/Statement.lean](../Motives/SquareRootCancellation/Statement.lean)
 - [Reciprocity/AllWeights/GaloisRepresentations/AutomorphicToGalois/Statement.lean](../Reciprocity/AllWeights/GaloisRepresentations/AutomorphicToGalois/Statement.lean)
 
-### 06. Automorphic forms, Hecke operators, and Satake parameters
+### 07. Automorphic forms, Hecke operators, and Satake parameters
 
 Explain adeles, GL_n, arithmetic quotients, cusp conditions, joint eigenforms, and Satake multisets using the finite Fourier analogy. Cover the conventional AutomorphicForms interfaces and the eigenvalue-1/4 Maass algebraicity result with its actual hypotheses. Distinguish the Laplace eigenvalue from Hecke eigenvalues.
 
@@ -153,7 +165,7 @@ Primary sources:
 - [AutomorphicForms/GeneralLinear](../AutomorphicForms/GeneralLinear/)
 - [AutomorphicForms/EigenvalueOneQuarter/Statement.lean](../AutomorphicForms/EigenvalueOneQuarter/Statement.lean)
 
-### 07. L-functions, completion, and spectral statistics
+### 08. L-functions, completion, and spectral statistics
 
 Derive local determinant factors, Euler products, bad-place parameters, gamma factors, conductor, duality, and pole removal. Explain unitary critical line 1/2 versus arithmetic weight-w center (w+1)/2. Keep Ramanujan bounds, Selberg bounds, Sato-Tate laws, RH, and square-root cancellation distinct. Explain why the SU(2) law is not uniform angle sampling.
 
@@ -164,7 +176,7 @@ Primary sources:
 - [Motives/SquareRootCancellation/Statement.lean](../Motives/SquareRootCancellation/Statement.lean)
 - [GaussianModel/MaassForms/RamanujanSelbergSatoTate/Statement.lean](../GaussianModel/MaassForms/RamanujanSelbergSatoTate/Statement.lean)
 
-### 08. Gaussian geometry and the RH mechanism
+### 09. Gaussian geometry and the RH mechanism
 
 Map the distinctive construction from ranked linear algebra and Gaussian readings through heights, codes, realized sections, covers, geometric crossing bounds, and spectral consequences. Treat this as a conceptual proof map; each arrow needs its own definitions, existence statements, and hypotheses.
 
@@ -175,7 +187,7 @@ Primary sources:
 - [GaussianModel/AllRanks/Main.lean](../GaussianModel/AllRanks/Main.lean)
 - [GaussianModel/Ramanujan/Main.lean](../GaussianModel/Ramanujan/Main.lean)
 
-### 09. Real-valued rank, flags, and Gaussian readings
+### 10. Real-valued rank, flags, and Gaussian readings
 
 Introduce Lin, selected subobjects, exactness, real-valued rank, the rank metric, independent sites, and World. Derive flag probability tails, joint laws, Gaussian covariance, and conditional-entropy stability using finite coordinate and normal-variable examples. Rank distance is not angular distance and rank is not defined as Shannon entropy.
 
@@ -187,7 +199,7 @@ Primary sources:
 - [GaussianModel/Foundations/Motives/Readings/Defs.lean](../GaussianModel/Foundations/Motives/Readings/Defs.lean)
 - [GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean](../GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean)
 
-### 10. Height, slopes, and Riemann-Roch realization
+### 11. Height, slopes, and Riemann-Roch realization
 
 Explain arithmetic height, volume, degree, slope, sheaves, and the H0/H1 variational quantities. Show the weighted-ReLU formulas for the relevant saturated pair, then Theorem A realizing admissible section ranks with its width bounds. Explain conservative extensions, rescaling, and ultralimits as a compatible existence construction.
 
@@ -199,7 +211,7 @@ Primary sources:
 - [GaussianModel/Foundations/RiemannRoch/Main.lean](../GaussianModel/Foundations/RiemannRoch/Main.lean)
 - [GaussianModel/Foundations/Statement/Curves.lean](../GaussianModel/Foundations/Statement/Curves.lean)
 
-### 11. Theta codes, logarithmic flows, and covers
+### 12. Theta codes, logarithmic flows, and covers
 
 Explain flow position and compact phase, prime positions log p, theta subspace families, divisors, congruence rules, arithmetic labels, and covers. Separate the actual Gaussian probability construction from the narrower proposition named Gaussian over Q(i). Do not equate these codes automatically with error-correcting codes or theta families with one classical theta series.
 
@@ -211,7 +223,7 @@ Primary sources:
 - [GaussianModel/Foundations/Theta/Main.lean](../GaussianModel/Foundations/Theta/Main.lean)
 - [GaussianModel/FormsAsCovers/Statement.lean](../GaussianModel/FormsAsCovers/Statement.lean)
 
-### 12. Crossing bounds, Weil inequalities, and classical RH
+### 13. Crossing bounds, Weil inequalities, and classical RH
 
 Trace Theorem B for faithful Lipschitz codes on commutative Lie flows with independent prime classes. Explain profile kernels, localized balanced bumps, the Bezout height budget, periodic crossings, prime inequalities, and Mellin/Laplace residue exclusion. Separate the planar-crossing seed from arithmetic orbit crossings, and give the final ordinary RiemannHypothesis wrapper.
 
@@ -223,7 +235,7 @@ Primary sources:
 - [GaussianModel/Foundations/Hecke/WeilInequality.lean](../GaussianModel/Foundations/Hecke/WeilInequality.lean)
 - [GaussianModel/Foundations/RiemannHypothesisAndCodes.lean](../GaussianModel/Foundations/RiemannHypothesisAndCodes.lean)
 
-### 13. Shtukas, Hodge signs, and all-rank bounds
+### 14. Shtukas, Hodge signs, and all-rank bounds
 
 Explain the repository-specific shtuka profile and tensor-lattice definitions, how their existence enters all-rank RH, and how forbidden zeros yield incompatible intersection classes. Trace the separate Gram/intersection sign route to Ramanujan. Keep positivity intuition distinct from the required realization theorem and preserve rank and local hypotheses.
 
@@ -235,7 +247,7 @@ Primary sources:
 - [GaussianModel/Ramanujan/GramIntersectionMatrix/Main.lean](../GaussianModel/Ramanujan/GramIntersectionMatrix/Main.lean)
 - [GaussianModel/Ramanujan/Main.lean](../GaussianModel/Ramanujan/Main.lean)
 
-### 14. Reciprocity and functoriality
+### 15. Reciprocity and functoriality
 
 Explain how arithmetic and automorphic data are constructed, matched, transferred, and descended. Connect the finite-image Artin, regular/all-weight reciprocity, local Langlands, Fontaine-Mazur, and functoriality branches, without erasing their different input hypotheses.
 
@@ -247,7 +259,7 @@ Primary sources:
 - [Functoriality/AllFields/Statement.lean](../Functoriality/AllFields/Statement.lean)
 - [Results/Main.lean](../Results/Main.lean)
 
-### 15. Artin representations, deformation, and patching
+### 16. Artin representations, deformation, and patching
 
 Cover Strong Artin and Artin/Dedekind analytic conclusions, including trivial-constituent poles. Explain ordinary regular potential automorphy, soluble layers, deformation and Hecke rings, coherent level complexes, Artinian quotients, and automorphic support. Use a consistency/inverse-limit analogy while identifying the actual proof interfaces.
 
@@ -259,7 +271,7 @@ Primary sources:
 - [ArtinConjecture/AllFields/Assembly/Support/Main.lean](../ArtinConjecture/AllFields/Assembly/Support/Main.lean)
 - [ArtinConjecture/SolubleLayers](../ArtinConjecture/SolubleLayers/)
 
-### 16. Local-global reciprocity and p-adic comparison
+### 17. Local-global reciprocity and p-adic comparison
 
 Explain local Langlands and Weil-Deligne data at bad places, regular/all-weight correspondence, period rings, Hodge-Tate/de Rham/crystalline/semistable conditions, Fontaine-Mazur automorphy, and weight-monodromy. State the precise arithmetic hypotheses of ArithmeticRepresentationsAreDeRham; do not broaden it to all continuous representations. Trace intermediate conditions to final assemblies.
 
@@ -271,7 +283,7 @@ Primary sources:
 - [PadicHodgeTheory/PeriodRings/Defs.lean](../PadicHodgeTheory/PeriodRings/Defs.lean)
 - [PadicHodgeTheory/DeRham/Global/Statement.lean](../PadicHodgeTheory/DeRham/Global/Statement.lean)
 
-### 17. Functoriality, Langlands groups, and Arthur parameters
+### 18. Functoriality, Langlands groups, and Arthur parameters
 
 Explain the common group/representation picture, forms as covers, direct and isobaric sums, tensor and symmetric powers, duals, base change, and induction. Compute the rank-two tensor-square example and explain its reducibility. Distinguish almost-all-place transfer from full compatibility. State the split-reductive Arthur extension within its scope.
 
@@ -283,7 +295,7 @@ Primary sources:
 - [Functoriality/TensorProducts/Assembly/Main.lean](../Functoriality/TensorProducts/Assembly/Main.lean)
 - [Results/Beyond.lean](../Results/Beyond.lean)
 
-### 18. Geometry and reconstruction
+### 19. Geometry and reconstruction
 
 Explain the reverse direction from arithmetic spectral and covering data to geometric realization, and the geometric infrastructure supporting it. Compare recognition of abelian varieties, curves/points, and algebraic differential equations; identify what information each reconstruction requires.
 
@@ -294,7 +306,7 @@ Primary sources:
 - [PCurvature/Statement.lean](../PCurvature/Statement.lean)
 - [AlgebraicGeometry/Resolution/Statement.lean](../AlgebraicGeometry/Resolution/Statement.lean)
 
-### 19. Motives, compatible systems, and abelian-variety reconstruction
+### 20. Motives, compatible systems, and abelian-variety reconstruction
 
 Introduce motives through their realizations, weights, compatible systems, Tate modules, and period comparison. Explain the reconstruction Theorem B, its finite-image summand and positive direct-sum multiple, quaternionic/rank-two realizations, and the final internally supplied classical-results closure. Distinguish this Theorem B from the foundation crossing theorem.
 
@@ -306,7 +318,7 @@ Primary sources:
 - [Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/Main.lean](../Motives/AbelianVarieties/ClassicalResults/Assembly/MainTheorems/Main.lean)
 - [Results/AllFields/TensorMotives/Main.lean](../Results/AllFields/TensorMotives/Main.lean)
 
-### 20. Anabelian geometry, sections, and covering towers
+### 21. Anabelian geometry, sections, and covering towers
 
 Explain finite etale covers, the arithmetic fundamental-group exact sequence for geometrically connected curves, noncommutative versus abelian information, and rational points as sections. Cover genus/properness/base-field conditions, pro-p reconstruction, curve recognition from automorphic/Weil layers, cusps, and towers. Explain the specialized spectral meaning of points are zeros.
 
@@ -318,7 +330,7 @@ Primary sources:
 - [AnabelianGeometry/CoveringTowers/Main.lean](../AnabelianGeometry/CoveringTowers/Main.lean)
 - [GaussianModel/RationalPoints/Statement/Theorems.lean](../GaussianModel/RationalPoints/Statement/Theorems.lean)
 
-### 21. p-curvature, monodromy, and algebraic differential equations
+### 22. p-curvature, monodromy, and algebraic differential equations
 
 Build the polynomial-matrix H recurrence and contrast sqrt(x) with exp(x) at odd primes. Distinguish the solution-matrix and connection sign conventions, then state the all-sufficiently-large-primes hypothesis, algebraicity/finite-etale-trivialization conclusion, and Katz Lie-algebra statement. Explain the proof role of hulls, jets, zero estimates, and monodromy.
 
@@ -330,7 +342,7 @@ Primary sources:
 - [PCurvature/GrothendieckKatz/Statement.lean](../PCurvature/GrothendieckKatz/Statement.lean)
 - [gln-for-dummies/examples.py](examples.py)
 
-### 22. Blowups, flattening, and characteristic-zero resolution
+### 23. Blowups, flattening, and characteristic-zero resolution
 
 Explain why singularities, families, base change, and compactification require infrastructure. Work through the cusp y^2=x^3 and chart y=ux, then distinguish that local illustration from the full functorial resolution rule with controlled centers, normal crossings, and characteristic-zero scope. Cover the CurvesAndAbelianSchemes and ForMathlib support layers.
 
@@ -342,7 +354,7 @@ Primary sources:
 - [AlgebraicGeometry/CurvesAndAbelianSchemes](../AlgebraicGeometry/CurvesAndAbelianSchemes/)
 - [ForMathlib](../ForMathlib/)
 
-### 23. Heights, finiteness, and special loci
+### 24. Heights, finiteness, and special loci
 
 Connect arithmetic information size, geometric complexity, bounded parameter data, finiteness, and effective search. Introduce heights, discriminants, periods, isogenies, special loci, and the distinction between existence, computability, explicit bounds, and computational feasibility.
 
@@ -353,7 +365,7 @@ Primary sources:
 - [ZilberPink/Siegel/Statement.lean](../ZilberPink/Siegel/Statement.lean)
 - [gln-for-dummies/understanding_gln.md](understanding_gln.md)
 
-### 24. abc, radicals, and effective height bounds
+### 25. abc, radicals, and effective height bounds
 
 Explain height as arithmetic bit length, radicals as distinct-prime support, the 1+8=9 example, the epsilon-dependent constant, number-field/discriminant refinements, and effective statements. Map the proof pipeline through integral coordinates, controlled polynomial certificates, local vanishing, and degree/height budgets. Preserve conditional interfaces and later supplied inputs.
 
@@ -364,7 +376,7 @@ Primary sources:
 - [AbcConjecture/NumberFields/Effective/Main.lean](../AbcConjecture/NumberFields/Effective/Main.lean)
 - [AbcConjecture/SerreUniformity](../AbcConjecture/SerreUniformity/)
 
-### 25. Periods, isogenies, and Mumford-Tate structures
+### 26. Periods, isogenies, and Mumford-Tate structures
 
 Explain complex tori and period lattices, polarizations, isogenies, endomorphisms, Hodge and Tate tensors, theta models, and uniform abelian-variety bounds. Relate p-adic period/rank-negligible error methods to arithmetic recognition. Use the Ackermann-sized bound to distinguish effectiveness from practical enumeration.
 
@@ -376,7 +388,7 @@ Primary sources:
 - [AbelianVarieties/MumfordTate/ThetaModels/MumfordTateStatement.lean](../AbelianVarieties/MumfordTate/ThetaModels/MumfordTateStatement.lean)
 - [AbelianVarieties/PadicPeriodBound](../AbelianVarieties/PadicPeriodBound/)
 
-### 26. Zilber-Pink and unlikely intersections
+### 27. Zilber-Pink and unlikely intersections
 
 Develop expected intersection dimension, special loci, defect, optimal subvarieties, and atypicality. Work through roots of unity on x+y=1, then cover tori, elliptic/modular, Siegel/Shimura, and effective variants with their distinct hypotheses. Explain the bridge from too many constrained points to hidden special geometry and bounded classifications.
 
@@ -389,7 +401,7 @@ Primary sources:
 - [ZilberPink/SiegelEffective/Statement.lean](../ZilberPink/SiegelEffective/Statement.lean)
 - [ZilberPink/Shimura/Statement.lean](../ZilberPink/Shimura/Statement.lean)
 
-### 27. Results, implications, and further reading
+### 28. Results, implications, and further reading
 
 Summarize the final public theorem bundles, how they differ from the distinctive intermediate constructions, and what follows if the theory is correct. Distinguish established repository conclusions from deductions and computational possibilities. Provide a branch-aware reading route, supported applications, and exact limitations on algorithmic claims.
 

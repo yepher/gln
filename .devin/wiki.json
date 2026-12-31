@@ -38,6 +38,9 @@
     },
     {
       "content": "Use gln-for-dummies/media/video_library.md and video_sources.json for verified concept-to-video links. Prefer 3Blue1Brown where a relevant lesson exists; use university/institute and lecturer-owned courses for advanced concepts. Keep specialist context optional and labeled. External videos explain conventional prerequisites; do not attribute repository-specific constructions or proofs to them. Preserve the guide’s separation of background, results, analogy, and deduction."
+    },
+    {
+      "content": "Use gln-for-dummies/terminology.md for plain-language definitions and stable term anchors. Link unfamiliar terms on first meaningful use, especially associated spectra and L-functions. Do not treat spectrum, Frobenius eigenvalues, automorphic constituents, slope laws, ring Spec(R), and global L-function zeros as interchangeable. Introduce symbols and give small examples before advanced constructions. Exact source definitions remain authoritative."
     }
   ],
   "pages": [
@@ -45,6 +48,11 @@
       "title": "gln for dummies: overview",
       "purpose": "Introduce the mathematical program from first principles for an experienced software and data engineer. Explain equations, arithmetic symmetries, prime-indexed characteristic polynomials, automorphic spectra, and geometric reconstruction. Give a learning route and separate repository results from explanatory interpretation. Primary sources: README.md, Results/All.lean, Results/Main.lean, gln-for-dummies/understanding_gln.md.",
       "parent": null
+    },
+    {
+      "title": "Terminology and notation",
+      "purpose": "Provide a plain-language, cross-linked dictionary for readers without a mathematics degree. Start with associated spectra and L-functions, explain the finite-matrix example and the point-count-to-Euler-factor chain, then cover notation and the guide’s arithmetic, spectral, probability, geometric and proof vocabulary. Distinguish overloaded terms and conventional versus repository-specific meanings. Primary sources: gln-for-dummies/terminology.md, gln-for-dummies/understanding_gln.md, Results/Clauses/Defs/Statement.lean.",
+      "parent": "gln for dummies: overview"
     },
     {
       "title": "Reading Lean definitions and proof assemblies",

@@ -1,5 +1,7 @@
 # Detailed mathematical notes and source appendices
 
+For unfamiliar words, use the [plain-language terminology guide](terminology.md), including the distinction between [associated spectra](terminology.md#associated-spectra) and [L-functions](terminology.md#l-function).
+
 The [video companion library](media/video_library.md) supplies conventional prerequisites for these appendices: linear algebra, probability, Galois theory, Riemann–Roch, p-adic comparison, covering spaces, and the specialist branches. Levels and scope are labeled beside each lecture.
 
 These appendices expand the [main learning guide](understanding_gln.md). They retain precise definitions, hypotheses, proof strategies, numerical examples, and source anchors across the repository's principal mathematical branches. The mathematics is taken as accurate for this exploration. Explanatory analogies, proof-strategy syntheses, and deductions are identified as such; small Python calculations are teaching examples created for the guide.

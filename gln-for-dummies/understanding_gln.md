@@ -6,16 +6,19 @@ This doc is designed to be viewed with [yelk](yelk-0.1.16-beta.3.zip)
 
 This guide takes the repository's mathematics as accurate, as requested. Its purpose is to explain the objects, the connections, and what the stated results make possible. It is a source-grounded learning guide, not an independent proof audit.
 
-The central idea is that an arithmetic object can have several very different descriptions: equations, symmetries represented by matrices, a family of polynomials indexed by primes, and an automorphic spectrum. The repository builds bridges between those descriptions and uses geometric signs, ranks, and intersection bounds to control the associated spectra and L-functions.
+The central idea is that an arithmetic object can have several very different descriptions: equations, symmetries represented by matrices, a family of polynomials indexed by primes, and an [automorphic spectrum](terminology.md#automorphic-spectrum). The repository builds bridges between those descriptions and uses geometric signs, ranks, and intersection bounds to control the [associated spectra](terminology.md#associated-spectra) and [L-functions](terminology.md#l-function).
 
-For a software engineer, the most useful initial analogy is **multiple implementations sharing a carefully specified mathematical interface**. At a good prime, that interface is usually a characteristic polynomial. The analogy helps organize the material; it is not a claim that the theory supplies an efficient compiler between all its objects.
+For a software engineer, the most useful initial analogy is **multiple implementations sharing a carefully specified mathematical interface**. At a good prime, that interface is usually a [characteristic polynomial](terminology.md#characteristic-polynomial). The analogy helps organize the material; it is not a claim that the theory supplies an efficient compiler between all its objects.
 
 ## How to use this guide
 
-Read Chapters 1–5 first. They develop the shared arithmetic/spectral interface through small computations. Chapters 6–9 explain the repository's distinctive Gaussian, ranked, code, and geometric constructions. Chapters 10–13 connect the other large branches. Chapter 14 explains how to read the Lean. The final chapters distinguish implications, algorithms, and interpretations.
+Read Chapters 1–5 first. They develop the shared arithmetic/spectral interface through small computations. Chapters 6–9 explain the repository's distinctive [Gaussian](terminology.md#gaussian), ranked, code, and geometric constructions. Chapters 10–13 connect the other large branches. Chapter 14 explains how to read the Lean. The final chapters distinguish implications, algorithms, and interpretations.
+
+New to the vocabulary? Use the [plain-language terminology guide](terminology.md), starting with [associated spectra](terminology.md#associated-spectra), [L-functions](terminology.md#l-function), and the [point-count-to-L-factor example](terminology.md#worked-bridge).
 
 Companions in this folder:
 
+- [Terminology and notation](terminology.md): plain-language definitions, examples, and distinctions between overloaded words.
 - [YouTube video companions](media/video_library.md): concept-by-concept background, with 3Blue1Brown preferred where available.
 - [Source map and reading route](source_map.md): every major branch and selected source entry points.
 - [Runnable Python examples](examples.py): standard library only; run `python3 examples.py`.
@@ -41,7 +44,7 @@ This is a teaching map. Its arrows summarize many theorems with hypotheses, rath
 
 > **Video companion — optional undergraduate prerequisites:** [Galois theory: Finite fields](https://www.youtube.com/watch?v=c6FlpordfDk) (Richard E Borcherds); [Galois theory: Field extensions](https://www.youtube.com/watch?v=HpzVD1l3Olw) (Richard E Borcherds). [More videos for this concept](media/video_library.md#arithmetic-galois).
 
-**Background.** A polynomial with integer coefficients can be evaluated over the integers, rationals, reals, complex numbers, or a finite field. Reducing modulo a prime changes the environment while preserving addition and multiplication.
+**Background.** A polynomial with integer coefficients can be evaluated over the integers, rationals, reals, complex numbers, or a [finite field](terminology.md#finite-residue-field). Reducing modulo a prime changes the environment while preserving addition and multiplication.
 
 For example, over the field \(\mathbb F_5=\{0,1,2,3,4\}\), arithmetic wraps modulo 5. The nonzero elements have inverses: \(2\cdot3=1\pmod5\). Prime moduli matter because this field property can fail for composite moduli.
 
@@ -58,7 +61,7 @@ for p in (5, 7, 31):
 
 The equation is fixed, but its behavior changes with the prime. Number theory asks how these observations fit together and what global structure explains them.
 
-For a number field \(F\), a finite extension of \(\mathbb Q\), the appropriate observations occur at prime ideals \(v\) of its ring of integers. The residue field has size \(q_v=p^f\), potentially a prime power. Throughout the guide, formulas written with \(p\) over \(\mathbb Q\) generalize using \(q_v\).
+For a [number field](terminology.md#number-field) \(F\), a finite extension of \(\mathbb Q\), the appropriate observations occur at [prime ideals](terminology.md#prime-ideal) \(v\) of its ring of integers. The [residue field](terminology.md#finite-residue-field) has size \(q_v=p^f\), potentially a prime power. Throughout the guide, formulas written with \(p\) over \(\mathbb Q\) generalize using \(q_v\).
 
 ### A richer example: counting an elliptic curve
 
@@ -107,28 +110,28 @@ This is an ordinary finite computation. The advanced problem is to understand th
 
 > **Video companion — background:** [Group theory, abstraction, and the 196,883-dimensional monster](https://www.youtube.com/watch?v=mH0oCDa74tE) (3Blue1Brown); [Representation theory: Introduction](https://www.youtube.com/watch?v=Q9OsEZV5YX8) (Richard E Borcherds). [More videos for this concept](media/video_library.md#arithmetic-galois).
 
-**Background.** A Galois automorphism permutes algebraic numbers while preserving all arithmetic relations over a specified base field. The absolute Galois group \(G_F=\operatorname{Gal}(\overline F/F)\) records these symmetries across every finite algebraic extension.
+**Background.** A [Galois automorphism](terminology.md#galois-group) permutes algebraic numbers while preserving all arithmetic relations over a specified base field. The absolute Galois group \(G_F=\operatorname{Gal}(\overline F/F)\) records these symmetries across every finite algebraic extension.
 
-A representation replaces a complicated symmetry by a matrix:
+A [representation](terminology.md#representation) replaces a complicated symmetry by a matrix:
 
 \[
 \rho:G_F\longrightarrow\mathrm{GL}_n(K),\qquad
 \rho(gh)=\rho(g)\rho(h).
 \]
 
-Changing basis conjugates every matrix by the same invertible matrix. Traces, determinants, and characteristic polynomials remain unchanged. Those invariants are therefore better interchange data than individual matrix entries.
+[Changing basis](terminology.md#change-of-basis) conjugates every matrix by the same invertible matrix. Traces, determinants, and characteristic polynomials remain unchanged. Those invariants are therefore better interchange data than individual matrix entries.
 
-An **irreducible** representation has no nonzero proper invariant subspace. A **semisimple** one is a direct sum of irreducibles. Merely being indecomposable does not imply irreducibility.
+An **[irreducible](terminology.md#irreducible)** representation has no nonzero [proper](terminology.md#projective-proper) invariant subspace. A **[semisimple](terminology.md#semisimple)** one is a direct sum of irreducibles. Merely being indecomposable does not imply irreducibility.
 
-An Artin representation has finite image. An \(\ell\)-adic geometric representation can have infinite image; continuity, ramification, and local Hodge conditions take over the finiteness role. Finite image, finite inertia image, and ramification at only finitely many primes are different properties.
+An [Artin representation](terminology.md#artin-geometric) has finite image. An \(\ell\)-adic [geometric representation](terminology.md#artin-geometric) can have infinite image; continuity, ramification, and local [Hodge](terminology.md#period-hodge) conditions take over the finiteness role. Finite image, finite [inertia](terminology.md#inertia-ramification) image, and ramification at only finitely many primes are different properties.
 
 ### Frobenius is the canonical local observation
 
 > **Video companion — undergraduate arithmetic background:** [Galois theory: Frobenius automorphism](https://www.youtube.com/watch?v=OeynencPfpg) (Richard E Borcherds). [More videos for this concept](media/video_library.md#elliptic-frobenius).
 
-For a finite field of size \(q\), the power map \(x\mapsto x^q\) acts on its extensions and algebraic closure, fixing the base field itself. A Frobenius element lifts the relevant residue symmetry into a Galois group. Its conjugacy class, rather than a distinguished matrix, is the natural datum.
+For a finite field of size \(q\), the power map \(x\mapsto x^q\) acts on its extensions and algebraic closure, fixing the base field itself. A [Frobenius element](terminology.md#frobenius) lifts the relevant residue symmetry into a Galois group. Its conjugacy class, rather than a distinguished matrix, is the natural datum.
 
-**Inertia** measures symmetry invisible after passing to the residue field. At an unramified prime, inertia acts trivially, so the representation's Frobenius polynomial is independent of lift choices.
+**Inertia** measures symmetry invisible after passing to the residue field. At an [unramified](terminology.md#inertia-ramification) prime, inertia acts trivially, so the representation's Frobenius polynomial is independent of lift choices.
 
 For the elliptic curve, one obtains a degree-two polynomial
 
@@ -174,7 +177,7 @@ The repository's two-way reciprocity interface is particularly explicit in [Auto
 
 ### What happens at the exceptional primes
 
-The good-prime polynomial is the easiest interface, but it is not the complete local story. At a ramified place, inertia matters. A Weil–Deligne parameter also includes a nilpotent operator recording monodromy/degeneration. At places above \(\ell\), de Rham/crystalline/semistable conditions supply additional comparison structure. At real and complex places, archimedean parameters supply gamma factors.
+The good-prime polynomial is the easiest interface, but it is not the complete local story. At a ramified place, inertia matters. A Weil–Deligne parameter also includes a nilpotent operator recording [monodromy](terminology.md#monodromy)/degeneration. At places above \(\ell\), [de Rham](terminology.md#period-ring)/crystalline/semistable conditions supply additional comparison structure. At real and complex places, archimedean parameters supply [gamma factors](terminology.md#gamma-factor).
 
 The repository's local Langlands, local-global compatibility, and weight-monodromy branches align these richer local descriptions. Thus “matches at almost every prime” is a useful first concept, while the final compatibility packages contain substantially more information.
 
@@ -204,11 +207,11 @@ You already know the pattern from Fourier analysis: an operator becomes simple i
 
 > **Video companion — optional graduate prerequisites:** [Modular forms: Introduction](https://www.youtube.com/watch?v=f8pjt9ivjjc) (Richard E Borcherds); [Modular forms: Hecke operators for forms](https://www.youtube.com/watch?v=i-WlIi6zTfY) (Richard E Borcherds). [More videos for this concept](media/video_library.md#fourier-automorphic).
 
-The underlying groups are often \(\mathrm{GL}_n\) over the adeles \(\mathbb A_F\). An adele combines the real/complex completions and all finite completions of a number field, with an integrality condition at almost every finite place. It is a restricted product, not a freely chosen independent value at every prime.
+The underlying groups are often \(\mathrm{GL}_n\) over the [adeles](terminology.md#adele) \(\mathbb A_F\). An adele combines the real/complex completions and all finite completions of a number field, with an integrality condition at almost every finite place. It is a restricted product, not a freely chosen independent value at every prime.
 
-Automorphic functions satisfy arithmetic invariance and analytic regularity/growth conditions on an adelic quotient. **Cuspidality** removes contributions detected by specified unipotent averages, separating the cuspidal spectrum from boundary/induced contributions.
+Automorphic functions satisfy arithmetic invariance and analytic regularity/growth conditions on an adelic quotient. **[Cuspidality](terminology.md#cusp-form)** removes contributions detected by specified unipotent averages, separating the cuspidal spectrum from boundary/induced contributions.
 
-At an unramified place, Hecke operators form a commuting algebra. Their joint eigenvalues are packaged as a multiset of **Satake parameters** \(\{u_{v,1},\ldots,u_{v,n}\}\). A multiset is appropriate because basis changes do not choose an ordering.
+At an unramified place, [Hecke operators](terminology.md#hecke-eigenform) form a commuting algebra. Their joint [eigenvalues](terminology.md#eigenvalue) are packaged as a multiset of **[Satake parameters](terminology.md#satake-parameters)** \(\{u_{v,1},\ldots,u_{v,n}\}\). A multiset is appropriate because basis changes do not choose an ordering.
 
 The core correspondence matches these spectral parameters to normalized Frobenius eigenvalues. The repository's ordinary adelic cusp-form and Hecke definitions appear in [Ramanujan/Statement.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Ramanujan/Statement.lean:26).
 
@@ -228,7 +231,7 @@ has size 1. Our elliptic-curve example has weight 1, so \((-1\pm2i)/\sqrt5\) lie
 
 ![Frobenius normalization](figures/frobenius-normalization.png)
 
-The raw companion matrix need not be unitary in the standard coordinate inner product. The eigenvalue statement is invariant under basis changes; a suitable invariant inner product is a separate part of the representation-theoretic picture.
+The raw companion matrix need not be [unitary](terminology.md#hilbert-space) in the standard coordinate inner product. The eigenvalue statement is invariant under basis changes; a suitable invariant inner product is a separate part of the representation-theoretic picture.
 
 ## 4. L-functions assemble the local fingerprints
 
@@ -249,7 +252,7 @@ For our elliptic curve at 5,
 L_5(s)=\frac{1}{1+2\cdot5^{-s}+5\cdot5^{-2s}}.
 \]
 
-At \(s=2\), its value is \(125/136\approx0.919118\). This is a local factor, not the global L-value.
+At \(s=2\), its value is \(125/136\approx0.919118\). This is a [local factor](terminology.md#local-factor), not the global L-value.
 
 A global L-function initially multiplies local factors in a right half-plane. The familiar special case is
 
@@ -263,24 +266,24 @@ The Python example approaches \(\zeta(2)=\pi^2/6\) by finite products: using pri
 
 > **Video companion — background:** [But what is the Riemann hypothesis? Visualizing the zeta function](https://www.youtube.com/watch?v=sD0NjbwqlYw) (3Blue1Brown). [More videos for this concept](media/video_library.md#lfunctions-rh).
 
-A completed L-function incorporates archimedean gamma factors, conductor factors, and the correct exceptional local factors. Analytic continuation extends it beyond the Euler product's initial domain. A functional equation relates it to a dual object. Removing prescribed poles yields an entire object whose zero locations can then be discussed precisely.
+A [completed L-function](terminology.md#completed-l-function) incorporates archimedean gamma factors, [conductor](terminology.md#conductor) factors, and the correct exceptional local factors. [Analytic continuation](terminology.md#analytic-continuation) extends it beyond the [Euler product](terminology.md#euler-product)'s initial domain. A [functional equation](terminology.md#functional-equation) relates it to a dual object. Removing prescribed [poles](terminology.md#zero-pole) yields an entire object whose zero locations can then be discussed precisely.
 
 These are different claims. Finite Euler-product calculations in \(\Re(s)>1\) do not establish continuation or zeros in the critical strip.
 
 **Repository result.** The top-level theorem [riemann_hypothesis_standard_and_pairs](/Users/chriswilson/yephworking/github/gln/Results/Main.lean:132) bundles standard, isobaric, and pair L-function conclusions and includes Mathlib's ordinary `RiemannHypothesis`. Its concrete analytic contract is [GrandRiemannHypothesis/Statement.lean](/Users/chriswilson/yephworking/github/gln/Results/Clauses/LFunctions/GrandRiemannHypothesis/Statement.lean:22): entire completion, functional equation, zero line, conductor, dual parameters, and poles.
 
-Normalization matters again. The unitary critical line is \(\Re(s)=1/2\). For an unnormalized pure weight-\(w\) arithmetic L-function, the corresponding center is \((w+1)/2\). An elliptic-curve L-function therefore has arithmetic center 1. General norm twists shift zero lines; the repository explicitly tracks these shifts.
+Normalization matters again. The unitary [critical line](terminology.md#critical-line) is \(\Re(s)=1/2\). For an unnormalized pure weight-\(w\) arithmetic L-function, the corresponding center is \((w+1)/2\). An elliptic-curve L-function therefore has arithmetic center 1. General norm twists shift zero lines; the repository explicitly tracks these shifts.
 
 ## 5. Functoriality: operations survive translation
 
 > **Video companion — graduate prerequisites:** [Commutative algebra 20 Tensor products review](https://www.youtube.com/watch?v=608Do21fx9A) (Richard E Borcherds); [Categories 1 Introduction](https://www.youtube.com/watch?v=JOp7mH72Jlg) (Richard E Borcherds). [More videos for this concept](media/video_library.md#tensor-functoriality).
 
-Suppose arithmetic data and automorphic data describe the same representation. Then operations on representations should produce corresponding operations on automorphic objects. This is the organizing idea behind functoriality.
+Suppose arithmetic data and automorphic data describe the same representation. Then operations on representations should produce corresponding operations on automorphic objects. This is the organizing idea behind [functoriality](terminology.md#functoriality).
 
 | Operation | Eigenvalue rule | Rank rule | Arithmetic/automorphic interpretation |
 |---|---|---|---|
-| Direct sum | Combine multisets | Add | Semisimple sum / isobaric sum |
-| Tensor product | All \(\alpha_i\beta_j\) | Multiply | Pair construction / tensor lift |
+| Direct sum | Combine multisets | Add | Semisimple sum / [isobaric sum](terminology.md#isobaric-multiplicity) |
+| [Tensor product](terminology.md#tensor-product) | All \(\alpha_i\beta_j\) | Multiply | Pair construction / tensor lift |
 | Symmetric power, rank 2 | \(\alpha^{m-j}\beta^j\), \(0\le j\le m\) | \(m+1\) | Symmetric-power lift |
 | Dual | Invert eigenvalues | Same | Dual representation / contragredient |
 | Base change at an unramified residue degree \(f\) | \(\alpha_i^f\) | Same | Restriction to a larger field |
@@ -293,7 +296,7 @@ At 5, the tensor square of our two-dimensional example has eigenvalues
 =-3-4i,\;5,\;5,\;-3+4i.
 \]
 
-Its trace is \((-2)^2=4\), determinant is \(5^4=625\), and every eigenvalue has absolute value 5. Divide by 5 for unitary normalization: tensoring two weight-one objects produces weight two.
+Its [trace](terminology.md#trace) is \((-2)^2=4\), [determinant](terminology.md#determinant) is \(5^4=625\), and every eigenvalue has absolute value 5. Divide by 5 for unitary normalization: tensoring two weight-one objects produces weight two.
 
 The tensor square is generally reducible: in characteristic zero,
 
@@ -301,7 +304,7 @@ The tensor square is generally reducible: in characteristic zero,
 V\otimes V=\operatorname{Sym}^2V\oplus\wedge^2V.
 \]
 
-Here the symmetric square has eigenvalues \(-3-4i,5,-3+4i\), while the exterior square contributes the other 5. A functorial lift need not be a single cuspidal form. Its constituents can form an isobaric sum; irreducibility is the relevant criterion for a single cuspidal constituent.
+Here the [symmetric square](terminology.md#tensor-product) has eigenvalues \(-3-4i,5,-3+4i\), while the [exterior square](terminology.md#tensor-product) contributes the other 5. A functorial lift need not be a single cuspidal form. Its constituents can form an isobaric sum; irreducibility is the relevant criterion for a single cuspidal constituent.
 
 **Repository result.** [Corollaries/Statement.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Corollaries/Statement.lean:59) formulates broad weak functoriality through homomorphisms of matrix groups. [RepresentationTheorems.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Corollaries/RepresentationTheorems.lean:87) gives constituent/cuspidality criteria. The top-level [functoriality_all_representations](/Users/chriswilson/yephworking/github/gln/Results/Main.lean:170) carries the more extensive assembled statements.
 
@@ -309,7 +312,7 @@ Here the symmetric square has eigenvalues \(-3-4i,5,-3+4i\), while the exterior 
 
 ## 6. The unusual foundation: real-valued rank and probability
 
-The repository does not start every construction with an ordinary finite-dimensional vector space. Its `Lin` structure begins with an additive group and selected subgroups of finite powers, with specified behavior under integer-matrix maps. Additional structures supply rank, sites, tensor products, degrees, and completion.
+The repository does not start every construction with an ordinary finite-dimensional vector space. Its [`Lin`](terminology.md#lin-world) structure begins with an additive group and selected subgroups of finite powers, with specified behavior under integer-matrix maps. Additional structures supply rank, sites, tensor products, degrees, and completion.
 
 ### Rank as normalized dimension
 
@@ -321,7 +324,7 @@ The repository does not start every construction with an ordinary finite-dimensi
 \operatorname{rk}(V)=\dim(V)/N.
 \]
 
-Then a 30-dimensional subspace of \(\mathbb C^{100}\) has rank 0.3. A real-valued rank is natural when taking limits of such normalized dimensions.
+Then a 30-dimensional subspace of \(\mathbb C^{100}\) has rank 0.3. A [real-valued rank](terminology.md#rank) is natural when taking limits of such normalized dimensions.
 
 **Repository definition.** Rank satisfies exactness and a modular identity:
 
@@ -330,7 +333,7 @@ Then a 30-dimensional subspace of \(\mathbb C^{100}\) has rank 0.3. A real-value
 =\operatorname{rk}(A)+\operatorname{rk}(B).
 \]
 
-Here \(\vee\) is span/sum and \(\wedge\) is intersection. A rank metric is
+Here \(\vee\) is span/sum and \(\wedge\) is intersection. A [rank metric](terminology.md#rank) is
 
 \[
 d(A,B)=\operatorname{rk}(A\vee B)-\operatorname{rk}(A\wedge B).
@@ -344,15 +347,15 @@ See [LinearAlgebra/Basic.lean](/Users/chriswilson/yephworking/github/gln/Gaussia
 
 > **Video companion — background:** [Why "probability of 0" does not mean "impossible"](https://www.youtube.com/watch?v=ZA4JkHKZM50) (3Blue1Brown); [Abstract vector spaces](https://www.youtube.com/watch?v=TgKwz5Ikpc8) (3Blue1Brown). [More videos for this concept](media/video_library.md#rank-flags).
 
-A flag here is a decreasing family of subspaces indexed by a real threshold. Its law satisfies
+A [flag](terminology.md#flag-filtration) here is a decreasing family of subspaces indexed by a real threshold. Its law satisfies
 
 \[
 \mu([t,\infty))=\operatorname{rk}(Y(t)).
 \]
 
-When total rank is 1, the right side behaves exactly like a probability tail. Intersections of threshold subspaces encode joint laws. Moments, covariance, and an \(L^2\)-style distance can then be expressed geometrically.
+When total rank is 1, the right side behaves exactly like a probability tail. Intersections of threshold subspaces encode joint laws. Moments, [covariance](terminology.md#moments), and an \(L^2\)-style distance can then be expressed geometrically.
 
-For a finite toy with weights \([-2,-1,0,0,1,3]\), let \(Y(t)\) be the span of the coordinate vectors whose weights are at least \(t\). Then \(\operatorname{rk}Y(1)=2/6\), and \(\operatorname{rk}Y(0)=4/6\). Ordinary rank is 6 and degree is 1; normalized rank is 1 and normalized degree is \(1/6\). The slope is \(1/6\) under either consistent normalization.
+For a finite toy with weights \([-2,-1,0,0,1,3]\), let \(Y(t)\) be the span of the coordinate vectors whose weights are at least \(t\). Then \(\operatorname{rk}Y(1)=2/6\), and \(\operatorname{rk}Y(0)=4/6\). Ordinary rank is 6 and degree is 1; normalized rank is 1 and normalized degree is \(1/6\). The [slope](terminology.md#degree-slope) is \(1/6\) under either consistent normalization.
 
 See [Flag/Defs.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Flag/Defs.lean:9).
 
@@ -370,23 +373,23 @@ have variances 5 and covariance \(1\cdot2+2(-1)=0\). Because they are jointly Ga
 
 ![Rank and Gaussian readings](figures/rank-and-gaussian.png)
 
-In the source, readings are finitary observations or partitions of a finite data space. Two records are equivalent when a reading cannot distinguish them. Entropy measures the information revealed. The Gaussian construction assigns flags with specified normal laws and covariance, with distances controlled by conditional entropies.
+In the source, readings are finitary observations or partitions of a finite data space. Two records are equivalent when a reading cannot distinguish them. [Entropy](terminology.md#entropy) measures the information revealed. The Gaussian construction assigns flags with specified normal laws and covariance, with distances controlled by conditional entropies.
 
 For an equipartition into two equal classes, the reading entropy is \(\log2\); two independent fair-bit readings jointly reveal \(\log4\). The specialized reading-space construction can turn these into independent Gaussian coordinates with variance \(\log2\).
 
 See [Readings/Defs.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Motives/Readings/Defs.lean:44) and [SpacesOfReadings.lean](/Users/chriswilson/yephworking/github/gln/Motives/AbelianVarieties/Shtukas/PrimesAndReadings/SpacesOfReadings.lean:14).
 
-**Interpretation.** This is an information-to-geometry interface: observations become geometric subobjects; their ranks and intersections remember probabilities and correlations. It is richer than simulating normal variables because it must also support exact maps, tensor operations, arithmetic heights, and limits.
+**Interpretation.** This is an information-to-geometry interface: observations become geometric [subobjects](terminology.md#subspace-subobject); their ranks and intersections remember probabilities and correlations. It is richer than simulating normal variables because it must also support exact maps, tensor operations, arithmetic heights, and limits.
 
 **Naming caution.** A separate proposition called `Gaussian` in `FormsAsCovers/Statement.lean` refers to the field \(\mathbb Q(i)\), the fourth cyclotomic field. The normal-distribution foundation and that field-specific proposition are distinct uses of the same adjective.
 
 ### Sites, height, degree, and slope
 
-Sites organize independent coordinates/support. Rank multiplies for tensor products on disjoint sites. Height records an arithmetic cost; degree is defined using volume minus height. Slope is degree divided by rank. Completeness and conservative extensions let constructions survive limiting operations.
+Sites organize independent coordinates/support. Rank multiplies for tensor products on disjoint sites. [Height](terminology.md#height) records an arithmetic cost; degree is defined using volume minus height. Slope is degree divided by rank. Completeness and [conservative extensions](terminology.md#conservative-realization) let constructions survive limiting operations.
 
 **Interpretation.** For a data engineer, sites resemble independent partitions of resources, rank resembles normalized information capacity, and height resembles a cost semantics. These are analogies. Rank is not defined to equal Shannon entropy, and arithmetic height is not runtime or memory usage.
 
-The combined ambient structure is `World`: [TensorSubobjectAxioms.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean:97).
+The combined ambient structure is [`World`](terminology.md#lin-world): [TensorSubobjectAxioms.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean:97).
 
 ## 7. Riemann–Roch becomes a realization theorem
 
@@ -394,9 +397,9 @@ The combined ambient structure is `World`: [TensorSubobjectAxioms.lean](/Users/c
 
 > **Video companion — classical graduate background:** [Riemann Roch  (Introduction)](https://www.youtube.com/watch?v=uRfbnJ2a-Bs) (Richard E Borcherds). [More videos for this concept](media/video_library.md#riemann-roch).
 
-When solving linear equations, one predicts the number of free parameters by subtracting independent constraints from available variables. Geometry has a refined version: Riemann–Roch relates sections, obstructions, degree, and rank. A **section** is a compatible choice of local values; it is closer to a solution satisfying all gluing conditions than to an arbitrary vector.
+When solving linear equations, one predicts the number of free parameters by subtracting independent constraints from available variables. Geometry has a refined version: [Riemann–Roch](terminology.md#riemann-roch) relates sections, obstructions, degree, and rank. A **[section](terminology.md#section)** is a compatible choice of local values; it is closer to a solution satisfying all gluing conditions than to an arbitrary vector.
 
-The repository's slope formulas make this accessible. For the relevant saturated sheaf pair with slope distribution \(\nu\), its variational quantities have the form
+The repository's slope formulas make this accessible. For the relevant saturated [sheaf](terminology.md#sheaf) pair with slope distribution \(\nu\), its variational quantities have the form
 
 \[
 H^0(w)=\int\max(\lambda+w,0)\,d\nu(\lambda),\qquad
@@ -428,7 +431,7 @@ Initially these \(H^0,H^1\) are variational quantities. **Repository result:** T
 
 Here the displayed identity suppresses the stage parameter \(k\), applies to admissible \(F\), and uses \(0\le w\le k\). The construction preserves the structural operations needed later: intersections, constants, tensor behavior, generation, and controlled exactness. It does not merely predict a number of solutions; it supplies a coherent setting in which the predicted ranks are realized.
 
-The proof chooses increasingly accurate finite stages, preserves the required structure through conservative extensions, rescales, and takes an ultralimit. The limit removes approximation errors. This is an existence/realization argument, not a finite numerical recipe produced by the examples.
+The proof chooses increasingly accurate finite stages, preserves the required structure through conservative extensions, rescales, and takes an [ultralimit](terminology.md#limit-ultralimit). The limit removes approximation errors. This is an existence/realization argument, not a finite numerical recipe produced by the examples.
 
 See [Statement/Curves.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Statement/Curves.lean:19), [RiemannRoch/Defs.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/RiemannRoch/Defs.lean:38), and [RiemannRoch/Main.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/RiemannRoch/Main.lean:85).
 
@@ -438,13 +441,13 @@ See [Statement/Curves.lean](/Users/chriswilson/yephworking/github/gln/GaussianMo
 
 > **Video companion — continuous-flow intuition:** [How (and why) to raise e to the power of a matrix](https://www.youtube.com/watch?v=O85OWBJ2ayo) (3Blue1Brown). [More videos for this concept](media/video_library.md#flows-transforms).
 
-A flow group \(Z\) has a real position map and compact phase/symmetry directions. Multiplication adds position. Arithmetic prime labels satisfy
+A [flow group](terminology.md#flow) \(Z\) has a real position map and compact phase/symmetry directions. Multiplication adds position. Arithmetic prime labels satisfy
 
 \[
 \operatorname{pos}(\operatorname{cls}(p))=\log p.
 \]
 
-Consequently multiplying by \(p\) becomes shifting logarithmic time by \(\log p\). A theta code is an appropriately regular family of subspaces with height growth and prime congruence relations. It remembers both global scale and the local place attached to each prime.
+Consequently multiplying by \(p\) becomes shifting logarithmic time by \(\log p\). A [theta code](terminology.md#theta-code) is an appropriately regular family of subspaces with height growth and prime congruence relations. It remembers both global scale and the local place attached to each prime.
 
 Here “code” means a structured arithmetic family, not automatically an error-correcting code. Likewise the formal theta family is not simply the classical theta series \(\sum_n e^{-\pi n^2t}\), although classical theta/Poisson ideas offer useful motivation.
 
@@ -471,7 +474,7 @@ The visible proof spine is:
 
 1. Gaussian/ranked foundations supply arithmetic codes and coherent section spaces.
 2. Translated graph kernels turn orbit crossings into independent geometric constraints.
-3. A generalized Bézout argument bounds how many crossing constraints fit within the height budget.
+3. A generalized [Bézout](terminology.md#hodge-sign) argument bounds how many crossing constraints fit within the height budget.
 4. Prime labels identify the relevant periodic orbit contributions.
 5. The crossing bound yields a Weil-type prime/test-function inequality with a square-root scale.
 6. Mellin/Laplace transforms turn the inequality into vanishing residue obstructions in \(1/2<\Re(s)<1\).
@@ -497,7 +500,7 @@ It preserves norm for every \(t\) precisely when \(\Re\rho=1/2\).
 
 This calculation explains why constructing the right positive/unitary geometric realization is powerful. Merely declaring an operator unitary would not prove that its spectrum is the desired zero set; establishing the realization is the substantive mathematical work.
 
-At all ranks, the repository constructs shtuka structures and uses Hodge/intersection sign relations. An offending zero would provide classes whose required intersection relations are incompatible with those signs. See [AllRanks/Main.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/Main.lean:7) and [HodgeSign/NoPairOfClasses.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/HodgeSign/NoPairOfClasses.lean:11).
+At all ranks, the repository constructs [shtuka](terminology.md#shtuka) structures and uses Hodge/intersection sign relations. An offending zero would provide classes whose required intersection relations are incompatible with those signs. See [AllRanks/Main.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/Main.lean:7) and [HodgeSign/NoPairOfClasses.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/HodgeSign/NoPairOfClasses.lean:11).
 
 The separate `PlanarCrossing` machinery contributes to a foundational seed/charged-bit existence construction. It should not be confused with the arithmetic periodic-orbit crossing estimate above.
 
@@ -507,9 +510,9 @@ The separate `PlanarCrossing` machinery contributes to a foundational seed/charg
 
 | Statement | What it controls | Useful mental model |
 |---|---|---|
-| Ramanujan/temperedness | Size of each normalized local spectral parameter | Per-observation magnitude bound |
-| Selberg bound | Lower bound for the relevant Laplace spectrum | Excluding low-frequency exceptional modes |
-| Sato–Tate | Distribution of normalized prime fingerprints | Long-run law across primes |
+| Ramanujan/[temperedness](terminology.md#ramanujan-tempered) | Size of each normalized local spectral parameter | Per-observation magnitude bound |
+| [Selberg](terminology.md#selberg) bound | Lower bound for the relevant Laplace spectrum | Excluding low-frequency exceptional modes |
+| [Sato–Tate](terminology.md#sato-tate) | Distribution of normalized prime fingerprints | Long-run law across primes |
 | RH-type statements | Zero locations and associated cancellation/error estimates | Constraints on collective oscillation |
 
 For determinant-one rank two, unit-circle parameters can be written \(e^{\pm i\theta}\), so the normalized trace is \(2\cos\theta\in[-2,2]\). A Sato–Tate law can say how those traces fill the interval. For an \(\mathrm{SU}(2)\) law, the density is
@@ -530,7 +533,7 @@ This finite sample illustrates the distinction between a magnitude bound and a d
 
 > **Video companion — topological prerequisite:** [Covering Spaces](https://www.youtube.com/watch?v=HXtI9_l1L9A) (NPTEL-NOC IITM). [More videos for this concept](media/video_library.md#covers-anabelian).
 
-A cover carries symmetry; a representation of its symmetry group produces matrices; Frobenius elements in that group yield prime-indexed eigenvalues. **Repository result:** an automorphic eigenform can be represented this way, with its Satake parameters matching those Frobenius spectra at almost every place in the basic statement. More extensive every-place compatibility appears in the assembled results.
+A [cover](terminology.md#cover) carries symmetry; a representation of its symmetry group produces matrices; Frobenius elements in that group yield prime-indexed eigenvalues. **Repository result:** an automorphic eigenform can be represented this way, with its Satake parameters matching those Frobenius spectra at almost every place in the basic statement. More extensive every-place compatibility appears in the assembled results.
 
 See [FormsAsCovers/Statement.lean](/Users/chriswilson/yephworking/github/gln/GaussianModel/FormsAsCovers/Statement.lean:14) and [Results.cusp_forms_are_covers](/Users/chriswilson/yephworking/github/gln/Results/Main.lean:122).
 
@@ -562,7 +565,7 @@ grow in the real metric but converge to \(-1/4\) in \(\mathbb Q_5\), because \(4
 
 > **Video companion — optional graduate background:** [Programa de Doutorado: Teoria de Hodge - Aula 01](https://www.youtube.com/watch?v=VIU1kKIo_74) (Instituto de Matemática Pura e Aplicada); [Weil conjectures 6: etale cohomology of a curve](https://www.youtube.com/watch?v=LP9e-z4BD5M) (Richard E Borcherds). [More videos for this concept](media/video_library.md#hodge-cohomology).
 
-A variety yields several linear-algebraic views: topological/Betti cohomology, differential-form/de Rham cohomology, and étale/\(\ell\)-adic cohomology with Galois action. Period rings are comparison environments in which these views can be related while retaining filtrations and symmetries.
+A variety yields several linear-algebraic views: topological/Betti [cohomology](terminology.md#cohomology), differential-form/de Rham cohomology, and [étale](terminology.md#etale)/\(\ell\)-adic cohomology with Galois action. [Period rings](terminology.md#period-ring) are comparison environments in which these views can be related while retaining filtrations and symmetries.
 
 **Interpretation.** A period ring resembles a sufficiently rich common execution environment for two representations of the same mathematical object. The comparison preserves far more than raw dimension: it tracks filtrations, Frobenius, monodromy, and Galois actions.
 
@@ -574,17 +577,17 @@ The source has `PadicHodgeTheory/PeriodRings`, local/global de Rham theory, and 
 
 **Repository result.** Its broad automorphy formulation requires positive rank, continuity, irreducibility, ramification at only finitely many primes, and a de Rham condition. It supplies an automorphic object with twists, weights, and local matching tracked explicitly. See [Automorphy/NumberFields/Statement.lean](/Users/chriswilson/yephworking/github/gln/Reciprocity/FontaineMazur/Automorphy/NumberFields/Statement.lean:13).
 
-The theorem named `ArithmeticRepresentationsAreDeRham` also has substantial hypotheses: a fixed number field of Frobenius coefficients, integrality, purity under every complex embedding, semisimplicity, continuity, and finite ramification. It is not a statement about arbitrary continuous representations. See [DeRham/Global/Statement.lean](/Users/chriswilson/yephworking/github/gln/PadicHodgeTheory/DeRham/Global/Statement.lean:9).
+The theorem named `ArithmeticRepresentationsAreDeRham` also has substantial hypotheses: a fixed number field of Frobenius coefficients, integrality, [purity](terminology.md#weight-purity) under every complex embedding, semisimplicity, continuity, and finite ramification. It is not a statement about arbitrary continuous representations. See [DeRham/Global/Statement.lean](/Users/chriswilson/yephworking/github/gln/PadicHodgeTheory/DeRham/Global/Statement.lean:9).
 
 ### Finite-image Artin results and the proof machinery
 
 For finite-image representations, the repository supplies Strong Artin matching with automorphic forms and analytic Artin/Dedekind consequences. Irreducible constituents correspond to cuspidal constituents. In the holomorphy statement the nontriviality qualification matters: a trivial constituent supplies the familiar zeta-type pole rather than an entire factor. See [StrongArtinDedekind.lean](/Users/chriswilson/yephworking/github/gln/ArtinConjecture/GaloisFields/Statements/MainTheorems/StrongArtinDedekind.lean:13).
 
-The large `ArtinConjecture` and `Reciprocity` trees develop families, deformation, cohomology, and patching rather than simply listing the dictionary. A deformation ring parametrizes nearby representations satisfying prescribed relations and local conditions. A Hecke ring parametrizes compatible operator eigensystems. Patching builds coherent limiting complexes/modules from controlled levels and forces the arithmetic point into their automorphic support: automorphic data must actually occur there.
+The large `ArtinConjecture` and `Reciprocity` trees develop families, deformation, cohomology, and [patching](terminology.md#deformation-patching) rather than simply listing the dictionary. A [deformation ring](terminology.md#deformation-patching) parametrizes nearby representations satisfying prescribed relations and local conditions. A Hecke ring parametrizes compatible operator eigensystems. Patching builds coherent limiting complexes/modules from controlled levels and forces the arithmetic point into their automorphic support: automorphic data must actually occur there.
 
 **Interpretation.** Think of a family of compatible finite snapshots with exact transition maps. Constructing the global object requires consistency across the entire family, not merely a good fit at each isolated snapshot. The source uses Artinian quotient stages, complete local rings, cochain complexes, and limiting arguments to enforce that consistency. It should not be described as a numerical regression or an executable approximation algorithm.
 
-A related strategy is potential automorphy: first extend the field until the representation has manageable local structure, prove automorphy there, then descend through controlled field extensions. Soluble layers allow an extension to be handled in stages. Ordinary regular-weight statements provide one organized starting point; the all-weights machinery supplies additional bridges and comparisons.
+A related strategy is [potential automorphy](terminology.md#deformation-patching): first extend the field until the representation has manageable local structure, prove automorphy there, then descend through controlled field extensions. Soluble layers allow an extension to be handled in stages. Ordinary regular-weight statements provide one organized starting point; the all-weights machinery supplies additional bridges and comparisons.
 
 Representative proof entries are [Patching/FamilyRing.lean](/Users/chriswilson/yephworking/github/gln/ArtinConjecture/GaloisFields/Families/Patching/FamilyRing.lean:9), [ComplexesExistence.lean](/Users/chriswilson/yephworking/github/gln/ArtinConjecture/GaloisFields/Families/Patching/ComplexesExistence.lean:11), and [Support/Main.lean](/Users/chriswilson/yephworking/github/gln/ArtinConjecture/AllFields/Assembly/Support/Main.lean:90). The appendix describes their assembly in more detail.
 
@@ -592,11 +595,11 @@ Representative proof entries are [Patching/FamilyRing.lean](/Users/chriswilson/y
 
 > **Video companion — abelian-variety prerequisite, then optional specialist motives context:** [Barry Mazur, Abelian Varieties Lecture 1](https://www.youtube.com/watch?v=cIgkz0_pVL0) (Clay Mathematics Institute); [Richard Hain - 1/4 Universal mixed elliptic motives](https://www.youtube.com/watch?v=jq4UkIzEkYY) (Institut des Hautes Etudes Scientifiques (IHES)). [More videos for this concept](media/video_library.md#motives-shtukas).
 
-A useful introductory view of a motive is the shared arithmetic information realized by these different cohomology theories. The repository works with concrete compatible systems, Frobenius data, weights, geometric realizations, and later motive/projector categories.
+A useful introductory view of a [motive](terminology.md#motive) is the shared arithmetic information realized by these different cohomology theories. The repository works with concrete [compatible systems](terminology.md#compatible-system), Frobenius data, weights, geometric realizations, and later motive/projector categories.
 
 Purity of weight \(w\) requires algebraic eigenvalues whose every complex conjugate has size \(q^{w/2}\). This is stronger than a bound in one chosen embedding. Compatible systems express independence of \(\ell\): matrices over different \(\ell\)-adic fields share common good-prime polynomials.
 
-An elliptic curve has a two-dimensional Tate module after tensoring with \(\mathbb Q_\ell\). A \(g\)-dimensional abelian variety has dimension \(2g\). An abelian variety over \(\mathbb C\) looks analytically like \(\mathbb C^g/\Lambda\) with a rank-\(2g\) lattice and the additional algebraic/polarization conditions. Periods describe this lattice; torsion systems describe the arithmetic representation.
+An elliptic curve has a two-dimensional [Tate module](terminology.md#tate-module) after tensoring with \(\mathbb Q_\ell\). A \(g\)-dimensional abelian variety has dimension \(2g\). An abelian variety over \(\mathbb C\) looks analytically like \(\mathbb C^g/\Lambda\) with a rank-\(2g\) lattice and the additional algebraic/polarization conditions. Periods describe this lattice; torsion systems describe the arithmetic representation.
 
 ### Reconstruction from a small trace bound
 
@@ -622,7 +625,7 @@ Introduce a shtuka as an object encoding a controlled modification together with
 
 A single matrix or cohomology space loses information. The system of all finite étale covers retains noncommutative information: how sheets permute, how covers refine each other, and how arithmetic symmetries act.
 
-For a geometrically connected curve \(X/F\), the arithmetic fundamental group fits into
+For a geometrically connected curve \(X/F\), the arithmetic [fundamental group](terminology.md#fundamental-group) fits into
 
 \[
 1\longrightarrow\pi_1(X_{\overline F})
@@ -632,7 +635,7 @@ For a geometrically connected curve \(X/F\), the arithmetic fundamental group fi
 
 The geometric group remembers covering topology; the quotient records the field's symmetries. Abelianization discards commutators, much as aggregate statistics discard ordering and interaction information.
 
-**Interpretation.** Anabelian reconstruction asks whether the complete arithmetic covering protocol determines the underlying geometry. Retaining all finite covers and their compatibility is closer to retaining a rich behavioral specification than to retaining one checksum.
+**Interpretation.** [Anabelian](terminology.md#anabelian-section) reconstruction asks whether the complete arithmetic covering protocol determines the underlying geometry. Retaining all finite covers and their compatibility is closer to retaining a rich behavioral specification than to retaining one checksum.
 
 ### Rational points become sections
 
@@ -664,7 +667,7 @@ See [RationalPoints/Statement/Theorems.lean](/Users/chriswilson/yephworking/gith
 
 A differential equation with rational coefficients can have algebraic solutions, such as \(y=\sqrt x\), or transcendental ones, such as \(e^x\). Reducing the equation modulo primes reveals additional structure because repeated differentiation behaves differently in characteristic \(p\).
 
-For a connection \(\nabla\), p-curvature measures the difference between \(\nabla_D^p\) and \(\nabla_{D^p}\). It is distinct from ordinary analytic curvature.
+For a [connection](terminology.md#connection) \(\nabla\), [p-curvature](terminology.md#p-curvature) measures the difference between \(\nabla_D^p\) and \(\nabla_{D^p}\). It is distinct from ordinary analytic curvature.
 
 The repository gives a concrete polynomial-matrix recurrence for
 
@@ -710,9 +713,9 @@ The few displayed primes illustrate a mechanism. They do not establish an “all
 
 > **Video companion — introductory research survey:** [An introduction to the abc conjecture - Héctor Pastén Vásquez](https://www.youtube.com/watch?v=vJA46YNhNeY) (Institute for Advanced Study). [More videos for this concept](media/video_library.md#abc-heights).
 
-For a reduced rational \(u/v\), logarithmic height is roughly \(\log\max(|u|,|v|)\). It plays a role analogous to bit length. Number-field discriminants measure a different arithmetic complexity related to ramification.
+For a reduced rational \(u/v\), logarithmic height is roughly \(\log\max(|u|,|v|)\). It plays a role analogous to bit length. Number-field [discriminants](terminology.md#discriminant) measure a different arithmetic complexity related to ramification.
 
-For an integer \(m\), its radical \(\operatorname{rad}(m)\) is the product of its distinct prime divisors. It remembers prime support while forgetting exponents. Thus \(\operatorname{rad}(2^3 3^2)=6\).
+For an integer \(m\), its [radical](terminology.md#radical-abc) \(\operatorname{rad}(m)\) is the product of its distinct prime divisors. It remembers prime support while forgetting exponents. Thus \(\operatorname{rad}(2^3 3^2)=6\).
 
 The abc statement compares the size of a coprime additive relation \(a+b=c\) with the distinct-prime support of \(abc\):
 
@@ -730,7 +733,7 @@ The visible proof architecture converts a hypothetical excessive-height point to
 
 > **Video companion — graduate background:** [Math 679 / Lecture 3: Abelian varieties (analytic theory)](https://www.youtube.com/watch?v=5RClT-nQvSY) (Andrew Snowden); [Barry Mazur, Abelian Varieties Lecture 1](https://www.youtube.com/watch?v=cIgkz0_pVL0) (Clay Mathematics Institute). [More videos for this concept](media/video_library.md#abelian-periods).
 
-An isogeny is a surjective homomorphism of abelian varieties with finite kernel. Period estimates, height bounds, and small lattice generators constrain which isogenies and endomorphisms can occur. Mumford–Tate comparisons connect symmetries visible in complex Hodge/period data to those visible in \(p\)-adic Galois data.
+An [isogeny](terminology.md#isogeny) is a surjective homomorphism of abelian varieties with finite kernel. Period estimates, height bounds, and small lattice generators constrain which isogenies and endomorphisms can occur. [Mumford–Tate](terminology.md#mumford-tate) comparisons connect symmetries visible in complex Hodge/period data to those visible in \(p\)-adic Galois data.
 
 The `AbelianVarieties` branch develops theta coordinates, period bounds, isogeny estimates, Hodge/Tate comparisons, and uniform bounds. Some intermediate statements have explicit hypotheses such as `_OfAbc`; those are interfaces to be supplied by earlier results, not assumptions to silently delete when reading a single file.
 
@@ -758,7 +761,7 @@ Zilber–Pink theory studies these atypical intersections with **special** loci,
 
 so \(x=e^{\pm i\pi/3}\), and \(y\) is its conjugate. Exactly two points remain. This is an elementary exceptional-intersection example, not the general theorem's proof.
 
-**Repository results.** The Siegel/Shimura branches define defect, optimal subvarieties, and atypical dimension inequalities, then state finiteness and effective bounds. See [Siegel/Statement.lean](/Users/chriswilson/yephworking/github/gln/ZilberPink/Siegel/Statement.lean:56), [Siegel/Assembly/Main.lean](/Users/chriswilson/yephworking/github/gln/ZilberPink/Siegel/Assembly/Main.lean:812), and [SiegelEffective/Statement.lean](/Users/chriswilson/yephworking/github/gln/ZilberPink/SiegelEffective/Statement.lean:34). Torus and elliptic-power interfaces carry their own relative-height or curve hypotheses.
+**Repository results.** The Siegel/Shimura branches define [defect](terminology.md#special-defect), optimal subvarieties, and atypical dimension inequalities, then state finiteness and effective bounds. See [Siegel/Statement.lean](/Users/chriswilson/yephworking/github/gln/ZilberPink/Siegel/Statement.lean:56), [Siegel/Assembly/Main.lean](/Users/chriswilson/yephworking/github/gln/ZilberPink/Siegel/Assembly/Main.lean:812), and [SiegelEffective/Statement.lean](/Users/chriswilson/yephworking/github/gln/ZilberPink/SiegelEffective/Statement.lean:34). Torus and elliptic-power interfaces carry their own relative-height or curve hypotheses.
 
 ### Resolution supplies robust geometric inputs
 
@@ -766,7 +769,7 @@ so \(x=e^{\pm i\pi/3}\), and \(y\) is its conjugate. Exactly two points remain. 
 
 The algebraic-geometry infrastructure develops blowups, flattening, compactification, and characteristic-zero resolution compatible with the indicated smooth maps and field changes.
 
-For the cusp \(y^2=x^3\), use the blowup chart \(y=ux\). Removing the exceptional factor gives the strict transform \(u^2=x\), parametrized by \(x=u^2,y=u^3\), a smooth curve. This one chart illustrates separating a singular direction; a complete functorial resolution theorem also controls the exceptional locus, centers, gluing, and compatibility.
+For the cusp \(y^2=x^3\), use the [blowup](terminology.md#blowup-resolution) chart \(y=ux\). Removing the exceptional factor gives the strict transform \(u^2=x\), parametrized by \(x=u^2,y=u^3\), a smooth curve. This one chart illustrates separating a singular direction; a complete functorial resolution theorem also controls the exceptional locus, centers, gluing, and compatibility.
 
 See [Resolution/Statement.lean](/Users/chriswilson/yephworking/github/gln/AlgebraicGeometry/Resolution/Statement.lean:123) and [MainTheorem.lean](/Users/chriswilson/yephworking/github/gln/AlgebraicGeometry/Resolution/MainTheorem.lean:69). The stated resolution scope is characteristic zero.
 
@@ -805,7 +808,7 @@ This consumes a proof of \(P\) and produces a proof of \(Q\). A later assembly m
 | `⟨p, q⟩` | Construct a tuple/record, often the two proofs above |
 | `h.1`, `h.2` | Project components of a conjunction/record |
 | `by ...` | Tactic-mode construction of a proof term |
-| `noncomputable` | Definition may use mathematical choices without an extracted algorithm |
+| [`noncomputable`](terminology.md#noncomputable) | Definition may use mathematical choices without an extracted algorithm |
 | `type_of% @t` | Reuse the full type of the referenced declaration |
 
 Lean's propositions-as-types interpretation explains why theorem proofs behave like typed programs and implication behaves like a function consuming a proof. [Theorem Proving in Lean, Propositions and Proofs](https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/).
