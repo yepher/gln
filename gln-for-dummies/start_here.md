@@ -1,0 +1,99 @@
+# Start here: gln in one page
+
+You don't need advanced math for this page. If you can do arithmetic and are curious, you can follow it. It takes about five minutes, and you can stop at the end and still have the main idea.
+
+> **What this is:** an unofficial companion that explains what this repository says. It takes the math at face value and does not check whether it is right.
+
+## The big idea
+
+**Two very different parts of mathematics seem to be describing the same hidden things.**
+
+One part is about whole numbers and equations. The other is about waves and symmetry, closer to the study of sound. You would not expect them to have much to do with each other. But if you take the right kind of "fingerprint" from each side, the fingerprints match.
+
+The search for these matches is called the **Langlands program**. It has been a major goal in mathematics since the 1960s. This repository claims to prove a very large part of it, along with several famous problems connected to it.
+
+## What a fingerprint looks like
+
+Take one equation:
+
+**y² = x³ − x + 1**
+
+Instead of using all numbers, use a clock with only five hours: 0, 1, 2, 3, 4. After 4 you go back to 0, so 7 becomes 2 and 25 becomes 0.
+
+Now try every x, and look for a y that makes the equation true:
+
+| x | x³ − x + 1 | On the 5-hour clock | y values that work |
+|---:|---:|---:|---|
+| 0 | 1 | 1 | 1 and 4 |
+| 1 | 1 | 1 | 1 and 4 |
+| 2 | 7 | 2 | none |
+| 3 | 25 | 0 | 0 |
+| 4 | 61 | 1 | 1 and 4 |
+
+That is 7 solutions. Mathematicians also count one extra point "at infinity", which makes **8**.
+
+A rough first guess for a clock of size 5 is 5 + 1 = **6**. We are off by 2. That small miss is the interesting part.
+
+Repeat this with other prime-sized clocks:
+
+| Clock size | First guess | Actual count | Guess minus actual |
+|---:|---:|---:|---:|
+| 3 | 4 | 7 | −3 |
+| 5 | 6 | 8 | −2 |
+| 7 | 8 | 12 | −4 |
+| 11 | 12 | 10 | 2 |
+| 13 | 14 | 19 | −5 |
+| 17 | 18 | 14 | 4 |
+
+The last column, continued forever, is the equation's **fingerprint**. It looks random, but it isn't.
+
+## The surprise
+
+On the other side of mathematics there are special, extremely symmetric wave-like functions. Each one has its own list of numbers, a bit like the list of pure tones that make up a musical note.
+
+For our equation, there is one of these functions whose list **matches the fingerprint**. Nobody put the match there. It is a fact about numbers.
+
+For equations of this kind, that match was already proved, in work by Andrew Wiles and others that also led to the proof of Fermat's Last Theorem. This repository claims matches like it in far greater generality.
+
+## Why anyone cares
+
+A match works like a translation dictionary. A question that is hopeless in one language may be manageable in the other.
+
+Here are some of the things the repository says follow from its work:
+
+- **The Riemann hypothesis**, a famous question about how regularly the prime numbers are spread out.
+- **The abc conjecture**, about how adding numbers interacts with the primes that divide them.
+- **Working backwards**: in some cases, recovering a shape from its fingerprint or its symmetries.
+
+## What is unusual about this repository
+
+**It is written as code.** The proofs are in a language called Lean. A program checks that each step follows from the ones before it, much as a compiler checks types. There are about 18 million lines in roughly 129,500 files. Nobody expects you to read them all. This guide's authors did not, and did not run the checker either.
+
+**It uses a different kind of geometry.** Normally a line has dimension 1 and a plane has dimension 2. Here, size can also be a fraction, like 0.3, meaning "30% of the whole space". That lets the author use ideas from probability, including the bell curve, to do geometry. The bell curve is also called the *Gaussian*, which is why you will see that word in folder names.
+
+## Six words to know
+
+| Word | Plain meaning |
+|---|---|
+| **Prime** | A whole number above 1 that only 1 and itself divide evenly: 2, 3, 5, 7, 11… |
+| **Symmetry** | A change that leaves something looking the same, like turning a square by 90 degrees. |
+| **Matrix** | A grid of numbers that describes a change, such as a turn or a stretch. |
+| **GLₙ ("gln")** | All the n-by-n matrices whose change can be undone. This is where the repository gets its name. |
+| **Spectrum** | The basic "tones" that something is built from. |
+| **L-function** | One function that packs together the fingerprint numbers from every prime. |
+
+## If you remember only three things
+
+1. An equation leaves a **fingerprint**, one number for each prime.
+2. The same fingerprints appear in the world of **waves and symmetry**.
+3. This repository claims to show **why they match**, in great generality, using proofs a computer can check.
+
+If that makes sense, you have the main idea. You can stop here.
+
+## Want more?
+
+Pick one:
+
+- **Watch:** [What makes GLₙ special?](https://youtu.be/kdQEZrHbiQc), a 2½-minute overview.
+- **Try it:** run `python3 examples.py` in this folder to compute the fingerprint yourself. It needs nothing but Python.
+- **Go deeper:** read Chapter 1 of [Understanding gln](understanding_gln.md), which begins with this same equation. The guide gets much harder from Chapter 2, so keep the [plain-language glossary](terminology.md) open, and feel free to skip around.

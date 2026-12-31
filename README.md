@@ -10,7 +10,9 @@ For example, GL₁ consists of nonzero scalars, while GL₂ consists of invertib
 
 ## gln for dummies
 
-For a gradual introduction from first principles to the advanced mathematics, start with [gln for dummies](gln-for-dummies/README.md). These resources connect the theory to software and data engineering through worked examples, Python, and visualizations.
+**New to all of this? Read [gln in one page](gln-for-dummies/start_here.md). No advanced math needed.**
+
+For a gradual introduction from first principles to the advanced mathematics, continue with [gln for dummies](gln-for-dummies/README.md). These resources connect the theory to software and data engineering through worked examples, Python, and visualizations.
 
 - [Plain-language terminology and notation](gln-for-dummies/terminology.md), including spectra and L-functions
 - [Comprehensive mathematical guide](gln-for-dummies/understanding_gln.md)

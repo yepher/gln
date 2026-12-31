@@ -4,6 +4,8 @@
 
 ## Start here
 
+Watch [What makes GLₙ special?](https://youtu.be/kdQEZrHbiQc) for a 2½-minute introduction to the repository. It starts with an elliptic curve and connects it to the project’s main branches.
+
 For a first pass, follow this short background route, then use the topic map as each concept appears in the guide. If the linear algebra is familiar, begin at symmetry or Fourier analysis.
 
 - [Linear transformations and matrices \| Chapter 3, Essence of linear algebra](https://www.youtube.com/watch?v=kYB8IZa5AuE) — 3Blue1Brown.

@@ -74,67 +74,67 @@ The following 46 anchors point directly into the original, unchanged checkout. E
 
 ### 0. Find the public statements and their implementations
 
-1. [README](/Users/chriswilson/yephworking/github/gln/README.md:1) — The short project description and pointer to the challenge interface.
-2. [Challenge interface near its final results](/Users/chriswilson/yephworking/github/gln/Challenge.lean:37623) — The standalone declaration interface. Use it to identify the intended mathematical promises, then follow the matching Results implementation.
-3. [Comparator configuration](/Users/chriswilson/yephworking/github/gln/comparator.json:1) — Connects challenge_module=Challenge to solution_module=Results.All and lists the declaration names used for comparison; configuration is not itself a mathematical proof.
-4. [Results.All](/Users/chriswilson/yephworking/github/gln/Results/All.lean:1) — The solution entry module. Its transitive local import closure covers every other project Lean module except the standalone Challenge file.
-5. [Main result collection](/Users/chriswilson/yephworking/github/gln/Results/Main.lean:111) — Named front doors for the dictionary, covers, Ramanujan/Selberg, RH, Artin, reciprocity, motives, section conjecture and p-curvature.
-6. [Definitions collection](/Users/chriswilson/yephworking/github/gln/Results/Definitions.lean:1) — Collects shared interfaces; useful when a top-level theorem has a long type involving a named property.
-7. [Lake build configuration](/Users/chriswilson/yephworking/github/gln/lakefile.toml:1) — Project roots, library groups, default targets and the pinned Mathlib dependency.
-8. [Lean toolchain](/Users/chriswilson/yephworking/github/gln/lean-toolchain:1) — The exact Lean version requested by this checkout.
+1. [README](../README.md#L1) — The short project description and pointer to the challenge interface.
+2. [Challenge interface near its final results](../Challenge.lean#L37623) — The standalone declaration interface. Use it to identify the intended mathematical promises, then follow the matching Results implementation.
+3. [Comparator configuration](../comparator.json#L1) — Connects challenge_module=Challenge to solution_module=Results.All and lists the declaration names used for comparison; configuration is not itself a mathematical proof.
+4. [Results.All](../Results/All.lean#L1) — The solution entry module. Its transitive local import closure covers every other project Lean module except the standalone Challenge file.
+5. [Main result collection](../Results/Main.lean#L111) — Named front doors for the dictionary, covers, Ramanujan/Selberg, RH, Artin, reciprocity, motives, section conjecture and p-curvature.
+6. [Definitions collection](../Results/Definitions.lean#L1) — Collects shared interfaces; useful when a top-level theorem has a long type involving a named property.
+7. [Lake build configuration](../lakefile.toml#L1) — Project roots, library groups, default targets and the pinned Mathlib dependency.
+8. [Lean toolchain](../lean-toolchain#L1) — The exact Lean version requested by this checkout.
 
 ### 1. Learn the ordinary arithmetic and spectral exchange format
 
-9. [Cusp forms and Hecke/Satake parameters](/Users/chriswilson/yephworking/github/gln/GaussianModel/Ramanujan/Statement.lean:26) — Read IsCuspidal, IsCuspForm and HasSatake. These specify the functions, symmetries, vanishing averages and eigenrelations.
-10. [Eigenforms and Euler factors](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/Statement.lean:10) — A conventional adelic eigenform, its exceptional set of primes and its prime-indexed local factors.
-11. [Artin and Dedekind specifications](/Users/chriswilson/yephworking/github/gln/ArtinConjecture/GaloisFields/Statements/MainTheorems/StrongArtinDedekind.lean:13) — Finite-image arithmetic representations, automorphic matching, and the attached analytic statements.
-12. [The bidirectional arithmetic dictionary](/Users/chriswilson/yephworking/github/gln/Reciprocity/AllWeights/GaloisRepresentations/AutomorphicToGalois/Statement.lean:13) — Geometric representations, Matches, compatibility, existence and uniqueness in both directions. Notice the inverse-Frobenius convention.
-13. [Purity, weights and normalized spectra](/Users/chriswilson/yephworking/github/gln/Motives/Weights/Statement.lean:16) — Purity is an algebraicity-and-size law for every complex conjugate of good Frobenius eigenvalues; later clauses describe distributions and independence of the coefficient prime.
+9. [Cusp forms and Hecke/Satake parameters](../GaussianModel/Ramanujan/Statement.lean#L26) — Read IsCuspidal, IsCuspForm and HasSatake. These specify the functions, symmetries, vanishing averages and eigenrelations.
+10. [Eigenforms and Euler factors](../GaussianModel/AllRanks/Statement.lean#L10) — A conventional adelic eigenform, its exceptional set of primes and its prime-indexed local factors.
+11. [Artin and Dedekind specifications](../ArtinConjecture/GaloisFields/Statements/MainTheorems/StrongArtinDedekind.lean#L13) — Finite-image arithmetic representations, automorphic matching, and the attached analytic statements.
+12. [The bidirectional arithmetic dictionary](../Reciprocity/AllWeights/GaloisRepresentations/AutomorphicToGalois/Statement.lean#L13) — Geometric representations, Matches, compatibility, existence and uniqueness in both directions. Notice the inverse-Frobenius convention.
+13. [Purity, weights and normalized spectra](../Motives/Weights/Statement.lean#L16) — Purity is an algebraicity-and-size law for every complex conjugate of good Frobenius eigenvalues; later clauses describe distributions and independence of the coefficient prime.
 
 ### 2. Learn the distinctive rank, probability and code geometry
 
-14. [Lin and its selected subspaces](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/LinearAlgebra/Basic.lean:68) — Start with additive groups, integer-matrix maps, subobjects and lattice operations.
-15. [Real rank and exactness](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/LinearAlgebra/Rank.lean:8) — Real-valued normalized dimension, rank-nullity and the route to complete spaces of subobjects.
-16. [The rank metric](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/LinearAlgebra/Lattice.lean:63) — Distance is rank of the join minus rank of the meet. This measures dimension disagreement, rather than the angle between subspaces.
-17. [World](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean:97) — The common environment combining independent sites, tensors, completeness, heights, divisors and slope laws.
-18. [Flags as probability laws](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Flag/Defs.lean:9) — Distribution tails are ranks of threshold subspaces; intersections encode joint distributions.
-19. [Gaussian readings and entropy](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Motives/Readings/Defs.lean:55) — Gaussian flags have variance equal to squared coefficient norm and covariance equal to dot product; conditional entropy controls reading distance.
-20. [Arithmetic theta families and covers](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Statement/Codes.lean:33) — Prime multiplication becomes a logarithmic shift constrained at a prime divisor; covers add faithful compact symmetry data.
-21. [Sections and realized slope dimensions](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/RiemannRoch/Defs.lean:38) — Gamma section objects have ranks prescribed by H0 and satisfy compatible intersections, pullbacks, widths and generation bounds.
-22. [Theorem A and Theorem B specifications](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Statement/Curves.lean:19) — Theorem A realizes sections after derived limits; Theorem B adds curves, kernels, graph data and localized bumps.
-23. [Periodic crossings become prime inequalities](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Orbits/Theorems.lean:17) — The visible bridge from orbit-correlation bounds to the Weil prime inequality with a square-root-scale error.
-24. [Weil bounds become classical RH](/Users/chriswilson/yephworking/github/gln/GaussianModel/Foundations/Hecke/Main.lean:16) — Final analytic assembly for Hecke characters and ordinary Riemann zeta. Read beside the residue/Mellin lemmas imported by this module.
+14. [Lin and its selected subspaces](../GaussianModel/Foundations/LinearAlgebra/Basic.lean#L68) — Start with additive groups, integer-matrix maps, subobjects and lattice operations.
+15. [Real rank and exactness](../GaussianModel/Foundations/LinearAlgebra/Rank.lean#L8) — Real-valued normalized dimension, rank-nullity and the route to complete spaces of subobjects.
+16. [The rank metric](../GaussianModel/Foundations/LinearAlgebra/Lattice.lean#L63) — Distance is rank of the join minus rank of the meet. This measures dimension disagreement, rather than the angle between subspaces.
+17. [World](../GaussianModel/Foundations/Defs/TensorSubobjectAxioms.lean#L97) — The common environment combining independent sites, tensors, completeness, heights, divisors and slope laws.
+18. [Flags as probability laws](../GaussianModel/Foundations/Flag/Defs.lean#L9) — Distribution tails are ranks of threshold subspaces; intersections encode joint distributions.
+19. [Gaussian readings and entropy](../GaussianModel/Foundations/Motives/Readings/Defs.lean#L55) — Gaussian flags have variance equal to squared coefficient norm and covariance equal to dot product; conditional entropy controls reading distance.
+20. [Arithmetic theta families and covers](../GaussianModel/Foundations/Statement/Codes.lean#L33) — Prime multiplication becomes a logarithmic shift constrained at a prime divisor; covers add faithful compact symmetry data.
+21. [Sections and realized slope dimensions](../GaussianModel/Foundations/RiemannRoch/Defs.lean#L38) — Gamma section objects have ranks prescribed by H0 and satisfy compatible intersections, pullbacks, widths and generation bounds.
+22. [Theorem A and Theorem B specifications](../GaussianModel/Foundations/Statement/Curves.lean#L19) — Theorem A realizes sections after derived limits; Theorem B adds curves, kernels, graph data and localized bumps.
+23. [Periodic crossings become prime inequalities](../GaussianModel/Foundations/Orbits/Theorems.lean#L17) — The visible bridge from orbit-correlation bounds to the Weil prime inequality with a square-root-scale error.
+24. [Weil bounds become classical RH](../GaussianModel/Foundations/Hecke/Main.lean#L16) — Final analytic assembly for Hecke characters and ordinary Riemann zeta. Read beside the residue/Mellin lemmas imported by this module.
 
 ### 3. Follow the advanced automorphic consequences
 
-25. [Shtukas and the Hodge-sign exclusion of zeros](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/HodgeSign/Main.lean:10) — The bridge from the geometric Shtukas objects to the absence of the formal off-line-zero object.
-26. [All-rank RH assembly](/Users/chriswilson/yephworking/github/gln/GaussianModel/AllRanks/Main.lean:7) — Combines the Hodge-sign bridge with existence of the required Shtukas.
-27. [All-rank Ramanujan assembly](/Users/chriswilson/yephworking/github/gln/GaussianModel/Ramanujan/Main.lean:11) — Combines rank two, the local intersection/sign law and the all-place comparison machinery.
-28. [Forms as covers](/Users/chriswilson/yephworking/github/gln/GaussianModel/FormsAsCovers/Statement.lean:14) — An eigenform corresponds to an irreducible unitary representation with matching prime characteristic roots. The narrower property named Gaussian starts over the Gaussian field Q(i).
-29. [The common group and transfer criteria](/Users/chriswilson/yephworking/github/gln/GaussianModel/Corollaries/Claims.lean:37) — Cusp forms modulo almost-everywhere matching correspond to irreducible representations; later clauses give transfer, pole multiplicities and distribution.
-30. [Sato–Tate, weak functoriality and RH specifications](/Users/chriswilson/yephworking/github/gln/GaussianModel/Corollaries/Statement.lean:42) — Keeps individual spectral bounds, compact-group statistical laws, transfer and analytic zero statements distinct.
-31. [All-field representation-theoretic assembly target](/Users/chriswilson/yephworking/github/gln/Functoriality/AllFields/Statement.lean:26) — Local/global correspondences, uniqueness, tensor/symmetric powers, induction, base change and Artin consequences, with their exact quantified hypotheses.
-32. [Maass eigenvalue 1/4 and algebraic Hecke eigenvalues](/Users/chriswilson/yephworking/github/gln/AutomorphicForms/EigenvalueOneQuarter/Statement.lean:8) — Distinguish the fixed Laplace eigenvalue 1/4 from the varying arithmetic Hecke eigenvalues asserted algebraic.
+25. [Shtukas and the Hodge-sign exclusion of zeros](../GaussianModel/AllRanks/HodgeSign/Main.lean#L10) — The bridge from the geometric Shtukas objects to the absence of the formal off-line-zero object.
+26. [All-rank RH assembly](../GaussianModel/AllRanks/Main.lean#L7) — Combines the Hodge-sign bridge with existence of the required Shtukas.
+27. [All-rank Ramanujan assembly](../GaussianModel/Ramanujan/Main.lean#L11) — Combines rank two, the local intersection/sign law and the all-place comparison machinery.
+28. [Forms as covers](../GaussianModel/FormsAsCovers/Statement.lean#L14) — An eigenform corresponds to an irreducible unitary representation with matching prime characteristic roots. The narrower property named Gaussian starts over the Gaussian field Q(i).
+29. [The common group and transfer criteria](../GaussianModel/Corollaries/Claims.lean#L37) — Cusp forms modulo almost-everywhere matching correspond to irreducible representations; later clauses give transfer, pole multiplicities and distribution.
+30. [Sato–Tate, weak functoriality and RH specifications](../GaussianModel/Corollaries/Statement.lean#L42) — Keeps individual spectral bounds, compact-group statistical laws, transfer and analytic zero statements distinct.
+31. [All-field representation-theoretic assembly target](../Functoriality/AllFields/Statement.lean#L26) — Local/global correspondences, uniqueness, tensor/symmetric powers, induction, base change and Artin consequences, with their exact quantified hypotheses.
+32. [Maass eigenvalue 1/4 and algebraic Hecke eigenvalues](../AutomorphicForms/EigenvalueOneQuarter/Statement.lean#L8) — Distinguish the fixed Laplace eigenvalue 1/4 from the varying arithmetic Hecke eigenvalues asserted algebraic.
 
 ### 4. Follow p-adic comparison and geometric reconstruction
 
-33. [Period rings and admissibility](/Users/chriswilson/yephworking/github/gln/PadicHodgeTheory/PeriodRings/Defs.lean:11) — Witt-vector/pretilt constructions, de Rham and crystalline environments, filtrations and invariant comparison bases.
-34. [Geometric Galois representations become automorphic](/Users/chriswilson/yephworking/github/gln/Reciprocity/FontaineMazur/Automorphy/NumberFields/Statement.lean:13) — Continuity, irreducibility, finite ramification, de Rham conditions and normalization are explicit.
-35. [The number-field Shtuka structure](/Users/chriswilson/yephworking/github/gln/Motives/AbelianVarieties/Shtukas/Statement/RepresentationHasShtuka.lean:30) — Scale-compatible lattices with Frobenius, shortness and trace duality; use this definition rather than assuming the classical function-field definition verbatim.
-36. [Reconstructing abelian varieties from systems](/Users/chriswilson/yephworking/github/gln/Motives/AbelianVarieties/MainTheorems.lean:8) — Assembles the model and geometric occurrence statements, displaying the relevant classical hypothesis package at this intermediate interface.
-37. [The precise meaning of zeros as points](/Users/chriswilson/yephworking/github/gln/GaussianModel/RationalPoints/Statement/Theorems.lean:142) — Spectral multiplicities in a Hilbert space generated by generalized point classes agree with analytic zero orders under the specified ambient hypotheses.
+33. [Period rings and admissibility](../PadicHodgeTheory/PeriodRings/Defs.lean#L11) — Witt-vector/pretilt constructions, de Rham and crystalline environments, filtrations and invariant comparison bases.
+34. [Geometric Galois representations become automorphic](../Reciprocity/FontaineMazur/Automorphy/NumberFields/Statement.lean#L13) — Continuity, irreducibility, finite ramification, de Rham conditions and normalization are explicit.
+35. [The number-field Shtuka structure](../Motives/AbelianVarieties/Shtukas/Statement/RepresentationHasShtuka.lean#L30) — Scale-compatible lattices with Frobenius, shortness and trace duality; use this definition rather than assuming the classical function-field definition verbatim.
+36. [Reconstructing abelian varieties from systems](../Motives/AbelianVarieties/MainTheorems.lean#L8) — Assembles the model and geometric occurrence statements, displaying the relevant classical hypothesis package at this intermediate interface.
+37. [The precise meaning of zeros as points](../GaussianModel/RationalPoints/Statement/Theorems.lean#L142) — Spectral multiplicities in a Hilbert space generated by generalized point classes agree with analytic zero orders under the specified ambient hypotheses.
 
 ### 5. Explore reconstruction, finiteness and differential equations
 
-38. [Sections and rational points](/Users/chriswilson/yephworking/github/gln/AnabelianGeometry/SectionConjecture/Statement/Schemes.lean:88) — The curve/number-field/genus hypotheses and the bijection between rational points and conjugacy classes of sections.
-39. [Reconstruction from pro-p covering groups](/Users/chriswilson/yephworking/github/gln/AnabelianGeometry/ProPGrothendieckConjecture/Statement.lean:28) — Sub-p-adic fields, surface-group structure and the compatible Hom/reconstruction conditions.
-40. [Recognizing curves through their layers](/Users/chriswilson/yephworking/github/gln/AnabelianGeometry/ReciprocityLaw/Statement.lean:44) — Connects geometric realization, prime-local conditions, Weil-number layers and automorphic layers.
-41. [abc and number-field height bounds](/Users/chriswilson/yephworking/github/gln/AbcConjecture/NumberFields/Foundations/Statement.lean:10) — From distinct prime support versus size to uniform height/radical/discriminant inequalities.
-42. [Uniform abc assembly](/Users/chriswilson/yephworking/github/gln/AbcConjecture/NumberFields/Main.lean:11) — The theorem supplying the branch’s uniform height statement; effective refinements live in the adjacent Effective subtree.
-43. [Uniform abelian-variety bounds](/Users/chriswilson/yephworking/github/gln/AbelianVarieties/UniformBounds/Statement.lean:42) — Isogenies, torsion, endomorphism data and Hodge/Galois structures with bounds depending on dimension and field degree.
-44. [Defect, optimal loci and unlikely intersections](/Users/chriswilson/yephworking/github/gln/ZilberPink/Siegel/Statement.lean:56) — An exact vocabulary for extra symmetry, unexpectedly large intersections and finiteness.
-45. [A concrete p-curvature recurrence](/Users/chriswilson/yephworking/github/gln/PCurvature/Statement/Curvature.lean:8) — Polynomial-matrix recurrence suitable for a finite symbolic Python illustration; the global theorem requires all sufficiently large primes.
-46. [Functorial characteristic-zero resolution](/Users/chriswilson/yephworking/github/gln/AlgebraicGeometry/Resolution/Statement.lean:123) — Smooth final models, proper maps, controlled centers and normal crossings, with compatibility under geometric changes.
+38. [Sections and rational points](../AnabelianGeometry/SectionConjecture/Statement/Schemes.lean#L88) — The curve/number-field/genus hypotheses and the bijection between rational points and conjugacy classes of sections.
+39. [Reconstruction from pro-p covering groups](../AnabelianGeometry/ProPGrothendieckConjecture/Statement.lean#L28) — Sub-p-adic fields, surface-group structure and the compatible Hom/reconstruction conditions.
+40. [Recognizing curves through their layers](../AnabelianGeometry/ReciprocityLaw/Statement.lean#L44) — Connects geometric realization, prime-local conditions, Weil-number layers and automorphic layers.
+41. [abc and number-field height bounds](../AbcConjecture/NumberFields/Foundations/Statement.lean#L10) — From distinct prime support versus size to uniform height/radical/discriminant inequalities.
+42. [Uniform abc assembly](../AbcConjecture/NumberFields/Main.lean#L11) — The theorem supplying the branch’s uniform height statement; effective refinements live in the adjacent Effective subtree.
+43. [Uniform abelian-variety bounds](../AbelianVarieties/UniformBounds/Statement.lean#L42) — Isogenies, torsion, endomorphism data and Hodge/Galois structures with bounds depending on dimension and field degree.
+44. [Defect, optimal loci and unlikely intersections](../ZilberPink/Siegel/Statement.lean#L56) — An exact vocabulary for extra symmetry, unexpectedly large intersections and finiteness.
+45. [A concrete p-curvature recurrence](../PCurvature/Statement/Curvature.lean#L8) — Polynomial-matrix recurrence suitable for a finite symbolic Python illustration; the global theorem requires all sufficiently large primes.
+46. [Functorial characteristic-zero resolution](../AlgebraicGeometry/Resolution/Statement.lean#L123) — Smooth final models, proper maps, controlled centers and normal crossings, with compatibility under geometric changes.
 
 ## How the pieces fit when you return to the source
 

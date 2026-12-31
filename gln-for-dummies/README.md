@@ -1,6 +1,8 @@
 # gln-for-dummies
 
-Start with [Understanding gln](understanding_gln.md), a gradual introduction from finite prime calculations to the repository's ranked/Gaussian constructions, reciprocity, L-functions, and geometric recognition results.
+**New to all of this? Read [gln in one page](start_here.md) first. No advanced math needed.**
+
+For the full guide, read [Understanding gln](understanding_gln.md), a gradual introduction from finite prime calculations to the repository's ranked/Gaussian constructions, reciprocity, L-functions, and geometric recognition results.
 
 Then use:
 
@@ -27,6 +29,6 @@ The figures are provided as PNG and SVG under `figures/`. To regenerate them, in
 
 The interactive visualization loads its chart library from the network. Its editable source is saved alongside it as `frobenius-scales.fragment.html`.
 
-All source citations target the original checkout at `/Users/chriswilson/yephworking/github/gln`. Moving the learning pack elsewhere preserves its own links and figures, but source links require that checkout path.
+Source citations are relative links into this repository, so they work on GitHub and in any local checkout. If you copy this folder elsewhere on its own, its internal links and figures still work, but the source links need the rest of the repository beside it.
 
 Scope: the complete source tree was inventoried and machine-scanned; selected definitions, proofs, statements, and assemblies across every major branch were closely read. This is an understanding-first synthesis accepting the mathematics, not a line-by-line audit or a Lean build verification.

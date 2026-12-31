@@ -16,25 +16,25 @@ These are entry-level explanations for the terms used in the learning guide, not
 
 | Notation | Read it as |
 |---|---|
-| \(\mathbb Z,\mathbb Q,\mathbb R,\mathbb C\) | Integers, rational numbers, real numbers, complex numbers |
-| \(\mathbb F_p,\mathbb F_q\) | A finite field with p or q elements; q is a prime power |
-| \(\mathbb Q_p,\mathbb Z_p\) | p-adic numbers and p-adic integers |
-| \(\overline F\) | An algebraic closure of the field F |
-| \(\mathcal O_F\) | The ring of integers of a number field |
-| \(\mathrm{GL}_n(F)\) | Invertible n-by-n matrices with entries in F |
-| \(\alpha,\lambda,\rho\) | Letter names; often an eigenvalue, scalar parameter, or representation/zero, depending on the sentence |
-| \(\#S\), \(|S|\) | Number of elements of a finite set S; vertical bars on a number instead mean magnitude |
-| \(\sum\), \(\prod\) | Add terms; multiply factors |
-| \(\det\), \(\operatorname{tr}\) | Determinant; trace |
-| \(\Re(s),\Im(s)\) | Real and imaginary parts of a complex number |
-| \(\forall,\exists,\exists!\) | For every; there exists; there exists exactly one |
-| \(P\Rightarrow Q\), \(P\Leftrightarrow Q\) | P implies Q; P and Q are equivalent |
-| \(\in,\subseteq,\cap,\cup\) | Belongs to; is contained in; intersection; union |
-| \(A\wedge B,A\vee B\) | Meet and join, often intersection and span for subobjects |
-| \(\oplus,\otimes\) | Direct sum; tensor product |
-| \(\ker,\operatorname{im}\) | Kernel; image |
-| \(O(g(x))\) | Size bounded by a fixed constant times the indicated scale, in the stated range |
-| \(\simeq,\cong\) | An indicated equivalence or isomorphism; check which structure it preserves |
+| $\mathbb Z,\mathbb Q,\mathbb R,\mathbb C$ | Integers, rational numbers, real numbers, complex numbers |
+| $\mathbb F_p,\mathbb F_q$ | A finite field with p or q elements; q is a prime power |
+| $\mathbb Q_p,\mathbb Z_p$ | p-adic numbers and p-adic integers |
+| $\overline F$ | An algebraic closure of the field F |
+| $\mathcal O_F$ | The ring of integers of a number field |
+| $\mathrm{GL}_n(F)$ | Invertible n-by-n matrices with entries in F |
+| $\alpha,\lambda,\rho$ | Letter names; often an eigenvalue, scalar parameter, or representation/zero, depending on the sentence |
+| #S, $\lvert S\rvert$ | Number of elements of a finite set S; vertical bars on a number instead mean magnitude |
+| $\sum$, $\prod$ | Add terms; multiply factors |
+| $\det$, $\mathop{\mathrm{tr}}$ | Determinant; trace |
+| $\Re(s),\Im(s)$ | Real and imaginary parts of a complex number |
+| $\forall,\exists,\exists!$ | For every; there exists; there exists exactly one |
+| $P\Rightarrow Q$, $P\Leftrightarrow Q$ | P implies Q; P and Q are equivalent |
+| $\in,\subseteq,\cap,\cup$ | Belongs to; is contained in; intersection; union |
+| $A\wedge B,A\vee B$ | Meet and join, often intersection and span for subobjects |
+| $\oplus,\otimes$ | Direct sum; tensor product |
+| $\ker,\mathop{\mathrm{im}}$ | Kernel; image |
+| $O(g(x))$ | Size bounded by a fixed constant times the indicated scale, in the stated range |
+| $\simeq,\cong$ | An indicated equivalence or isomorphism; check which structure it preserves |
 
 ## Term families
 
@@ -126,12 +126,12 @@ When the opening guide says “associated spectra,” read it as **the relevant 
 
 The simplest example is the [Riemann zeta function](#zeta-function):
 
-\[
+$$
 \zeta(s)=\sum_{n=1}^{\infty}n^{-s}
-=\prod_{p\text{ prime}}(1-p^{-s})^{-1},\qquad\Re(s)>1.
-\]
+=\prod_{p\text{ prime}}(1-p^{-s})^{-1},\qquad\Re(s)\gt 1.
+$$
 
-Here \(s\) is a complex input and the output is also complex. For richer objects, each prime contributes more elaborate local data. An **associated L-function** depends on the chosen representation or construction: standard, tensor-product, and symmetric-power L-functions can differ.
+Here $s$ is a complex input and the output is also complex. For richer objects, each prime contributes more elaborate local data. An **associated L-function** depends on the chosen representation or construction: standard, tensor-product, and symmetric-power L-functions can differ.
 
 [Analytic continuation](#analytic-continuation), a [functional equation](#functional-equation), and information about [zeros and poles](#zero-pole) are additional analytic structure, not consequences of typing an infinite product. The formal analytic notion includes specified series/product and functional-equation properties. [LMFDB's reviewed definition](https://www.lmfdb.org/knowledge/show/lfunction).
 
@@ -141,9 +141,9 @@ Here \(s\) is a complex input and the output is also complex. For richer objects
 
 ### Spectrum
 
-For a finite square complex matrix, the **set of its eigenvalues**. If repetitions matter, retain a multiset: the diagonal matrix diag(2, 2, 3) has spectrum \(\{2,3\}\), with eigenvalue 2 occurring twice.
+For a finite square complex matrix, the **set of its eigenvalues**. If repetitions matter, retain a multiset: the diagonal matrix diag(2, 2, 3) has spectrum $\lbrace 2,3\rbrace $, with eigenvalue 2 occurring twice.
 
-In infinite-dimensional settings, a spectrum can include values that are not eigenvalues. For a bounded operator \(T\), the precise criterion is that \(T-\lambda I\) has no bounded inverse defined on the whole space. Differential operators also require their domain to be specified. [MIT functional-analysis notes, Definition 214](https://live.ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/8fb8d5c170f1613151aca71de21027bc_MIT18_102s21_full_lec.pdf#page=107).
+In infinite-dimensional settings, a spectrum can include values that are not eigenvalues. For a bounded operator $T$, the precise criterion is that $T-\lambda I$ has no bounded inverse defined on the whole space. Differential operators also require their domain to be specified. [MIT functional-analysis notes, Definition 214](https://live.ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/8fb8d5c170f1613151aca71de21027bc_MIT18_102s21_full_lec.pdf#page=107).
 
 This differs from algebraic geometry's [spectrum of a ring](#spectrum-of-ring).
 
@@ -151,7 +151,7 @@ This differs from algebraic geometry's [spectrum of a ring](#spectrum-of-ring).
 
 ### Continuous spectrum
 
-In self-adjoint examples, spectral values can occur without exact eigenvectors, while admitting increasingly accurate approximate eigenvectors; these belong to the continuous part. For example, multiplying a square-integrable function on \([0,1]\) by its coordinate, \((Tf)(x)=xf(x)\), gives an operator whose spectrum is the entire interval, even though it has no nonzero eigenfunctions.
+In self-adjoint examples, spectral values can occur without exact eigenvectors, while admitting increasingly accurate approximate eigenvectors; these belong to the continuous part. For example, multiplying a square-integrable function on $[0,1]$ by its coordinate, $(Tf)(x)=xf(x)$, gives an operator whose spectrum is the entire interval, even though it has no nonzero eigenfunctions.
 
 An infinite-dimensional space need not have continuous spectrum. A **continuous-time flow** is another matter entirely: even a finite matrix can generate continuous-time evolution.
 
@@ -159,14 +159,14 @@ An infinite-dimensional space need not have continuous spectrum. A **continuous-
 
 ### Local L-factor / Euler factor
 
-**One prime's contribution to an L-function.** If its matrix \(A_p\) has eigenvalues \(\alpha_1,\ldots,\alpha_n\), the good-prime factor is
+**One prime's contribution to an L-function.** If its matrix $A_p$ has eigenvalues $\alpha_1,\ldots,\alpha_n$, the good-prime factor is
 
-\[
+$$
 L_p(s)=\det(I-p^{-s}A_p)^{-1}
 =\prod_j(1-\alpha_jp^{-s})^{-1}.
-\]
+$$
 
-The expression is the **reciprocal** of a polynomial after substitution. Exceptional primes use the appropriate inertia/monodromy data. Over a number field replace \(p\) by the residue-field size \(q_v\).
+The expression is the **reciprocal** of a polynomial after substitution. Exceptional primes use the appropriate inertia/monodromy data. Over a number field replace $p$ by the residue-field size $q_v$.
 
 <a id="euler-product"></a>
 
@@ -178,13 +178,13 @@ An infinite product indexed by primes, often the product of [local factors](#loc
 
 ### Dirichlet series
 
-An infinite sum \(\sum_{n\ge1}a_n n^{-s}\). The coefficients encode arithmetic information, and the input \(s\) controls scaling and oscillation. For zeta all coefficients are 1. The sum typically converges first in a right-hand region of the complex plane.
+An infinite sum $\sum_{n\ge1}a_n n^{-s}$. The coefficients encode arithmetic information, and the input $s$ controls scaling and oscillation. For zeta all coefficients are 1. The sum typically converges first in a right-hand region of the complex plane.
 
 <a id="zeta-function"></a>
 
 ### Riemann zeta function
 
-The L-function whose initial series is \(1+2^{-s}+3^{-s}+\cdots\). Its Euler product uses the local factor \((1-p^{-s})^{-1}\) at every prime. The continued function relates prime-number behavior to complex zeros. The term “zeta function” also names analogous counting functions for other objects.
+The L-function whose initial series is $1+2^{-s}+3^{-s}+\cdots$. Its Euler product uses the local factor $(1-p^{-s})^{-1}$ at every prime. The continued function relates prime-number behavior to complex zeros. The term “zeta function” also names analogous counting functions for other objects.
 
 <a id="completed-l-function"></a>
 
@@ -208,7 +208,7 @@ A measure of arithmetic complexity recording ramification or local irregularity,
 
 ### Functional equation
 
-An identity relating a function at one input to the same or a related function at a transformed input. In a unitary-normalized completed L-function, the transformation typically reflects \(s\) to \(1-s\), together with duality and the required factor. This is a symmetry statement, not a formula for every value.
+An identity relating a function at one input to the same or a related function at a transformed input. In a unitary-normalized completed L-function, the transformation typically reflects $s$ to $1-s$, together with duality and the required factor. This is a symmetry statement, not a formula for every value.
 
 <a id="analytic-continuation"></a>
 
@@ -220,13 +220,13 @@ Extending a complex-analytic function beyond the region where its first formula 
 
 ### Zero, pole, and order
 
-A **zero** is an input where a function's output is zero. A **pole** is a specific kind of singularity, with leading behavior a nonzero constant divided by \((s-a)^m\) for a positive integer m near the point a. The **order** records the relevant power: \((s-a)^2\) has a zero of order 2 at \(a\).
+A **zero** is an input where a function's output is zero. A **pole** is a specific kind of singularity, with leading behavior a nonzero constant divided by $(s-a)^m$ for a positive integer m near the point a. The **order** records the relevant power: $(s-a)^2$ has a zero of order 2 at $a$.
 
 <a id="critical-line"></a>
 
 ### Critical line / critical center
 
-The vertical symmetry line relevant to an L-function's zero problem. In the unitary normalization used here it is \(\Re(s)=1/2\). For a pure arithmetic weight-\(w\) normalization the center shifts to \((w+1)/2\); for the elliptic-curve example it is 1. Always check the normalization and any twists.
+The vertical symmetry line relevant to an L-function's zero problem. In the unitary normalization used here it is $\Re(s)=1/2$. For an arithmetic normalization of pure weight $w$ the center shifts to $(w+1)/2$; for the elliptic-curve example it is 1. Always check the normalization and any twists.
 
 <a id="riemann-hypothesis"></a>
 
@@ -244,7 +244,7 @@ A bound saying many signed or oscillating contributions largely balance: after r
 
 ### Normalization
 
-A specified change of scale or convention that makes objects comparable. For an elliptic curve's good-prime eigenvalues, dividing by \(\sqrt p\) converts their arithmetic size to magnitude 1. Normalizing eigenvalues shifts the corresponding L-function input; it does not change one theorem into an inconsistent one.
+A specified change of scale or convention that makes objects comparable. For an elliptic curve's good-prime eigenvalues, dividing by $\sqrt p$ converts their arithmetic size to magnitude 1. Normalizing eigenvalues shifts the corresponding L-function input; it does not change one theorem into an inconsistent one.
 
 <a id="arithmetic-basics"></a>
 
@@ -262,13 +262,13 @@ Here, the study of number systems, polynomial equations, and their behavior over
 
 ### Polynomial / root
 
-A finite sum of powers with coefficients, such as \(X^2+2X+5\). A **root** is an input making the polynomial zero. Roots depend on the allowed number system: this example has no real roots, but has complex roots \(-1\pm2i\).
+A finite sum of powers with coefficients, such as $X^2+2X+5$. A **root** is an input making the polynomial zero. Roots depend on the allowed number system: this example has no real roots, but has complex roots $-1\pm2i$.
 
 <a id="ring"></a>
 
 ### Ring
 
-A number-like system supporting addition, subtraction, and multiplication with familiar laws; division is not always possible. The integers form a ring because adding or multiplying integers stays inside it, while \(2/3\) is not an integer. Most rings in this guide are commutative: order does not affect multiplication.
+A number-like system supporting addition, subtraction, and multiplication with familiar laws; division is not always possible. The integers form a ring because adding or multiplying integers stays inside it, while $2/3$ is not an integer. Most rings in this guide are commutative: order does not affect multiplication.
 
 <a id="field"></a>
 
@@ -280,19 +280,19 @@ A commutative number-like system where every nonzero value has a multiplicative 
 
 ### Number field
 
-A finite-dimensional extension of the rational numbers, not a finite set. In \(\mathbb Q(\sqrt2)\), every value is \(a+b\sqrt2\) with rational \(a,b\). Two basis elements, 1 and \(\sqrt2\), make its field degree 2.
+A finite-dimensional extension of the rational numbers, not a finite set. In $\mathbb Q(\sqrt2)$, every value is $a+b\sqrt2$ with rational $a,b$. Two basis elements, 1 and $\sqrt2$, make its field degree 2.
 
 <a id="algebraic-transcendental"></a>
 
 ### Algebraic / transcendental
 
-An element is **algebraic over a field** if it solves a nonzero polynomial with coefficients in that field. Otherwise it is transcendental over it. Thus \(\sqrt2\) is algebraic over \(\mathbb Q\). An algebraic number need not be rational. For functions, \(\sqrt x\) is algebraic over \(\mathbb Q(x)\) because \(y^2=x\).
+An element is **algebraic over a field** if it solves a nonzero polynomial with coefficients in that field. Otherwise it is transcendental over it. Thus $\sqrt2$ is algebraic over $\mathbb Q$. An algebraic number need not be rational. For functions, $\sqrt x$ is algebraic over $\mathbb Q(x)$ because $y^2=x$.
 
 <a id="field-extension"></a>
 
 ### Field extension
 
-A larger field containing a specified smaller one with the same arithmetic on their common elements. Adjoining \(\sqrt2\) extends \(\mathbb Q\) to \(\mathbb Q(\sqrt2)\). The extension degree is its vector-space dimension over the smaller field. Extending the field changes which equations have solutions.
+A larger field containing a specified smaller one with the same arithmetic on their common elements. Adjoining $\sqrt2$ extends $\mathbb Q$ to $\mathbb Q(\sqrt2)$. The extension degree is its vector-space dimension over the smaller field. Extending the field changes which equations have solutions.
 
 <a id="algebraic-closure"></a>
 
@@ -304,25 +304,25 @@ A field extension containing roots for every nonconstant polynomial and consisti
 
 ### Ring of integers
 
-The arithmetic analogue of \(\mathbb Z\) inside a number field: elements satisfying monic polynomial equations with integer coefficients. “Monic” means leading coefficient 1. Its prime ideals supply the generalized primes used for reduction and local observations.
+The arithmetic analogue of $\mathbb Z$ inside a number field: elements satisfying monic polynomial equations with integer coefficients. “Monic” means leading coefficient 1. Its prime ideals supply the generalized primes used for reduction and local observations.
 
 <a id="prime-ideal"></a>
 
 ### Prime number / prime ideal
 
-A prime integer is greater than 1 and has only 1 and itself as positive divisors. An ideal contains zero and is closed under addition and multiplication by any ring element. A **prime ideal** is a proper ideal (not the whole ring) that generalizes prime divisibility: if a product belongs to it, at least one factor does. In \(\mathbb Z\), multiples of 5 form the prime ideal \((5)\). One integer prime can split into several prime ideals in a number field.
+A prime integer is greater than 1 and has only 1 and itself as positive divisors. An ideal contains zero and is closed under addition and multiplication by any ring element. A **prime ideal** is a proper ideal (not the whole ring) that generalizes prime divisibility: if a product belongs to it, at least one factor does. In $\mathbb Z$, multiples of 5 form the prime ideal $(5)$. One integer prime can split into several prime ideals in a number field.
 
 <a id="modulo"></a>
 
 ### Modulo / congruence
 
-Two integers are equal modulo \(m\) when their difference is divisible by \(m\). Thus \(12\equiv2\pmod5\). Reduction modulo a prime turns a global integer equation into an equation in a finite field, giving one local arithmetic observation.
+Two integers are equal modulo $m$ when their difference is divisible by $m$. Thus $12\equiv2\pmod5$. Reduction modulo a prime turns a global integer equation into an equation in a finite field, giving one local arithmetic observation.
 
 <a id="finite-residue-field"></a>
 
 ### Finite field / residue field
 
-A finite field has finitely many elements and still permits division by every nonzero element. Its size is a prime power \(p^f\). A residue field is obtained by reducing at a prime ideal. Reducing integers at \((5)\) gives \(\mathbb F_5\), with values 0 through 4 and arithmetic modulo 5.
+A finite field has finitely many elements and still permits division by every nonzero element. Its size is a prime power $p^f$. A residue field is obtained by reducing at a prime ideal. Reducing integers at $(5)$ gives $\mathbb F_5$, with values 0 through 4 and arithmetic modulo 5.
 
 <a id="place"></a>
 
@@ -334,13 +334,13 @@ A place specifies a way to measure size and complete a field: a finite-prime per
 
 ### Completion
 
-Adding limits after choosing a distance rule, so Cauchy sequences have limits in the resulting space. Completing the rationals with ordinary distance gives the reals; with \(p\)-adic distance it gives \(\mathbb Q_p\). The same starting values can therefore lead to different completed fields.
+Adding limits after choosing a distance rule, so Cauchy sequences have limits in the resulting space. Completing the rationals with ordinary distance gives the reals; with $p$-adic distance it gives $\mathbb Q_p$. The same starting values can therefore lead to different completed fields.
 
 <a id="p-adic"></a>
 
 ### p-adic numbers
 
-Numbers built with the rule that a difference divisible by a high power of a fixed prime \(p\) is small. Compatible residues modulo \(p,p^2,p^3,\ldots\) describe a \(p\)-adic integer. The complete field \(\mathbb Q_p\) also allows denominators. It is infinite, not arithmetic at one fixed finite precision.
+Numbers built with the rule that a difference divisible by a high power of a fixed prime $p$ is small. Compatible residues modulo $p,p^2,p^3,\ldots$ describe a $p$-adic integer. The complete field $\mathbb Q_p$ also allows denominators. It is infinite, not arithmetic at one fixed finite precision.
 
 <a id="group"></a>
 
@@ -352,13 +352,13 @@ A system of reversible operations closed under composition, with a do-nothing op
 
 ### Homomorphism
 
-A map preserving the relevant operations. A group homomorphism satisfies \(f(gh)=f(g)f(h)\). It can forget distinctions, unlike an isomorphism, which is reversibly structure-preserving. Representations are particular homomorphisms into groups of matrices.
+A map preserving the relevant operations. A group homomorphism satisfies $f(gh)=f(g)f(h)$. It can forget distinctions, unlike an isomorphism, which is reversibly structure-preserving. Representations are particular homomorphisms into groups of matrices.
 
 <a id="galois-group"></a>
 
 ### Galois group
 
-Reversible symmetries of a field extension that fix the base field and preserve arithmetic. Sending \(\sqrt2\) to \(-\sqrt2\) is a symmetry fixing rationals. The **absolute** Galois group organizes symmetries across all finite algebraic extensions at once. It concerns arithmetic relations among roots, not merely where roots sit on a graph.
+Reversible symmetries of a field extension that fix the base field and preserve arithmetic. Sending $\sqrt2$ to $-\sqrt2$ is a symmetry fixing rationals. The **absolute** Galois group organizes symmetries across all finite algebraic extensions at once. It concerns arithmetic relations among roots, not merely where roots sit on a graph.
 
 <a id="inertia-ramification"></a>
 
@@ -370,7 +370,7 @@ Inertia is the part of local field symmetry invisible after passing to the resid
 
 ### Frobenius
 
-The symmetry \(x\mapsto x^q\) on an algebraic closure of a residue field of size \(q\), together with its appropriate lift into arithmetic symmetries. It fixes the residue field itself, but can act nontrivially on extensions. Its action through a representation produces the local matrix fingerprint. Authors may use Frobenius or its inverse.
+The symmetry $x\mapsto x^q$ on an algebraic closure of a residue field of size $q$, together with its appropriate lift into arithmetic symmetries. It fixes the residue field itself, but can act nontrivially on extensions. Its action through a representation produces the local matrix fingerprint. Authors may use Frobenius or its inverse.
 
 <a id="good-bad-prime"></a>
 
@@ -400,7 +400,7 @@ A single restricted product combining all real/complex and finite-prime completi
 
 ### Vector / linear map
 
-A vector is an element of a system where values can be added and multiplied by scalars. It can be a coordinate list, a function, or something more abstract. A linear map preserves these operations: \(T(av+bw)=aT(v)+bT(w)\). A matrix describes such a map once bases are chosen.
+A vector is an element of a system where values can be added and multiplied by scalars. It can be a coordinate list, a function, or something more abstract. A linear map preserves these operations: $T(av+bw)=aT(v)+bT(w)$. A matrix describes such a map once bases are chosen.
 
 <a id="matrix"></a>
 
@@ -444,13 +444,13 @@ The kernel consists of inputs sent to zero; the image consists of outputs actual
 
 ### Eigenvalue / eigenvector
 
-An eigenvector is a nonzero vector changed by a linear map only by multiplication by a scalar; that scalar is its eigenvalue: \(Av=\lambda v\). For \(A=\operatorname{diag}(2,3)\), horizontal vectors are doubled and vertical vectors tripled. Over complex numbers, eigenvalues can encode rotation as well as scaling. [Visual explanation](media/video_library.md#linear-algebra).
+An eigenvector is a nonzero vector changed by a linear map only by multiplication by a scalar; that scalar is its eigenvalue: $Av=\lambda v$. For $A=\mathop{\mathrm{diag}}(2,3)$, horizontal vectors are doubled and vertical vectors tripled. Over complex numbers, eigenvalues can encode rotation as well as scaling. [Visual explanation](media/video_library.md#linear-algebra).
 
 <a id="trace"></a>
 
 ### Trace
 
-The sum of a square matrix's diagonal entries. Over the complex numbers it also equals the sum of its eigenvalues, counting multiplicities, and does not change with the basis. For the running prime-5 example, the trace is \(-2\).
+The sum of a square matrix's diagonal entries. Over the complex numbers it also equals the sum of its eigenvalues, counting multiplicities, and does not change with the basis. For the running prime-5 example, the trace is $-2$.
 
 <a id="determinant"></a>
 
@@ -462,19 +462,19 @@ A scalar associated with a square matrix that measures volume scaling, including
 
 ### Characteristic polynomial
 
-The polynomial \(\det(XI-A)\) of a square matrix \(A\), where \(I\) does nothing. Its roots are the eigenvalues, with repetitions. It packages local spectral data independently of basis. It can lose information: two different, nonconjugate matrices can have the same characteristic polynomial.
+The polynomial $\det(XI-A)$ of a square matrix $A$, where $I$ does nothing. Its roots are the eigenvalues, with repetitions. It packages local spectral data independently of basis. It can lose information: two different, nonconjugate matrices can have the same characteristic polynomial.
 
 <a id="multiset-multiplicity"></a>
 
 ### Multiset / multiplicity
 
-A multiset ignores ordering but retains repetitions: \([2,2,3]\) differs from \([2,3]\). The multiplicity of 2 in the first is 2. Eigenvalue multiplicity, multiplicity of a representation constituent, and order of an analytic zero are related only by the appropriate definitions and theorems.
+A multiset ignores ordering but retains repetitions: $[2,2,3]$ differs from $[2,3]$. The multiplicity of 2 in the first is 2. Eigenvalue multiplicity, multiplicity of a representation constituent, and order of an analytic zero are related only by the appropriate definitions and theorems.
 
 <a id="change-of-basis"></a>
 
 ### Change of basis / conjugacy
 
-Describing the same linear action using different coordinate building blocks. The matrices are related by conjugation, \(A\mapsto P^{-1}AP\) for an invertible \(P\). A representation changes basis with the same \(P\) for every group element, not a separate unrelated choice each time.
+Describing the same linear action using different coordinate building blocks. The matrices are related by conjugation, $A\mapsto P^{-1}AP$ for an invertible $P$. A representation changes basis with the same $P$ for every group element, not a separate unrelated choice each time.
 
 <a id="representation"></a>
 
@@ -498,13 +498,13 @@ A representation that splits into a direct sum of irreducible pieces. It can con
 
 ### Direct sum / positive multiple
 
-Putting vector spaces or representations alongside one another, so dimensions and traces add. A positive direct-sum multiple \(V^{\oplus m}\) means \(m\) copies of \(V\), for a positive integer \(m\). A theorem realizing some multiple geometrically need not realize one copy in the same way.
+Putting vector spaces or representations alongside one another, so dimensions and traces add. A positive direct-sum multiple $V^{\oplus m}$ means $m$ copies of $V$, for a positive integer $m$. A theorem realizing some multiple geometrically need not realize one copy in the same way.
 
 <a id="tensor-product"></a>
 
 ### Tensor product / symmetric and exterior powers
 
-A construction that makes bilinear combinations into linear data. If two matrices have eigenvalues \(\alpha_i\) and \(\beta_j\), their tensor product has all products \(\alpha_i\beta_j\); dimensions multiply. Symmetric and exterior powers retain specified symmetric or alternating combinations. Over the characteristic-zero fields used here, the rank-two tensor square splits into symmetric-square and exterior-square pieces.
+A construction that makes bilinear combinations into linear data. If two matrices have eigenvalues $\alpha_i$ and $\beta_j$, their tensor product has all products $\alpha_i\beta_j$; dimensions multiply. Symmetric and exterior powers retain specified symmetric or alternating combinations. Over the characteristic-zero fields used here, the rank-two tensor square splits into symmetric-square and exterior-square pieces.
 
 <a id="dual"></a>
 
@@ -540,7 +540,7 @@ A precise topological finiteness condition: every open cover has a finite subcov
 
 ### Complex number / complex plane
 
-A value \(a+bi\), where \(i^2=-1\), represented by a point in a plane. Its real part is \(a\), imaginary part is \(b\), and magnitude is \(\sqrt{a^2+b^2}\). Complex conjugation sends \(a+bi\) to \(a-bi\). This is the input/output setting of the L-functions here.
+A value $a+bi$, where $i^2=-1$, represented by a point in a plane. Its real part is $a$, imaginary part is $b$, and magnitude is $\sqrt{a^2+b^2}$. Complex conjugation sends $a+bi$ to $a-bi$. This is the input/output setting of the L-functions here.
 
 <a id="function-operator"></a>
 
@@ -582,7 +582,7 @@ A measure consistently assigns nonnegative sizes to sets. It is a probability me
 
 ### Gaussian / normal distribution
 
-The familiar bell-shaped probability law, specified by a mean and variance. Independent Gaussian quantities remain Gaussian when added with fixed coefficients. A different use of “Gaussian” in the repository names the field \(\mathbb Q(i)\); it is not a probability distribution.
+The familiar bell-shaped probability law, specified by a mean and variance. Independent Gaussian quantities remain Gaussian when added with fixed coefficients. A different use of “Gaussian” in the repository names the field $\mathbb Q(i)$; it is not a probability distribution.
 
 <a id="moments"></a>
 
@@ -600,7 +600,7 @@ For random quantities, knowing one does not change the other's probability law; 
 
 ### Entropy / conditional entropy / mutual information
 
-Entropy measures expected surprise in an observation: for discrete outcomes with probabilities \(p_i\), \(-\sum p_i\log p_i\). Conditional entropy measures remaining uncertainty after another observation. Mutual information measures uncertainty removed by observing the other quantity. Log base sets the units; entropy is not simply another name for the repository's rank.
+Entropy measures expected surprise in an observation: for discrete outcomes with probabilities $p_i$, $-\sum p_i\log p_i$. Conditional entropy measures remaining uncertainty after another observation. Mutual information measures uncertainty removed by observing the other quantity. Log base sets the units; entropy is not simply another name for the repository's rank.
 
 <a id="central-limit"></a>
 
@@ -630,7 +630,7 @@ Haar measure is a translation-invariant way to measure a locally compact group; 
 
 ### Flag / filtration
 
-A nested family of subspaces or subobjects indexed by a threshold. In the repository's flag law, rank at threshold \(t\) equals the measure of values at least \(t\). When total rank is 1 this behaves like a probability tail. Classical finite flags are a related, more familiar nested-subspace picture.
+A nested family of subspaces or subobjects indexed by a threshold. In the repository's flag law, rank at threshold $t$ equals the measure of values at least $t$. When total rank is 1 this behaves like a probability tail. Classical finite flags are a related, more familiar nested-subspace picture.
 
 <a id="site-reading"></a>
 
@@ -642,7 +642,7 @@ A nested family of subspaces or subobjects indexed by a threshold. In the reposi
 
 ### Height
 
-An arithmetic size measure, analogous to bit length. For a reduced rational \(u/v\), logarithmic height is \(\log\max(|u|,|v|)\). In the ranked construction height is also a precisely specified structural quantity. It is not computer runtime, and different arithmetic normalizations must be tracked.
+An arithmetic size measure, analogous to bit length. For a reduced rational $u/v$, logarithmic height is $\log\max(|u|,|v|)$. In the ranked construction height is also a precisely specified structural quantity. It is not computer runtime, and different arithmetic normalizations must be tracked.
 
 <a id="degree-slope"></a>
 
@@ -660,7 +660,7 @@ In ordinary sheaf cohomology, these name groups or vector spaces in degrees zero
 
 ### Flow / logarithmic position
 
-A flow expresses compatible continuous evolution. The repository uses a group with a real position map and compact phase directions; positions add under multiplication. Prime labels have position \(\log p\), turning multiplication by a prime into a shift in logarithmic scale. This is richer than just exponentiating one finite matrix.
+A flow expresses compatible continuous evolution. The repository uses a group with a real position map and compact phase directions; positions add under multiplication. Prime labels have position $\log p$, turning multiplication by a prime into a shift in logarithmic scale. This is richer than just exponentiating one finite matrix.
 
 <a id="theta-code"></a>
 
@@ -702,7 +702,7 @@ Geometric pairings can be forced to have particular signs or size bounds. Classi
 
 ### Variety
 
-A geometric object described by polynomial equations, possibly in several coordinate charts and over different fields. The equation \(x^2+y^2=1\) is an elementary model. Depending on convention, “variety” may require a single irreducible piece, so exact source definitions matter.
+A geometric object described by polynomial equations, possibly in several coordinate charts and over different fields. The equation $x^2+y^2=1$ is an elementary model. Depending on convention, “variety” may require a single irreducible piece, so exact source definitions matter.
 
 <a id="scheme"></a>
 
@@ -726,13 +726,13 @@ An algebraic curve has one algebraic dimension; a smooth complex curve has two r
 
 ### Elliptic curve
 
-A smooth projective genus-one curve with a chosen point, giving its points an algebraically defined addition law. It is not a geometric ellipse. Equations such as \(y^2=x^3-x+1\), together with the point at infinity, give examples when nonsingular. Over finite fields its point count supplies the running arithmetic fingerprint.
+A smooth projective genus-one curve with a chosen point, giving its points an algebraically defined addition law. It is not a geometric ellipse. Equations such as $y^2=x^3-x+1$, together with the point at infinity, give examples when nonsingular. Over finite fields its point count supplies the running arithmetic fingerprint.
 
 <a id="smooth-singular"></a>
 
 ### Smooth / singular
 
-Smooth geometry has well-behaved local coordinates, without an algebraic crossing or cusp defect. A singular point lacks that regularity. The origin of \(y^2=x^3\) is a cusp, although most points of that curve are smooth. Exact algebraic smoothness works over fields where a drawn real picture is insufficient.
+Smooth geometry has well-behaved local coordinates, without an algebraic crossing or cusp defect. A singular point lacks that regularity. The origin of $y^2=x^3$ is a cusp, although most points of that curve are smooth. Exact algebraic smoothness works over fields where a drawn real picture is insufficient.
 
 <a id="sheaf"></a>
 
@@ -756,7 +756,7 @@ Linear/algebraic measurements of global geometry, organized by degrees. They can
 
 ### Differential form
 
-A geometric or algebraic object that can be integrated along paths or higher-dimensional cycles; a one-form looks locally like sums of \(f_i(x)\,dx_i\). Differential forms provide coordinate-compatible ways to measure geometry and define periods and de Rham cohomology.
+A geometric or algebraic object that can be integrated along paths or higher-dimensional cycles; a one-form looks locally like sums of $f_i(x)\thinspace dx_i$. Differential forms provide coordinate-compatible ways to measure geometry and define periods and de Rham cohomology.
 
 <a id="divisor"></a>
 
@@ -774,13 +774,13 @@ A theorem relating how many independent functions/sections exist with specified 
 
 ### Cover / covering space
 
-A map locally resembling several separate sheets of the same region; \(z\mapsto z^3\) on the punctured complex plane has three sheets. An **open cover**, a collection of regions whose union is the whole space, is another meaning. The generalized arithmetic covers in the source carry additional structure.
+A map locally resembling several separate sheets of the same region; $z\mapsto z^3$ on the punctured complex plane has three sheets. An **open cover**, a collection of regions whose union is the whole space, is another meaning. The generalized arithmetic covers in the source carry additional structure.
 
 <a id="etale"></a>
 
 ### Étale
 
-An algebraic condition modeling a locally well-behaved coordinate change. A finite étale map is the counterpart of an unbranched finite-sheeted cover. Over the complex numbers, \(z\mapsto z^3\) is étale away from zero; adding zero introduces a branch point. The algebraic definition also works outside complex geometry.
+An algebraic condition modeling a locally well-behaved coordinate change. A finite étale map is the counterpart of an unbranched finite-sheeted cover. Over the complex numbers, $z\mapsto z^3$ is étale away from zero; adding zero introduces a branch point. The algebraic definition also works outside complex geometry.
 
 <a id="fundamental-group"></a>
 
@@ -798,13 +798,13 @@ The transformation obtained by transporting data around a closed loop. Continuin
 
 ### Connection / horizontal solution
 
-A rule for differentiating vector-valued data while accounting for changing local frames. A horizontal solution has zero connection-derivative; in coordinates this can be a system \(y'=A(x)y\). Its analytic continuation can produce monodromy.
+A rule for differentiating vector-valued data while accounting for changing local frames. A horizontal solution has zero connection-derivative; in coordinates this can be a system $y'=A(x)y$. Its analytic continuation can produce monodromy.
 
 <a id="p-curvature"></a>
 
 ### p-curvature
 
-After reduction modulo \(p\), compare applying a connection-derivative \(p\) times with the connection along the p-th power of the underlying derivative. Their discrepancy is p-curvature. It is an arithmetic characteristic-p measurement, not ordinary curvature of a surface. Vanishing at several sampled primes is weaker than vanishing for every sufficiently large prime.
+After reduction modulo $p$, compare applying a connection-derivative $p$ times with the connection along the p-th power of the underlying derivative. Their discrepancy is p-curvature. It is an arithmetic characteristic-p measurement, not ordinary curvature of a surface. Vanishing at several sampled primes is weaker than vanishing for every sufficiently large prime.
 
 <a id="projective-proper"></a>
 
@@ -816,7 +816,7 @@ Projective geometry includes directions at infinity in an algebraic framework. P
 
 ### Blowup / resolution of singularities
 
-A blowup replaces a locus by directional information, sometimes separating behavior compressed into a singular point. For \(y^2=x^3\), the chart \(y=ux\) gives strict transform \(u^2=x\). A resolution uses controlled modifications to obtain smooth geometry; the full source theorem additionally controls exceptional loci and compatibility.
+A blowup replaces a locus by directional information, sometimes separating behavior compressed into a singular point. For $y^2=x^3$, the chart $y=ux$ gives strict transform $u^2=x$. A resolution uses controlled modifications to obtain smooth geometry; the full source theorem additionally controls exceptional loci and compatibility.
 
 <a id="flattening-compactification"></a>
 
@@ -882,7 +882,7 @@ Operations on the shared representation data have matching automorphic construct
 
 ### Base change / induction
 
-Base change moves an object to a larger field; representation restriction is the corresponding direction on Galois groups. At an unramified residue degree \(f\), eigenvalues become \(\alpha_i^f\). Induction builds a representation over the smaller field from one over an extension and generally multiplies dimension by the extension degree.
+Base change moves an object to a larger field; representation restriction is the corresponding direction on Galois groups. At an unramified residue degree $f$, eigenvalues become $\alpha_i^f$. Induction builds a representation over the smaller field from one over an extension and generally multiplies dimension by the extension degree.
 
 <a id="isobaric-multiplicity"></a>
 
@@ -894,19 +894,19 @@ An isobaric sum packages automorphic constituents in the analogue of a semisimpl
 
 ### Ramanujan / tempered
 
-Temperedness is a technical representation-theoretic bound on spectral growth. In the relevant unramified unitary GL_n setting it says normalized Satake parameters have magnitude 1. Ramanujan-type statements assert the required temperedness. For a weight-one rank-two example this corresponds to a trace bound of size \(2\sqrt p\), not every raw trace being at most 1.
+Temperedness is a technical representation-theoretic bound on spectral growth. In the relevant unramified unitary GL_n setting it says normalized Satake parameters have magnitude 1. Ramanujan-type statements assert the required temperedness. For a weight-one rank-two example this corresponds to a trace bound of size $2\sqrt p$, not every raw trace being at most 1.
 
 <a id="selberg"></a>
 
 ### Selberg bound
 
-A lower bound on the relevant nontrivial Laplace eigenvalues in the specified congruence setting, often written \(\lambda\ge1/4\). Constant functions can have eigenvalue zero and are not the nontrivial cuspidal spectrum at issue. Preserve the precise space, level, and form hypotheses.
+A lower bound on the relevant nontrivial Laplace eigenvalues in the specified congruence setting, often written $\lambda\ge1/4$. Constant functions can have eigenvalue zero and are not the nontrivial cuspidal spectrum at issue. Preserve the precise space, level, and form hypotheses.
 
 <a id="sato-tate"></a>
 
 ### Sato–Tate
 
-A law describing how normalized prime fingerprints are distributed using Haar measure on an associated compact group. The familiar SU(2) trace law is semicircular on \([-2,2]\), but other objects can have other groups and distributions. It controls statistics across primes, rather than only a bound at one prime.
+A law describing how normalized prime fingerprints are distributed using Haar measure on an associated compact group. The familiar SU(2) trace law is semicircular on $[-2,2]$, but other objects can have other groups and distributions. It controls statistics across primes, rather than only a bound at one prime.
 
 <a id="arthur"></a>
 
@@ -930,7 +930,7 @@ The family of questions linking suitable arithmetic p-adic representations to ge
 
 ### Period / period lattice / Hodge structure
 
-A period is an integral of a differential form over a suitable path or cycle. For an elliptic curve, independent complex periods generate a lattice, giving the analytic picture \(\mathbb C/\Lambda\). A Hodge structure packages how cohomology separates by differential-form type, together with rational/integral compatibility. Generalized Hodge-sign structures in the repository need additional definitions.
+A period is an integral of a differential form over a suitable path or cycle. For an elliptic curve, independent complex periods generate a lattice, giving the analytic picture $\mathbb C/\Lambda$. A Hodge structure packages how cohomology separates by differential-form type, together with rational/integral compatibility. Generalized Hodge-sign structures in the repository need additional definitions.
 
 <a id="abelian-variety"></a>
 
@@ -942,13 +942,13 @@ An abelian variety is a smooth projective algebraic variety with a commutative a
 
 ### Isogeny
 
-A surjective algebraic group map between abelian varieties with finite kernel. Multiplication by a nonzero integer \(n\) on a complex elliptic curve is an example, with \(n^2\) points in its kernel. Isogenous objects need not be isomorphic, even though they share substantial arithmetic structure.
+A surjective algebraic group map between abelian varieties with finite kernel. Multiplication by a nonzero integer $n$ on a complex elliptic curve is an example, with $n^2$ points in its kernel. Isogenous objects need not be isomorphic, even though they share substantial arithmetic structure.
 
 <a id="tate-module"></a>
 
 ### Tate module / torsion
 
-A torsion point becomes zero after adding it to itself a specified number of times. A Tate module assembles compatible \(\ell^n\)-torsion points for every \(n\), carrying Galois actions. For a characteristic-zero elliptic curve it has rank 2 over \(\mathbb Z_\ell\), and dimension 2 after passing to \(\mathbb Q_\ell\). It is not one finite torsion set.
+A torsion point becomes zero after adding it to itself a specified number of times. A Tate module assembles compatible $\ell^n$-torsion points for every $n$, carrying Galois actions. For a characteristic-zero elliptic curve it has rank 2 over $\mathbb Z_\ell$, and dimension 2 after passing to $\mathbb Q_\ell$. It is not one finite torsion set.
 
 <a id="period-ring"></a>
 
@@ -960,13 +960,13 @@ Period rings are comparison environments relating p-adic Galois actions to filte
 
 ### Weight / purity / Tate twist
 
-Pure weight \(w\) means good-prime algebraic eigenvalues and all their algebraic conjugates, viewed through complex embeddings, have magnitude \(q^{w/2}\). A Tate twist multiplies by a specified power of a one-dimensional cyclotomic representation, shifting weights. Signs depend on conventions. Weight is a scale law, not vector-space dimension.
+Pure weight $w$ means good-prime algebraic eigenvalues and all their algebraic conjugates, viewed through complex embeddings, have magnitude $q^{w/2}$. A Tate twist multiplies by a specified power of a one-dimensional cyclotomic representation, shifting weights. Signs depend on conventions. Weight is a scale law, not vector-space dimension.
 
 <a id="compatible-system"></a>
 
 ### Compatible system
 
-Representations over different \(\ell\)-adic coefficient fields whose good-prime characteristic polynomials agree through one specified common coefficient field. Their matrices need not belong to the same field or have the same entries. Independence of \(\ell\) is expressed through this shared arithmetic data.
+Representations over different $\ell$-adic coefficient fields whose good-prime characteristic polynomials agree through one specified common coefficient field. Their matrices need not belong to the same field or have the same entries. Independence of $\ell$ is expressed through this shared arithmetic data.
 
 <a id="motive"></a>
 
@@ -1008,7 +1008,7 @@ Deformation studies families of representations satisfying prescribed equations 
 
 ### Radical / abc
 
-The radical multiplies distinct prime factors once: \(\operatorname{rad}(72)=6\). The abc inequality bounds a coprime sum \(a+b=c\) using \(\operatorname{rad}(abc)^{1+\varepsilon}\) times a constant depending on \(\varepsilon\). That constant is essential; it does not say every triple has size below its radical.
+The radical multiplies distinct prime factors once: $\mathop{\mathrm{rad}}(72)=6$. The abc inequality bounds a coprime sum $a+b=c$ using $\mathop{\mathrm{rad}}(abc)^{1+\varepsilon}$ times a constant depending on $\varepsilon$. That constant is essential; it does not say every triple has size below its radical.
 
 <a id="discriminant"></a>
 
@@ -1026,7 +1026,7 @@ A special locus has specified extra algebraic relations or symmetry. Defect is t
 
 ### Zilber–Pink
 
-A framework for finiteness of unexpectedly large intersections with special loci, including torus, modular, and Shimura settings. The root-of-unity points on \(x+y=1\) provide the guide's small example. General finiteness and effective bounds have their own precise ambient definitions and hypotheses.
+A framework for finiteness of unexpectedly large intersections with special loci, including torus, modular, and Shimura settings. The root-of-unity points on $x+y=1$ provide the guide's small example. General finiteness and effective bounds have their own precise ambient definitions and hypotheses.
 
 <a id="effective"></a>
 
@@ -1064,24 +1064,24 @@ A Lean declaration may use mathematical choices without providing an extracted e
 
 This is the same example as the main guide, unpacked one data type at a time.
 
-1. **An equation:** \(E:y^2=x^3-x+1\).
+1. **An equation:** $E:y^2=x^3-x+1$.
 2. **One finite arithmetic environment:** reduce modulo the good prime 5 and count 8 projective points, including the point at infinity.
-3. **One summary number:** \(a_5=5+1-8=-2\).
-4. **The Frobenius characteristic polynomial:** \(P_5(X)=X^2-a_5X+5=X^2+2X+5\).
-5. **Its roots:** \(-1+2i,-1-2i\). These are the associated local Frobenius eigenvalues in this convention. Their sum is −2, product is 5, and magnitude is \(\sqrt5\).
-6. **A local denominator:** \(Q_5(t)=1-a_5t+5t^2=1+2t+5t^2\).
-7. **The local factor:** \(L_5(s)=1/Q_5(5^{-s})\). At \(s=2\), it is \(125/136\approx0.919118\).
+3. **One summary number:** $a_5=5+1-8=-2$.
+4. **The Frobenius characteristic polynomial:** $P_5(X)=X^2-a_5X+5=X^2+2X+5$.
+5. **Its roots:** $-1+2i,-1-2i$. These are the associated local Frobenius eigenvalues in this convention. Their sum is −2, product is 5, and magnitude is $\sqrt5$.
+6. **A local denominator:** $Q_5(t)=1-a_5t+5t^2=1+2t+5t^2$.
+7. **The local factor:** $L_5(s)=1/Q_5(5^{-s})$. At $s=2$, it is $125/136\approx0.919118$.
 8. **The global arithmetic object:** combine the appropriate local factors over all primes, including the correct exceptional factors, in an initial convergence region. Further theorems provide continuation and the completed function's analytic properties.
 
 The two polynomials play different roles:
 
-\[
+$$
 \underbrace{\det(XI-A_5)}_{\text{roots are eigenvalues}}
 =X^2+2X+5,
 \qquad
 \underbrace{\det(I-tA_5)}_{\text{local-factor denominator}}
 =1+2t+5t^2.
-\]
+$$
 
 The denominator's roots are reciprocals of the nonzero eigenvalues, not the same roots. A zero of the **global L-function** is instead a complex input where its continued output vanishes. It is not one of the local matrix eigenvalues, and setting a local denominator to zero produces a local pole rather than a global zero.
 
@@ -1096,11 +1096,11 @@ local_value = (1 / denominator).real
 assert abs(local_value - 125/136) < 1e-12
 ```
 
-For unitary normalization divide both eigenvalues by \(\sqrt5\). More generally, for pure weight \(w\),
+For unitary normalization divide both eigenvalues by $\sqrt5$. More generally, for pure weight $w$,
 
-\[
+$$
 L^{\mathrm{unitary}}(s)=L^{\mathrm{arithmetic}}(s+w/2)
-\]
+$$
 
 with matching local/archimedean conventions. Weight one shifts arithmetic center 1 to unitary center 1/2.
 
