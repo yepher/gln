@@ -436,6 +436,6 @@ Use the fixed curve y² = x³ − x + 1 at p = 5. Its point count is 8, so a₅ 
 
 ## Publishing handoff
 
-The local repository's origin is `constantterm/gln`, on branch `main`. This map and configuration are local preparation. Include `.devin/wiki.json` and the `gln-for-dummies` learning material in the GitHub repository you want indexed, then generate or refresh its wiki through DeepWiki/Devin. [DeepWiki generation instructions](https://docs.devin.ai/work-with-devin/deepwiki#getting-started).
+The local repository's origin is `yepher/gln` (`git@github.com:yepher/gln.git` over SSH), on branch `main`. This map and configuration are local preparation. Include `.devin/wiki.json` and the `gln-for-dummies` learning material in the GitHub repository you want indexed, then generate or refresh its wiki through DeepWiki/Devin. [DeepWiki generation instructions](https://docs.devin.ai/work-with-devin/deepwiki#getting-started).
 
 If publishing through a fork, push to that fork and index its GitHub URL. Check that the generated sidebar includes all configured pages and that citations resolve to the indexed repository. Local absolute paths in older guide files are not web citations.
