@@ -1,0 +1,603 @@
+{
+  "repository": "/Users/chriswilson/yephworking/github/gln",
+  "source_files": 129503,
+  "lean_files": 129497,
+  "lean_lines": 18202147,
+  "lean_bytes": 1237758691,
+  "scan_seconds": 39.52,
+  "branches": {
+    "AbcConjecture": {
+      "files": 5183,
+      "bytes": 39084914,
+      "lines": 689004,
+      "lemma": 5162,
+      "def": 13158,
+      "theorem": 40215,
+      "doc_comments": 0,
+      "structure": 829,
+      "instance": 223,
+      "abbrev": 833,
+      "class": 146,
+      "inductive": 26
+    },
+    "AbelianVarieties": {
+      "files": 2470,
+      "bytes": 25427217,
+      "lines": 380710,
+      "theorem": 23896,
+      "doc_comments": 0,
+      "def": 6281,
+      "structure": 620,
+      "abbrev": 1140,
+      "inductive": 9,
+      "lemma": 1178,
+      "instance": 159,
+      "class": 4
+    },
+    "AlgebraicGeometry": {
+      "files": 2747,
+      "bytes": 76509893,
+      "lines": 1018298,
+      "theorem": 42962,
+      "doc_comments": 0,
+      "def": 8962,
+      "lemma": 4692,
+      "structure": 366,
+      "abbrev": 2270,
+      "instance": 509,
+      "class": 26,
+      "inductive": 4
+    },
+    "AnabelianGeometry": {
+      "files": 42847,
+      "bytes": 282709489,
+      "lines": 4203762,
+      "theorem": 204090,
+      "doc_comments": 0,
+      "def": 63080,
+      "instance": 1787,
+      "structure": 2690,
+      "abbrev": 2229,
+      "lemma": 1745,
+      "inductive": 45,
+      "class": 24
+    },
+    "ArtinConjecture": {
+      "files": 24666,
+      "bytes": 190067973,
+      "lines": 2794446,
+      "def": 44456,
+      "doc_comments": 0,
+      "theorem": 171947,
+      "structure": 5322,
+      "abbrev": 3948,
+      "instance": 2234,
+      "inductive": 121,
+      "class": 72,
+      "lemma": 10104
+    },
+    "AutomorphicForms": {
+      "files": 7839,
+      "bytes": 47335685,
+      "lines": 666753,
+      "def": 11654,
+      "theorem": 42893,
+      "doc_comments": 0,
+      "abbrev": 516,
+      "structure": 915,
+      "inductive": 17,
+      "instance": 255,
+      "class": 10,
+      "lemma": 3105
+    },
+    "Challenge.lean": {
+      "files": 1,
+      "bytes": 1927468,
+      "lines": 37779,
+      "abbrev": 377,
+      "def": 3352,
+      "instance": 292,
+      "structure": 686,
+      "theorem": 329,
+      "lemma": 9,
+      "class": 44,
+      "inductive": 6,
+      "doc_comments": 0
+    },
+    "ForMathlib": {
+      "files": 767,
+      "bytes": 5885599,
+      "lines": 104878,
+      "theorem": 8773,
+      "doc_comments": 0,
+      "def": 1059,
+      "structure": 99,
+      "lemma": 191,
+      "instance": 270,
+      "abbrev": 133,
+      "class": 17,
+      "inductive": 6
+    },
+    "Functoriality": {
+      "files": 6318,
+      "bytes": 169909526,
+      "lines": 2548482,
+      "theorem": 157988,
+      "doc_comments": 0,
+      "class": 20,
+      "def": 39616,
+      "abbrev": 3589,
+      "instance": 1852,
+      "structure": 2564,
+      "inductive": 15,
+      "lemma": 15013
+    },
+    "GaussianModel": {
+      "files": 26908,
+      "bytes": 253295797,
+      "lines": 3434429,
+      "theorem": 282731,
+      "def": 50449,
+      "structure": 15313,
+      "doc_comments": 0,
+      "abbrev": 9607,
+      "instance": 8451,
+      "class": 890,
+      "inductive": 475,
+      "opaque": 2,
+      "lemma": 2477
+    },
+    "Motives": {
+      "files": 1235,
+      "bytes": 11116054,
+      "lines": 175871,
+      "abbrev": 226,
+      "theorem": 12238,
+      "def": 2440,
+      "doc_comments": 0,
+      "structure": 483,
+      "instance": 204,
+      "lemma": 140,
+      "class": 42,
+      "inductive": 4
+    },
+    "PCurvature": {
+      "files": 659,
+      "bytes": 4431428,
+      "lines": 71056,
+      "def": 1115,
+      "theorem": 5797,
+      "doc_comments": 0,
+      "structure": 140,
+      "instance": 51,
+      "abbrev": 48,
+      "inductive": 9,
+      "class": 11
+    },
+    "PadicHodgeTheory": {
+      "files": 160,
+      "bytes": 2069280,
+      "lines": 35241,
+      "def": 287,
+      "theorem": 2491,
+      "instance": 72,
+      "doc_comments": 0,
+      "abbrev": 32,
+      "structure": 24,
+      "class": 2
+    },
+    "Reciprocity": {
+      "files": 5016,
+      "bytes": 104436551,
+      "lines": 1675239,
+      "doc_comments": 0,
+      "def": 24420,
+      "theorem": 105745,
+      "structure": 2154,
+      "abbrev": 1757,
+      "instance": 871,
+      "class": 47,
+      "inductive": 29,
+      "lemma": 1852
+    },
+    "Results": {
+      "files": 1742,
+      "bytes": 13260407,
+      "lines": 194511,
+      "doc_comments": 0,
+      "theorem": 12496,
+      "def": 3760,
+      "lemma": 247,
+      "abbrev": 216,
+      "instance": 59,
+      "structure": 512,
+      "inductive": 8
+    },
+    "ZilberPink": {
+      "files": 939,
+      "bytes": 10291410,
+      "lines": 171688,
+      "structure": 174,
+      "def": 4121,
+      "theorem": 7672,
+      "doc_comments": 0,
+      "abbrev": 157,
+      "lemma": 1182,
+      "instance": 68,
+      "inductive": 3,
+      "class": 9
+    }
+  },
+  "internal_imports": 344088,
+  "cross_branch_imports": [
+    {
+      "from": "Reciprocity",
+      "to": "Functoriality",
+      "count": 4906
+    },
+    {
+      "from": "ArtinConjecture",
+      "to": "Functoriality",
+      "count": 2369
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "ForMathlib",
+      "count": 1110
+    },
+    {
+      "from": "ArtinConjecture",
+      "to": "ForMathlib",
+      "count": 1020
+    },
+    {
+      "from": "ArtinConjecture",
+      "to": "Reciprocity",
+      "count": 616
+    },
+    {
+      "from": "Functoriality",
+      "to": "AlgebraicGeometry",
+      "count": 592
+    },
+    {
+      "from": "Results",
+      "to": "Reciprocity",
+      "count": 444
+    },
+    {
+      "from": "Functoriality",
+      "to": "ForMathlib",
+      "count": 418
+    },
+    {
+      "from": "AutomorphicForms",
+      "to": "GaussianModel",
+      "count": 374
+    },
+    {
+      "from": "Reciprocity",
+      "to": "ForMathlib",
+      "count": 357
+    },
+    {
+      "from": "Results",
+      "to": "Functoriality",
+      "count": 331
+    },
+    {
+      "from": "GaussianModel",
+      "to": "ForMathlib",
+      "count": 306
+    },
+    {
+      "from": "Motives",
+      "to": "AlgebraicGeometry",
+      "count": 240
+    },
+    {
+      "from": "Motives",
+      "to": "Results",
+      "count": 202
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "AbelianVarieties",
+      "count": 160
+    },
+    {
+      "from": "Results",
+      "to": "AlgebraicGeometry",
+      "count": 126
+    },
+    {
+      "from": "AbelianVarieties",
+      "to": "AbcConjecture",
+      "count": 108
+    },
+    {
+      "from": "Results",
+      "to": "AutomorphicForms",
+      "count": 103
+    },
+    {
+      "from": "Motives",
+      "to": "GaussianModel",
+      "count": 99
+    },
+    {
+      "from": "AlgebraicGeometry",
+      "to": "ForMathlib",
+      "count": 98
+    },
+    {
+      "from": "Results",
+      "to": "GaussianModel",
+      "count": 90
+    },
+    {
+      "from": "ZilberPink",
+      "to": "AbelianVarieties",
+      "count": 85
+    },
+    {
+      "from": "Functoriality",
+      "to": "Reciprocity",
+      "count": 80
+    },
+    {
+      "from": "AbelianVarieties",
+      "to": "ZilberPink",
+      "count": 75
+    },
+    {
+      "from": "Results",
+      "to": "AnabelianGeometry",
+      "count": 59
+    },
+    {
+      "from": "Reciprocity",
+      "to": "GaussianModel",
+      "count": 55
+    },
+    {
+      "from": "PCurvature",
+      "to": "GaussianModel",
+      "count": 52
+    },
+    {
+      "from": "Reciprocity",
+      "to": "AlgebraicGeometry",
+      "count": 52
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "AlgebraicGeometry",
+      "count": 51
+    },
+    {
+      "from": "Reciprocity",
+      "to": "AutomorphicForms",
+      "count": 49
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "Results",
+      "count": 47
+    },
+    {
+      "from": "Reciprocity",
+      "to": "PadicHodgeTheory",
+      "count": 35
+    },
+    {
+      "from": "ArtinConjecture",
+      "to": "AlgebraicGeometry",
+      "count": 28
+    },
+    {
+      "from": "GaussianModel",
+      "to": "Reciprocity",
+      "count": 26
+    },
+    {
+      "from": "ZilberPink",
+      "to": "AbcConjecture",
+      "count": 22
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "AbcConjecture",
+      "count": 19
+    },
+    {
+      "from": "PadicHodgeTheory",
+      "to": "Reciprocity",
+      "count": 18
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "Motives",
+      "count": 14
+    },
+    {
+      "from": "AutomorphicForms",
+      "to": "Reciprocity",
+      "count": 14
+    },
+    {
+      "from": "Results",
+      "to": "Motives",
+      "count": 14
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "ZilberPink",
+      "count": 13
+    },
+    {
+      "from": "Motives",
+      "to": "ZilberPink",
+      "count": 9
+    },
+    {
+      "from": "Reciprocity",
+      "to": "AbelianVarieties",
+      "count": 8
+    },
+    {
+      "from": "Results",
+      "to": "PCurvature",
+      "count": 8
+    },
+    {
+      "from": "AutomorphicForms",
+      "to": "Functoriality",
+      "count": 7
+    },
+    {
+      "from": "GaussianModel",
+      "to": "Results",
+      "count": 7
+    },
+    {
+      "from": "Motives",
+      "to": "ForMathlib",
+      "count": 7
+    },
+    {
+      "from": "PadicHodgeTheory",
+      "to": "ForMathlib",
+      "count": 7
+    },
+    {
+      "from": "Reciprocity",
+      "to": "Results",
+      "count": 7
+    },
+    {
+      "from": "AbcConjecture",
+      "to": "AbelianVarieties",
+      "count": 6
+    },
+    {
+      "from": "AbelianVarieties",
+      "to": "ForMathlib",
+      "count": 6
+    },
+    {
+      "from": "Motives",
+      "to": "Reciprocity",
+      "count": 6
+    },
+    {
+      "from": "Reciprocity",
+      "to": "ArtinConjecture",
+      "count": 6
+    },
+    {
+      "from": "Results",
+      "to": "PadicHodgeTheory",
+      "count": 6
+    },
+    {
+      "from": "Reciprocity",
+      "to": "Motives",
+      "count": 5
+    },
+    {
+      "from": "AutomorphicForms",
+      "to": "ForMathlib",
+      "count": 4
+    },
+    {
+      "from": "GaussianModel",
+      "to": "AutomorphicForms",
+      "count": 4
+    },
+    {
+      "from": "GaussianModel",
+      "to": "Functoriality",
+      "count": 3
+    },
+    {
+      "from": "Motives",
+      "to": "AbelianVarieties",
+      "count": 3
+    },
+    {
+      "from": "AbcConjecture",
+      "to": "GaussianModel",
+      "count": 2
+    },
+    {
+      "from": "Functoriality",
+      "to": "ArtinConjecture",
+      "count": 2
+    },
+    {
+      "from": "Motives",
+      "to": "Functoriality",
+      "count": 2
+    },
+    {
+      "from": "Motives",
+      "to": "AbcConjecture",
+      "count": 2
+    },
+    {
+      "from": "Reciprocity",
+      "to": "AbcConjecture",
+      "count": 2
+    },
+    {
+      "from": "Results",
+      "to": "ForMathlib",
+      "count": 2
+    },
+    {
+      "from": "AbcConjecture",
+      "to": "ForMathlib",
+      "count": 1
+    },
+    {
+      "from": "AnabelianGeometry",
+      "to": "Functoriality",
+      "count": 1
+    },
+    {
+      "from": "Functoriality",
+      "to": "AutomorphicForms",
+      "count": 1
+    },
+    {
+      "from": "GaussianModel",
+      "to": "AbcConjecture",
+      "count": 1
+    },
+    {
+      "from": "Motives",
+      "to": "ArtinConjecture",
+      "count": 1
+    }
+  ],
+  "results_all_reachable_modules": 129496,
+  "results_all_reachable_by_branch": {
+    "AlgebraicGeometry": 2747,
+    "AnabelianGeometry": 42847,
+    "GaussianModel": 26908,
+    "ArtinConjecture": 24666,
+    "AbcConjecture": 5183,
+    "AbelianVarieties": 2470,
+    "Reciprocity": 5016,
+    "Results": 1742,
+    "Functoriality": 6318,
+    "ForMathlib": 767,
+    "Motives": 1235,
+    "AutomorphicForms": 7839,
+    "ZilberPink": 939,
+    "PCurvature": 659,
+    "PadicHodgeTheory": 160
+  },
+  "example_commands": []
+}

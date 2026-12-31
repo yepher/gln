@@ -1,0 +1,93 @@
+<div id="gln-frobenius-scales" style="display:grid;grid-template-columns:minmax(0,1fr);width:100%;min-width:0;gap:16px">
+  <h3>One polynomial, two scales</h3>
+  <div class="viz-controls">
+    <label class="form-label">Good prime
+      <select id="gln-prime" class="form-select">
+        <option value="5">5</option>
+        <option value="7">7</option>
+        <option value="11">11</option>
+        <option value="13">13</option>
+        <option value="17">17</option>
+      </select>
+    </label>
+    <label class="form-check">
+      <input id="gln-normalized" type="checkbox" class="form-check-input" checked>
+      <span class="form-check-label">Normalize eigenvalues</span>
+    </label>
+  </div>
+  <div id="gln-values" class="tabular-nums" aria-live="polite"></div>
+  <div class="viz-row text-small" style="gap:20px">
+    <span><span style="color:var(--viz-series-1)">●</span> Frobenius eigenvalues</span>
+    <span><span style="color:var(--viz-series-2)">━</span> Unit circle</span>
+    <span><span style="color:var(--muted-foreground)">┄</span> Arithmetic radius</span>
+  </div>
+  <div id="gln-complex-plane" style="width:100%;max-width:520px;margin-inline:auto" data-visualize-await-ready></div>
+</div>
+<script type="module">
+import * as Plot from "https://persistent.oaistatic.com/plugins/visualize/charts/1.13.7/plot.js"
+
+const root = document.getElementById("gln-frobenius-scales");
+const prime = root.querySelector("#gln-prime");
+const normalized = root.querySelector("#gln-normalized");
+const values = root.querySelector("#gln-values");
+const host = root.querySelector("#gln-complex-plane");
+const rows = [{p:5,points:8},{p:7,points:12},{p:11,points:10},{p:13,points:19},{p:17,points:14}];
+let view;
+
+function applyState(state) {
+  const content = state?.modelContent;
+  if (rows.some(d => d.p === Number(content?.prime))) prime.value = String(content.prime);
+  if (typeof content?.normalized === "boolean") normalized.checked = content.normalized;
+}
+
+function options() {
+  const row = rows.find(d => d.p === Number(prime.value)) || rows[0];
+  const a = row.p + 1 - row.points;
+  const radius = Math.sqrt(row.p);
+  const divisor = normalized.checked ? radius : 1;
+  const im = Math.sqrt(4 * row.p - a * a) / 2;
+  const roots = [{name:"α",x:a/2/divisor,y:im/divisor},{name:"β",x:a/2/divisor,y:-im/divisor}];
+  const circle = r => Array.from({length:181}, (_,i) => ({x:r*Math.cos(2*Math.PI*i/180),y:r*Math.sin(2*Math.PI*i/180)}));
+  const extent = radius * 1.2;
+  values.textContent = `Points: ${row.points} · Trace: ${a} · Eigenvalue magnitude: ${(radius/divisor).toFixed(4)}`;
+  return {
+    aspectRatio:1,
+    marginLeft:48,
+    marginRight:28,
+    x:{label:"Real part",domain:[-extent,extent],ticks:5,grid:false},
+    y:{label:"Imaginary part",domain:[-extent,extent],ticks:5,grid:false},
+    marks:[
+      Plot.ruleX([0],{stroke:"var(--border)"}),
+      Plot.ruleY([0],{stroke:"var(--border)"}),
+      Plot.line(circle(radius),{x:"x",y:"y",stroke:"var(--muted-foreground)",strokeDasharray:"4,4",strokeWidth:1}),
+      Plot.line(circle(1),{x:"x",y:"y",stroke:"var(--viz-series-2)",strokeWidth:1.8}),
+      Plot.dot(roots,{x:"x",y:"y",r:6,fill:"var(--viz-series-1)",tip:true,title:d=>`${d.name}: ${d.x.toFixed(5)} ${d.y<0?"−":"+"} ${Math.abs(d.y).toFixed(5)}i`}),
+      Plot.text(roots,{x:"x",y:"y",text:"name",dx:13,dy:-7,fill:"var(--foreground)",fontSize:14})
+    ]
+  };
+}
+
+function draw() {
+  const config = options();
+  if (view) view.update(config);
+  else view = Plot.mount(host,config);
+}
+
+function changed() {
+  draw();
+  if (window.openai?.setWidgetState) {
+    window.openai.setWidgetState({modelContent:{prime:Number(prime.value),normalized:normalized.checked},privateContent:null}).catch(()=>{});
+  }
+}
+
+applyState(window.openai?.widgetState);
+prime.addEventListener("change",changed);
+normalized.addEventListener("change",changed);
+window.addEventListener("openai:set_globals",event=>{
+  if (event.detail?.globals?.widgetState) {
+    applyState(event.detail.globals.widgetState);
+    draw();
+  }
+});
+draw();
+</script>

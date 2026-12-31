@@ -1,0 +1,24 @@
+{
+  "original_files_checked": 129503,
+  "changed": [],
+  "added": [],
+  "removed": [],
+  "original_repository_unchanged": true,
+  "teaching_examples_consistency_checks": "passed",
+  "notebook_executed_code_cells": 13,
+  "local_document_links_checked": 324,
+  "broken_local_links": 0,
+  "static_figures_rendered": 5,
+  "interactive_figure": "rendered; prime and normalization controls exercised",
+  "lean_build_run": false,
+  "deliverables_folder": "/Users/chriswilson/yephworking/github/gln/gln-for-dummies",
+  "relocation_note": "The original-file hash check predates the user-requested addition of the gln-for-dummies deliverables directory. Existing repository source files were not edited.",
+  "deepwiki": {
+    "pages": 27,
+    "notes": 12,
+    "primary_source_references": 125,
+    "schema_validation": "passed",
+    "map_config_parity": "passed",
+    "relative_links": "passed"
+  }
+}
