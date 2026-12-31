@@ -181,9 +181,26 @@ The repository's two-way reciprocity interface is particularly explicit in [Auto
 
 ### What happens at the exceptional primes
 
-The good-prime polynomial is the easiest interface, but it is not the complete local story. At a ramified place, inertia matters. A Weil–Deligne parameter also includes a nilpotent operator recording [monodromy](terminology.md#monodromy)/degeneration. At places above $\ell$, [de Rham](terminology.md#period-ring)/crystalline/semistable conditions supply additional comparison structure. At real and complex places, archimedean parameters supply [gamma factors](terminology.md#gamma-factor).
+**Worked example.** Return to $y^2=x^3-x+1$. Modulo 5 the curve is smooth, and counting 8 points gave $a_5=-2$. Modulo 23 the same cubic factors as $(x-13)^2(x-20)$. The repeated root makes $(13,0)$ a singular point. To see its shape, set $u=x-13$. The equation becomes $y^2=u^2(u+16)$, so the two tangent lines at the origin are $y=4u$ and $y=-4u$. Both slopes are visible on the 23-hour clock. This is a **split node**, a crossing with both branches defined modulo 23.
 
-The repository's local Langlands, local-global compatibility, and weight-monodromy branches align these richer local descriptions. Thus “matches at almost every prime” is a useful first concept, while the final compatibility packages contain substantially more information.
+Counting all points on this singular model gives 23, including the node and the point at infinity. You can see the count by writing $t=y/(x-13)$ away from the node. Then $x=t^2+20$ and $y=t(x-13)$, so every value of $t$ gives a point, with $t=4$ and $t=-4$ giving the same node. That gives 22 affine points and one at infinity.
+
+Write $T=p^{-s}$ and let $P_p(T)$ denote the denominator of the Euler factor in [Chapter 4](#4-l-functions-assemble-the-local-fingerprints). The two primes give:
+
+| Prime | Shape modulo the prime | $p+1-$ point count | $P_p(T)$ |
+|---:|---|---:|---|
+| 5 | Smooth | $-2$ | $1+2T+5T^2$ |
+| 23 | Split node | $1$ | $1-T$ |
+
+The count difference still gives the linear coefficient up to sign in this example. The split node changes the degree of the polynomial. One Frobenius eigenvalue contributes to the factor at 23 because the inertia-invariant part of the local Galois representation is one-dimensional. [Elliptic-curve Euler factors, MIT 18.783](https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/17d693389d2ad0a5e0627da111a08428_MIT18_783S21_Slides24.pdf#page=14)
+
+**What the polynomial leaves out.** [Inertia](terminology.md#inertia-ramification) is the part of the local Galois group that acts trivially on the residue field. It can still act on the representation. The Weil–Deligne description retains a nilpotent operator $N$ that records the unipotent part of this action, called [monodromy](terminology.md#monodromy). A simple two-dimensional model shows why $N$ and Frobenius are separate data. Let Frobenius $\Phi$ multiply $e_1$ by $q$ and fix $e_2$. Let $N$ send $e_1$ to $e_2$ and $e_2$ to zero. Then $N^2=0$ and $N\Phi=q\Phi N$. The matrix $I+cN$ sends $e_1$ to $e_1+ce_2$, a shear that leaves $e_2$ fixed. Keeping only the line spanned by $e_2$ gives the factor $1-T$, while $N$ also records how the other direction maps into that line.
+
+**Repository result.** The [monodromy definition](../Results/AllFields/Descent/Statement.lean#L102) expresses the unipotent inertia action through $\exp(cN)$. The [weight-monodromy statement](../Results/AllFields/Descent/Statement.lean#L139) includes an arithmetic clause in which powers of $N$ match Frobenius weight spaces on opposite sides of a central weight. The [top-level theorem](../Results/Main.lean#L203) bundles this with geometric and cohomological statements. The two-dimensional example illustrates the relation between $N$ and Frobenius. The Lean statements give the precise hypotheses for the general results.
+
+For a next step, [Jesús Vilela's Moving Frames notes](https://github.com/jesusvilela/gln/blob/47e9ac2aa65a6ab062f33c1df23953d0cbf03ea9/MovingFrames/README.md) ask a concrete question about longer nilpotent chains. From vectors in $\ker N$, which can be reached by one or more applications of $N$? The notes link this question to the Weil–Deligne definitions in `Challenge.lean`.
+
+At places above $\ell$, [de Rham](terminology.md#period-ring), crystalline, and semistable conditions supply additional comparison structure. At real and complex places, archimedean parameters supply [gamma factors](terminology.md#gamma-factor).
 
 ## 3. The same arithmetic has a spectral description
 
@@ -620,6 +637,8 @@ The direct-sum multiple and the finite-image summand matter. The statement is no
 Introduce a shtuka as an object encoding a controlled modification together with a Frobenius/translation comparison. In the repository's generalized setting, its actual definition is formulated through ranked tensor lattices, profile kernels, scaling, and compatibility laws. That formal definition is more useful here than importing every classical function-field detail by analogy.
 
 [Results/Clauses/Defs/Shtuka.lean](../Results/Clauses/Defs/Shtuka.lean#L34) is a relatively compact entry point: coefficients and profiles produce kernels, with extension, scaling, complement, rank, and addition rules. Shtukas provide the geometric compatibility needed to convert arithmetic constraints into section/intersection arguments.
+
+For a comparison with the classical definition, [Will McGinnis's shtuka notes](https://github.com/willmcginnis/gln/blob/2562e873cf8eb413466d36b07b0b165e3524d13c/ShtukaNotes/COMPARISON.md) line up four constructions from the library against the usual ingredients, including legs, a bundle, and a Frobenius isomorphism. The table marks which comparisons come from Lean lemmas and which come from reading definitions.
 
 ## 11. Anabelian geometry reverses another arrow
 

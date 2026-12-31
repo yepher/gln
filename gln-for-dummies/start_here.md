@@ -34,7 +34,7 @@ That is 7 solutions. Mathematicians also count one extra point "at infinity", wh
 
 A rough first guess for a clock of size 5 is 5 + 1 = **6**. We are off by 2. That small miss is the interesting part.
 
-Repeat this with other prime-sized clocks:
+Repeat this with other prime-sized clocks where the curve stays smooth:
 
 | Clock size | First guess | Actual count | Guess minus actual |
 |---:|---:|---:|---:|
@@ -45,7 +45,7 @@ Repeat this with other prime-sized clocks:
 | 13 | 14 | 19 | −5 |
 | 17 | 18 | 14 | 4 |
 
-The last column, continued forever, is the equation's **fingerprint**. It looks random, but it isn't.
+The last column gives the equation's **fingerprint** at these primes. For this equation, the two exceptions are 2 and 23. At those primes the curve develops a singularity, so its fingerprint uses a different rule. [See what happens at 23.](understanding_gln.md#what-happens-at-the-exceptional-primes)
 
 ## The surprise
 
@@ -80,11 +80,11 @@ Here are some of the things the repository says follow from its work:
 | **Matrix** | A grid of numbers that describes a change, such as a turn or a stretch. |
 | **GLₙ ("gln")** | All the n-by-n matrices whose change can be undone. This is where the repository gets its name. |
 | **Spectrum** | The basic "tones" that something is built from. |
-| **L-function** | One function that packs together the fingerprint numbers from every prime. |
+| **L-function** | One function that packs together a local factor from every prime. |
 
 ## If you remember only three things
 
-1. An equation leaves a **fingerprint**, one number for each prime.
+1. The point-count differences give a **fingerprint** at the primes where the curve stays smooth.
 2. The same fingerprints appear in the world of **waves and symmetry**.
 3. This repository claims to show **why they match**, in great generality, using proofs a computer can check.
 

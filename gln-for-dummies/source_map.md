@@ -70,7 +70,7 @@ When following a conditional intermediate theorem, continue to its final assembl
 
 ## Curated reading route
 
-The following 46 anchors point directly into the original, unchanged checkout. Each item says what to learn there; the mathematical tutorial explains the concepts before asking you to read advanced formal statements.
+The following 46 anchors point directly into the repository source. Each item says what to learn there; the mathematical tutorial explains the concepts before asking you to read advanced formal statements.
 
 ### 0. Find the public statements and their implementations
 
@@ -82,6 +82,8 @@ The following 46 anchors point directly into the original, unchanged checkout. E
 6. [Definitions collection](../Results/Definitions.lean#L1) — Collects shared interfaces; useful when a top-level theorem has a long type involving a named property.
 7. [Lake build configuration](../lakefile.toml#L1) — Project roots, library groups, default targets and the pinned Mathlib dependency.
 8. [Lean toolchain](../lean-toolchain#L1) — The exact Lean version requested by this checkout.
+
+To elaborate the standalone challenge statements, run `lake build Challenge` from the repository root with the pinned toolchain. The target includes the challenge's proof placeholders. For a guide to the solution targets and a separate Comparator run, see [yishaik's build and check guide](https://github.com/yishaik/gln/blob/29a514c0f434d42a82c6fe9832c3270d61a9a962/docs/checking.md). The [theorem index](https://github.com/yishaik/gln/blob/29a514c0f434d42a82c6fe9832c3270d61a9a962/docs/results.md) groups the public declarations by topic.
 
 ### 1. Learn the ordinary arithmetic and spectral exchange format
 
@@ -135,6 +137,20 @@ The following 46 anchors point directly into the original, unchanged checkout. E
 44. [Defect, optimal loci and unlikely intersections](../ZilberPink/Siegel/Statement.lean#L56) — An exact vocabulary for extra symmetry, unexpectedly large intersections and finiteness.
 45. [A concrete p-curvature recurrence](../PCurvature/Statement/Curvature.lean#L8) — Polynomial-matrix recurrence suitable for a finite symbolic Python illustration; the global theorem requires all sufficiently large primes.
 46. [Functorial characteristic-zero resolution](../AlgebraicGeometry/Resolution/Statement.lean#L123) — Smooth final models, proper maps, controlled centers and normal crossings, with compatibility under geometric changes.
+
+## Trace imports inside a branch
+
+For directory-level reading paths, shikarii's fork provides import diagrams, selected Lean signatures, and links to definitions. Start with the [Gaussian foundations guide](https://github.com/shikarii/gln/blob/1672c961d01e7ac8e3589e8d981b1ea65962379f/GaussianModel/Foundations/README.md) for the ranked geometry or the [Reciprocity guide](https://github.com/shikarii/gln/blob/1672c961d01e7ac8e3589e8d981b1ea65962379f/Reciprocity/README.md) for the local-to-global comparison.
+
+## Topics that need a walkthrough
+
+| Topic | Current coverage | Where to start in Lean |
+|---|---|---|
+| Arthur parameters beyond GLₙ | The [glossary](terminology.md#arthur) introduces the term. A walkthrough could explain what changes for split reductive groups and what an Iwahori-fixed vector contributes to the ramified result. | [Arthur-form result](../Results/Beyond.lean#L9) and [generic temperedness result](../Results/Beyond.lean#L15) |
+| Grothendieck–Teichmüller theory | The [anabelian notes](detailed_notes.md#1-anabelian-geometry) introduce punctured curves and coverings. A walkthrough could start with loops around 0 and 1 and connect them to Galois actions on compatible covering data. | [Grothendieck–Teichmüller statements](../AnabelianGeometry/GrothendieckTeichmuller/Statements/GrothendieckTeichmuller/Statement.lean#L43) |
+| The rank-two construction | The [spectral chapter](understanding_gln.md#9-sharp-bounds-distributions-and-covers) introduces the bounds. A walkthrough could trace how rank two assembles the cusp-form RH claim, eigenform existence, tensor compatibility, and the level-one Maass example. | [Rank-two assembly](../GaussianModel/RankTwo/Main.lean#L8). [PR #284](https://github.com/constantterm/gln/pull/284) connects the rank-two operator to the classical hyperbolic Laplacian under the stated hypotheses. |
+
+For a worked route from an exceptional prime to the source, see [the example at 23](understanding_gln.md#what-happens-at-the-exceptional-primes) and the [weight-monodromy theorem](../Results/Main.lean#L203).
 
 ## How the pieces fit when you return to the source
 
