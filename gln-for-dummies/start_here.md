@@ -32,7 +32,7 @@ Now try every x, and look for a y that makes the equation true:
 
 Here are those solutions as dots, with x along the bottom and y up the side:
 
-<img src="figures/app/points-on-5-hour-clock.png" alt="Seven dots on a 5-by-5 grid: (0,1), (0,4), (1,1), (1,4), (3,0), (4,1), and (4,4)" width="380">
+<a href="https://github.com/yepher/MathProofBound"><img src="figures/app/points-on-5-hour-clock.png" alt="Seven dots on a 5-by-5 grid: (0,1), (0,4), (1,1), (1,4), (3,0), (4,1), and (4,4)" width="380"></a>
 
 That is 7 solutions. Mathematicians also count one extra point "at infinity", which makes **8**.
 
@@ -59,7 +59,7 @@ For our equation, there is one of these functions whose list **matches the finge
 
 You can see how special these functions are by testing one. This one belongs to a different equation, y² = x(x − 5)(x + 27). The line is the function, and the rings are its mirror image:
 
-![Two pictures of the same test. On the left, the function passes: every ring sits on the line. On the right, one number has been changed and the rings drift off the line.](figures/app/mirror-test.png)
+[![Two pictures of the same test. On the left, the function passes: every ring sits on the line. On the right, one number has been changed and the rings drift off the line.](figures/app/mirror-test.png)](https://github.com/yepher/MathProofBound)
 
 On the left, the function was built from the equation's fingerprint, and every ring lands on the line. On the right, one number in its list was changed from −4 to −3, and the mirror image no longer fits. A test like this is strong evidence, but not a proof.
 
@@ -100,7 +100,7 @@ Here are some of the things the repository says follow from its work:
 
 If that makes sense, you have the main idea. You can stop here.
 
-<sub>The dot and mirror pictures come from MathProofBound, a companion Mac app.</sub>
+<sub>The dot and mirror pictures come from [MathProofBound](https://github.com/yepher/MathProofBound), a companion Mac app.</sub>
 
 ## Want more?
 
@@ -108,4 +108,5 @@ Pick one:
 
 - **Watch:** [What makes GLₙ special?](https://youtu.be/kdQEZrHbiQc), a 2½-minute overview.
 - **Try it:** run `python3 examples.py` in this folder to compute the fingerprint yourself. It needs nothing but Python.
+- **Explore:** use [MathProofBound](https://github.com/yepher/MathProofBound), a companion Mac app, to count points, watch a curve break at 23, and run the mirror test yourself. [Download it](https://github.com/yepher/MathProofBound/releases/latest) for macOS 14 or later.
 - **Go deeper:** read Chapter 1 of [Understanding gln](understanding_gln.md), which begins with this same equation. The guide gets much harder from Chapter 2, so keep the [plain-language glossary](terminology.md) open, and feel free to skip around.

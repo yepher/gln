@@ -183,9 +183,9 @@ The repository's two-way reciprocity interface is particularly explicit in [Auto
 
 **Worked example.** Return to $y^2=x^3-x+1$. Modulo 5 the curve is smooth, and counting 8 points gave $a_5=-2$. Modulo 23 the same cubic factors as $(x-13)^2(x-20)$. The repeated root makes $(13,0)$ a singular point. To see its shape, set $u=x-13$. The equation becomes $y^2=u^2(u+16)$, so the two tangent lines at the origin are $y=4u$ and $y=-4u$. Both slopes are visible on the 23-hour clock. This is a **split node**, a crossing with both branches defined modulo 23.
 
-![The curve y² = x³ − x + 1 modulo 23, drawn as 22 dots. A ring marks the node at (13, 0). The app labels it a split crossing with slopes 4 and −4.](figures/app/break-at-23.png)
+[![The curve y² = x³ − x + 1 modulo 23, drawn as 22 dots. A ring marks the node at (13, 0). The app labels it a split crossing with slopes 4 and −4.](figures/app/break-at-23.png)](https://github.com/yepher/MathProofBound)
 
-*The same curve in MathProofBound, a companion Mac app. The ring marks the node at $(13,0)$.*
+*The same curve in [MathProofBound](https://github.com/yepher/MathProofBound), a companion Mac app. The ring marks the node at $(13,0)$.*
 
 Counting all points on this singular model gives 23, including the node and the point at infinity. You can see the count by writing $t=y/(x-13)$ away from the node. Then $x=t^2+20$ and $y=t(x-13)$, so every value of $t$ gives a point, with $t=4$ and $t=-4$ giving the same node. That gives 22 affine points and one at infinity.
 
