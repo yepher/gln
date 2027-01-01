@@ -1,8 +1,8 @@
 # Start here: gln in one page
 
-You don't need advanced math for this page. If you can do arithmetic and are curious, you can follow it. It takes less than ten minutes, and you can stop at the end and still have the main idea.
+You don't need advanced math for this page. If you can do arithmetic and are curious, you can follow it. It takes about five minutes, and you can stop at the end and still have the main idea.
 
-> **What this is:** an unofficial companion that explains what this repository says. It takes the math at face value and does not check whether it is right.
+> **What this is:** an unofficial companion that explains what this repository says. It takes the math at face value and does not check whether it is right. Others are checking: [see where that stands](#has-anyone-checked-this).
 
 ## The big idea
 
@@ -10,26 +10,9 @@ You don't need advanced math for this page. If you can do arithmetic and are cur
 
 One part is about whole numbers and equations. The other is about waves and symmetry, closer to the study of sound. You would not expect them to have much to do with each other. But if you take the right kind of "fingerprint" from each side, the fingerprints match.
 
-The search for these matches is called the **Langlands program**. It has been a major goal in mathematics since the 1960s. This repository claims to prove a very large part of it, along with several famous problems connected to it.
+Picture two lands far apart, with a bridge being built between them. A problem that is stuck on one side can be carried across and solved on the other.
 
-## The famous questions it takes on
-
-You don't need to follow these yet. They show what is at stake, and the links go to the glossary if you are curious. Like the rest of this page, they describe what the repository says it proves.
-
-**Questions about primes**
-
-- **The [Riemann hypothesis](terminology.md#riemann-hypothesis).** Primes look random, but this says their overall count stays remarkably close to a simple prediction. The question dates from 1859 and carries a $1 million prize. The repository also covers a much broader "grand" version, for a huge family of related functions.
-- **The [abc conjecture](terminology.md#radical-abc).** Take the sum 3 + 125 = 128. The only primes that divide these numbers are 2, 3, and 5, which multiply to just 30, yet the total is 128. This says sums that beat their primes by a wide margin are very rare.
-
-**Two worlds turning out to be one**
-
-- **[Langlands reciprocity](terminology.md#langlands-reciprocity).** This is the heart of the repository: a far-reaching dictionary between equations and waves. The rest of this page walks through one small example.
-- **[Ramanujan](terminology.md#ramanujan-tempered) and [Selberg](terminology.md#selberg).** These put strict limits on the numbers inside those waves, and on how low their basic tones can go. Related bounds are used to design very well-connected networks.
-
-**Hidden information**
-
-- **The [section conjecture](terminology.md#anabelian-section).** For certain curves, you can recover every solution made of fractions from the curve's symmetries alone.
-- **The [p-curvature](terminology.md#p-curvature) conjecture.** Some equations from calculus have simple algebraic solutions. This says you can tell which ones by testing them one prime at a time, a bit like the clock arithmetic you are about to try.
+The plan for that bridge is called the [**Langlands program**](https://www.youtube.com/watch?v=_bJeKUosqoY). It has been a major goal in mathematics since the 1960s. This repository claims to have built a very large part of it, and to have solved several famous problems along the way.
 
 ## What a fingerprint looks like
 
@@ -70,6 +53,8 @@ Repeat this with other prime-sized clocks where the curve stays smooth:
 
 The last column gives the equation's **fingerprint** at these primes. For this equation, the two exceptions are 2 and 23. At those primes the curve develops a singularity, so its fingerprint uses a different rule. [See what happens at 23.](understanding_gln.md#what-happens-at-the-exceptional-primes)
 
+**Why only prime-sized clocks?** Because the primes determine the rest. In the full list of numbers, number 3 is −3 and number 5 is −2. Multiply them and you get number 15, which is 6. Similar rules fill in every other number, so the primes are all you need.
+
 ## The surprise
 
 On the other side of mathematics there are special, extremely symmetric wave-like functions. Each one has its own list of numbers, a bit like the list of pure tones that make up a musical note.
@@ -86,15 +71,39 @@ For equations of this kind, that match was already proved, in work by Andrew Wil
 
 ## Why anyone cares
 
-A match works like a translation dictionary. A question that is hopeless in one language may be manageable in the other.
+A match is a way across the bridge. A question that is hopeless on one side may be manageable on the other.
 
-That is how one dictionary can reach so many of the famous questions at the top of this page. A question about primes can become a question about waves, where there are different tools to answer it.
+**Fermat's Last Theorem** is the famous example. It says that aⁿ + bⁿ = cⁿ has no solutions in positive whole numbers when n is more than 2. People tried to prove it for about 350 years. The proof that finally worked went like this:
+
+1. Suppose there were a solution. You could use it to build a very strange curve.
+2. That curve would be too strange to match any wave.
+3. Andrew Wiles, with Richard Taylor, proved that every curve of that kind does match a wave.
+4. So the strange curve can't exist, and neither can the solution.
+
+Here are some of the things the repository says follow from its work:
+
+- **The Riemann hypothesis**, a famous question about how regularly the prime numbers are spread out.
+- **The abc conjecture**, about how adding numbers interacts with the primes that divide them.
+- **Working backwards**: in some cases, recovering a shape from its fingerprint or its symmetries.
 
 ## What is unusual about this repository
 
-**It is written as code.** The proofs are in a language called Lean. A program checks that each step follows from the ones before it, much as a compiler checks types. There are about 18 million lines in roughly 129,500 files. Nobody expects you to read them all. This guide's authors did not, and did not run the checker either.
+**It is written as code.** The proofs are in a language called Lean. A program checks that each step follows from the ones before it, much as a compiler checks types. There are about 18 million lines in roughly 129,500 files. Nobody expects you to read them all. This guide's authors did not, and did not run the checker either, but [someone else has](#has-anyone-checked-this).
 
 **It uses a different kind of geometry.** Normally a line has dimension 1 and a plane has dimension 2. Here, size can also be a fraction, like 0.3, meaning "30% of the whole space". That lets the author use ideas from probability, including the bell curve, to do geometry. The bell curve is also called the *Gaussian*, which is why you will see that word in folder names.
+
+## Has anyone checked this?
+
+Yes. Andrew Sutherland, a mathematician at MIT, ran [an independent check of the Lean proofs](https://math.mit.edu/~drew/gln/). As of December 31, 2026:
+
+- **6 of 8 checks passed**, using several separate proof-checking programs.
+- **2 gave no verdict**, because the proof file was too large for one of those programs.
+- **Nothing was rejected**, and the proofs use only Lean's three standard axioms.
+
+Two things to keep in mind:
+
+- **Do the statements mean what their names say?** A checker confirms that each proof follows from its definitions. It cannot tell you whether those definitions match the famous problems. Sutherland's page says this is a separate question, and it takes experts to answer.
+- **The abc conjecture is not listed in that check.** A [separate check](https://math.mit.edu/~drew/abc-lean/) of an abc proof in a different repository passed, with the same caution about what the statements mean.
 
 ## Six words to know
 
