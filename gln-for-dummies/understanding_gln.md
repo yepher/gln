@@ -462,6 +462,25 @@ See [Statement/Curves.lean](../GaussianModel/Foundations/Statement/Curves.lean#L
 
 ## 8. Codes, flows, crossings, and the RH mechanism
 
+### A first picture: two wires that have to cross
+
+Draw two wires on a flat sheet of paper, one running left to right and one running top to bottom. A wire here is just a line that carries a number from one end to the other, and it doesn't have to be straight. Somewhere the two have to cross. Could you fake that crossing using only flat pieces, where nothing ever crosses?
+
+You can if you are allowed enough pieces. The question is whether you can always do it *cheaply*, with few, thin pieces. The repository says no, and its argument is a proof by contradiction:
+
+1. Suppose cheap fakes always existed.
+2. Then large calculations could be squeezed into small flat diagrams, with only a small error.
+3. Build two of these diagrams so that one is meant to come out half a unit away from the other. Then choose an input on which they also have to agree. Whole-number differences are ignored throughout.
+4. The errors are too small to hide the conflict. The gap between the two values must be within 1/5 of a half, and also within 1/5 of a whole number. Those ranges never meet: the first covers 0.3 to 0.7, and the second covers 0.8 to 1.2 and its whole-number shifts.
+
+So cheap fakes cannot always exist, and a crossing has a real cost. The foundations use that cost to build the first geometric model that the rest of this section relies on.
+
+Step 4 is the easy part, and you can check it yourself. The hard work is in steps 2 and 3, which take up most of the `PlanarCrossing` folder.
+
+This is a simplified picture. In Lean, the "wires" are arrays of numbers and the "flat pieces" are thin square networks. See the [definition of a cheap crossing](../GaussianModel/Foundations/PlanarCrossing/Defs.lean#L34), the [half-unit contradiction](../GaussianModel/Foundations/PlanarCrossing/Compression/Diagonal.lean#L58), and the [finished claim](../GaussianModel/Foundations/PlanarCrossing/Main.lean#L17). The explanation draws on [ModDayJob's unofficial audit](https://github.com/ModDayJob/gln-independent-verification/blob/verification/verification/first_models/PROOF_AUDIT.md), which is still in progress.
+
+**Two kinds of crossing.** These wires are not the crossings in the rest of this section. Those are places where a repeating path meets a shifted copy of itself, and they are what bring in the prime numbers.
+
 ### Arithmetic becomes a logarithmic flow
 
 > **Video companion — continuous-flow intuition:** [How (and why) to raise e to the power of a matrix](https://www.youtube.com/watch?v=O85OWBJ2ayo) (3Blue1Brown). [More videos for this concept](media/video_library.md#flows-transforms).
@@ -495,7 +514,7 @@ Several different statements in the repository are named `TheoremB`. This paragr
 
 > **Video companion — transform and zeta background:** [But what is a Laplace Transform?](https://www.youtube.com/watch?v=j0wJBEZdwLs) (3Blue1Brown); [But what is the Riemann hypothesis? Visualizing the zeta function](https://www.youtube.com/watch?v=sD0NjbwqlYw) (3Blue1Brown). [More videos for this concept](media/video_library.md#flows-transforms).
 
-The visible proof spine is:
+The visible proof spine is below. The [proof explorer](https://yepher.github.io/gln/proof_explorer.html) tells the same story in simpler words, split into different steps.
 
 1. Gaussian/ranked foundations supply arithmetic codes and coherent section spaces.
 2. Translated graph kernels turn orbit crossings into independent geometric constraints.
@@ -527,7 +546,7 @@ This calculation explains why constructing the right positive/unitary geometric 
 
 At all ranks, the repository constructs [shtuka](terminology.md#shtuka) structures and uses Hodge/intersection sign relations. An offending zero would provide classes whose required intersection relations are incompatible with those signs. See [AllRanks/Main.lean](../GaussianModel/AllRanks/Main.lean#L7) and [HodgeSign/NoPairOfClasses.lean](../GaussianModel/AllRanks/HodgeSign/NoPairOfClasses.lean#L11).
 
-The separate `PlanarCrossing` machinery contributes to a foundational seed/charged-bit existence construction. It should not be confused with the arithmetic periodic-orbit crossing estimate above.
+The separate `PlanarCrossing` machinery, pictured [at the start of this section](#a-first-picture-two-wires-that-have-to-cross), contributes to a foundational seed/charged-bit existence construction. It should not be confused with the arithmetic periodic-orbit crossing estimate above.
 
 ## 9. Sharp bounds, distributions, and covers
 
@@ -803,6 +822,8 @@ See [Resolution/Statement.lean](../AlgebraicGeometry/Resolution/Statement.lean#L
 ## 14. Read the Lean as a network of mathematical contracts
 
 > **Video companion — formalization context:** [The Future of Mathematics?](https://www.youtube.com/watch?v=Dp-mQ3HxgDE) (Microsoft Research); [Terence Tao, "Machine Assisted Proof"](https://www.youtube.com/watch?v=AayZuuDDKP0) (Joint Mathematics Meetings). [More videos for this concept](media/video_library.md#lean-proofs).
+
+> **See it as a map:** the [proof explorer](https://yepher.github.io/gln/proof_explorer.html) follows four proofs step by step, then lets you open the Lean files each step builds on.
 
 ### The repository's front doors
 

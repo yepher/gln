@@ -13,6 +13,7 @@ Then use:
 - [Detailed notes](detailed_notes.md) for additional hypotheses, source links, and proof architecture.
 - [Executed notebook](examples.ipynb) for 13 computational lessons with saved outputs.
 - [examples.py](examples.py) for the same teaching models using only the Python standard library.
+- [Proof explorer](https://yepher.github.io/gln/proof_explorer.html), a web page for following four proofs step by step in plain words and opening the Lean files underneath. Its source is [proof_explorer.html](proof_explorer.html), and the online copy is published from the `gh-pages` branch.
 - [Interactive Frobenius visualization](frobenius-scales.html) for exploring primes and eigenvalue normalization.
 - [MathProofBound](https://github.com/yepher/MathProofBound), a companion Mac app for trying the point counts, exceptional primes, and mirror test without writing code.
 - [Repository inventory](repository_inventory.json) and [compressed file catalogue](source_catalogue.csv.gz) for the complete structural scan.

@@ -133,4 +133,5 @@ Pick one:
 - **Watch:** [What makes GLₙ special?](https://youtu.be/kdQEZrHbiQc), a 2½-minute overview.
 - **Try it:** run `python3 examples.py` in this folder to compute the fingerprint yourself. It needs nothing but Python.
 - **Explore:** use [MathProofBound](https://github.com/yepher/MathProofBound), a companion Mac app, to count points, watch a curve break at 23, and run the mirror test yourself. [Download it](https://github.com/yepher/MathProofBound/releases/latest) for macOS 14 or later.
+- **See how the proofs work:** open the [proof explorer](https://yepher.github.io/gln/proof_explorer.html) and follow a famous result one step at a time.
 - **Go deeper:** read Chapter 1 of [Understanding gln](understanding_gln.md), which begins with this same equation. The guide gets much harder from Chapter 2, so keep the [plain-language glossary](terminology.md) open, and feel free to skip around.
